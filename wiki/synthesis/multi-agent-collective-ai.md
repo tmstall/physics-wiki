@@ -1,6 +1,6 @@
 ---
 tags: [synthesis, multiagent-ai, complex-systems, collective-behavior, llm-agents]
-last_updated: 2026-09-05
+last_updated: 2026-11-22
 status: synthesis
 related_papers: [ai-agents-majority-following, emergent-social-conventions-llm-populations, oasis-million-agent-social-simulator, urban-congestion-routing-app, extracting-reasoning-traces-proprietary-llms, deepmind-hurricane-forecasting]
 ---
@@ -22,7 +22,7 @@ Four papers are enough for a hub when they answer adjacent questions with incomp
 
 They belong in **one vault** with the physics wiki (Karpathy pattern): same ingest bar, same honesty about limits, optional analogies only when they earn their keep. They do **not** belong inside [[measurement-problem-threads]] or [[amo-quantum-state-control]].
 
-**Out of scope here:** single-agent prompting tricks and model-card evals without a population — **except** provider-infra security that leaks *population-scale* agent traces (Thread E). Human field experiments *are* in scope when they share the collective-coordination question (Thread D). Pure NWP / weather-ML (Thread F) sits as a complex-systems cousin, not an LLM-agent result. Unrelated Earth-system one-offs (e.g. [[tc-vertical-alignment]]) stay Islands.
+**Out of scope here:** single-agent prompting tricks and model-card evals without a population — **except** provider-infra security that leaks *population-scale* agent traces (Thread E). Human field experiments *are* in scope when they share the collective-coordination question (Thread D). Pure NWP / weather-ML (Thread F) sits as a complex-systems cousin, not an LLM-agent result. Unrelated Earth-system one-offs (e.g. [[tc-vertical-alignment]]) stay Islands. A public-company succession memo ([[nvidia-board-jensen-huang-exit]]) stays Islands too: it is not a population of agents.
 
 ---
 

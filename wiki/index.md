@@ -1,8 +1,8 @@
 # Physics Wiki — Index
 
-Master catalog. Updated **2026-11-15** — ingest finished (17 new this run; one PBH journal twin skipped; Yang–Mills deep dive and assessment folded into one page). Updated **2026-10-31** — 10-paper wave including failed QI derivation.
+Master catalog. Updated **2026-11-22** — one Deep Truth memo (NVIDIA board; new Islands shelf). Updated **2026-11-15** — 17 new; one PBH journal twin skipped; Yang–Mills deep dive and assessment folded into one page.
 
-**Papers:** 287 · **Concepts:** 62 · **Synthesis:** 18 (+ companion [[measurement-threads-1-7-refresher]])  
+**Papers:** 288 · **Concepts:** 62 · **Synthesis:** 18 (+ companion [[measurement-threads-1-7-refresher]])  
 **Scope:** physics-first + **multi-agent / collective AI** (same vault; see `AGENTS.md`)
 
 ---
@@ -563,6 +563,14 @@ One-paper shelf (2026-11-15). Whole-body SAR limits versus animal cancer counts.
 | --- | --- |
 | [[icbe-emf-whole-body-limits]] | Heating limit versus NTP ratios; factor ~1000 is a linear extrapolation |
 
+### Tech industry & corporate governance
+
+One-page shelf (2026-11-22). A Deep Truth memo on a public-company succession, not a paper analysis. Not the multi-agent cluster and not the machine-learning shelf.
+
+| Page | Summary |
+| --- | --- |
+| [[nvidia-board-jensen-huang-exit]] | Step-aside can be defended; the 17 Nov no-return call came before findings |
+
 ---
 
 ## Inbox / provenance status
@@ -585,5 +593,6 @@ One-paper shelf (2026-11-15). Whole-body SAR limits versus animal cancer counts.
 | Island audit 2026-08-29 | Graduated: plasma HED, HEA, historical HEP, chemistry; remain: planetary, TC, Life 2.0, ML |
 | Ingest 2026-11-15 batch 1 | 5 new; PBH DOI `g12h-93th` skipped_duplicate of [[primordial-black-holes-are-5d]]; auroral page stays Islands; catalog 275 |
 | Ingest 2026-11-15 remainder | 12 new; Yang–Mills deep dive and assessment folded into [[yang-mills-existence-mass-gap]]; Formal mathematics and RF-exposure Islands; catalog 287 |
+| Ingest 2026-11-22 | 1 new Deep Truth memo; tech-governance Island; catalog 288 |
 
 Activity log: [[log]] (`wiki/log.md`).

@@ -1,7 +1,7 @@
 # READY_QUEUE
 
-staged_at: 2026-11-04
-notes: Staged by Cowork `copy` (2026-11-04); partial run, 7 of 10 inbox files (3 kept in inbox by user: 2026-10-26 Alfvenic, 2026-10-30 Yang-Mills primer, 2026-10-31 gravitational reconnection). Build consumes `pending` rows only.
+staged_at: 2026-11-22
+notes: Staged by automation ingest-wiki.ps1 (2026-11-22). Build/Grok consumes pending rows.
 
 | status | filename | staged_at | notes |
 | --- | --- | --- | --- |
@@ -109,10 +109,24 @@ notes: Staged by Cowork `copy` (2026-11-04); partial run, 7 of 10 inbox files (3
 | done | 2026-10-20_Eichmann-2026-XUV-Raman-phase-control_xuv-stimulated-raman-phase-control-helium.md | 2026-10-31 | [[xuv-stimulated-raman-phase-control-helium]] |
 | done | 2026-10-21_STAR-2026-OO-jet-quenching-2604.13935_star-oxygen-jet-quenching-rhic.md | 2026-10-31 | [[star-oxygen-jet-quenching]] |
 | done | 2026-10-23_doi-10.3847-2041-8213-aea97e_super-chandrasekhar-magnetized-white-dwarfs.md | 2026-10-31 | [[super-chandrasekhar-magnetized-white-dwarfs]] |
-| pending | 2026-09-22_doi-10.1093-mnras-stag1230_hunting-first-cosmic-giants-direct-collapse-black-holes.md | 2026-11-04 | |
-| pending | 2026-09-24_doi-10.1038-s41550-026-02959-7_hypersoft-x-ray-sources-low-energy-cosmic-emitters.md | 2026-11-04 | |
-| pending | 2026-10-24_doi-10.1103-dlfv-z6m2_lvk-o1-o4a-cosmological-gwb-implications.md | 2026-11-04 | |
-| pending | 2026-10-24_doi-10.1103-gbkc-6nlj_one-positron-quantum-cyclotron.md | 2026-11-04 | |
-| pending | 2026-10-29_doi-10.1103-lz37-crg1_rotational-ksz-cluster-rotation.md | 2026-11-04 | |
-| pending | 2026-11-01_doi-10.1038-s41467-026-77905-2_particle-anti-spin-ice-charge-frustration.md | 2026-11-04 | |
-| pending | 2026-11-01_doi-10.1038-s41550-026-03006-1_retention-primordial-atmospheres-giant-impacts.md | 2026-11-04 | |
+| done | 2026-09-22_doi-10.1093-mnras-stag1230_hunting-first-cosmic-giants-direct-collapse-black-holes.md | 2026-11-04 | [[direct-collapse-black-holes-local-lw]] |
+| done | 2026-09-24_doi-10.1038-s41550-026-02959-7_hypersoft-x-ray-sources-low-energy-cosmic-emitters.md | 2026-11-04 | [[hypersoft-x-ray-sources]] |
+| done | 2026-10-24_doi-10.1103-dlfv-z6m2_lvk-o1-o4a-cosmological-gwb-implications.md | 2026-11-04 | [[lvk-o4a-cosmological-gwb]] |
+| done | 2026-10-24_doi-10.1103-gbkc-6nlj_one-positron-quantum-cyclotron.md | 2026-11-04 | [[one-positron-quantum-cyclotron]] |
+| done | 2026-10-29_doi-10.1103-lz37-crg1_rotational-ksz-cluster-rotation.md | 2026-11-15 | [[rotational-ksz-cluster-motions]] |
+| done | 2026-11-01_doi-10.1038-s41467-026-77905-2_particle-anti-spin-ice-charge-frustration.md | 2026-11-15 | [[particle-anti-spin-ice]] |
+| done | 2026-11-01_doi-10.1038-s41550-026-03006-1_retention-primordial-atmospheres-giant-impacts.md | 2026-11-15 | [[giant-impact-atmosphere-retention]] |
+| skipped_duplicate | 2026-10-05_doi-10.1103-g12h-93th_primordial-black-holes-five-dimensional.md | 2026-11-15 | same DOI 10.1103/g12h-93th as [[primordial-black-holes-are-5d]]; no Deep Dive block to fold |
+| done | 2026-10-26_doi-10.1029-2026JA035658_alfvenic-modulation-quasi-static-potential-optical.md | 2026-11-15 | [[alfvenic-modulation-auroral-potential]]; figures still missing at ingest |
+| done | 2026-10-30_primer_yang-mills-existence-mass-gap.md | 2026-11-15 | [[yang-mills-existence-mass-gap]] |
+| done | 2026-10-31_doi-10.1103-lmqy-pf9k_reconnection-of-gravitational-fields.md | 2026-11-15 | [[gravitational-field-reconnection]] |
+| done | 2026-11-07_deep-dive_yang-mills-existence-mass-gap.md | 2026-11-15 | folded into [[yang-mills-existence-mass-gap]]; not a second page |
+| done | 2026-11-07_doi-10.1103-7fd5-1kq5_heavy-quark-transport-non-gaussian-qgp.md | 2026-11-15 | [[heavy-quark-non-gaussian-transport]] |
+| done | 2026-11-07_primer_lean-proof-assistant.md | 2026-11-15 | [[lean-proof-assistant]] |
+| done | 2026-11-08_arxiv-2611.00230_lhcb-b0-mumu-evidence-bs-mumu-run3.md | 2026-11-15 | [[lhcb-b0-mumu-run3]] |
+| done | 2026-11-08_arxiv-2611.07074_ligo-quantum-noise-engineering-review.md | 2026-11-15 | [[ligo-frequency-dependent-squeezing]] |
+| done | 2026-11-08_doi-10.1007-jhep08-2026-106_gluon-production-cgc-bcfw.md | 2026-11-15 | [[gluon-production-cgc-bcfw]] |
+| done | 2026-11-11_arxiv-2603.21852_eml-single-operator-elementary-functions.md | 2026-11-15 | [[eml-single-operator]] |
+| done | 2026-11-12_ymgroup-assessment-1_openai-yang-mills-validation.md | 2026-11-15 | folded into [[yang-mills-existence-mass-gap]]; not a second page |
+| done | 2026-11-13_doi-10.1186-s12940-026-01288-6_icbe-emf-whole-body-emf-limits-ntp.md | 2026-11-15 | [[icbe-emf-whole-body-limits]] |
+| done | 2026-11-21_deep-truth_nvidia-board-jensen-huang-exit.md | 2026-11-22 | [[nvidia-board-jensen-huang-exit]] |

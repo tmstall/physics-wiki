@@ -1636,3 +1636,21 @@ Pauses after each batch and after the light lint were waived (`continue and no n
 
 Light lint (due at success 10) folded into `LINT_REPORT_2026-11-15.md`. The intermediate pause was waived. Catalog matches disk: 287 papers, 62 concepts, 19 synthesis files (18 hubs + companion). Verdict PASS. One intentional one-way link remains: reconnection → [[modified-speculative-gravity]].
 
+## [2026-11-22] ingest | NVIDIA board memo — step aside, then lock the door
+
+One pending row. Deep Truth memo, not a Framework paper. No matching directive. No twin. No existing DOI or title page.
+
+### Papers created
+- [[nvidia-board-jensen-huang-exit]] — from `2026-11-21_deep-truth_nvidia-board-jensen-huang-exit.md`. Islands shelf (tech industry and corporate governance). Verdict filed as the memo’s split: 11 Nov resignation defensible; 17 Nov no-return call premature on the public record (52 / 30 / 18).
+
+### Hubs touched
+- Synthesis: [[multi-agent-collective-ai]] — one out-of-scope sentence so the memo is not filed as an agent-population paper. No concept page.
+
+### Catalog
+- Papers **287 → 288** · Concepts 62 · Synthesis 18
+- Successes this run: 1. Queue remaining: 0 pending.
+
+## [2026-11-22] lint | Full lint after empty queue
+
+One success, so no separate light lint. Catalog matches disk: 288 papers, 62 concepts, 19 synthesis files (18 hubs + companion). Verdict PASS. Report: `LINT_REPORT_2026-11-22.md`.
+
