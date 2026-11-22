@@ -6,6 +6,8 @@ related_papers: []
 source_analysis: "raw/analyses/2026-11-21_deep-truth_nvidia-board-jensen-huang-exit.md"
 ---
 
+> **Mack's take:** the resignation was the right call, but refusing to let him return was premature and a mistake.
+
 # NVIDIA Board: Step Aside, Then Lock the Door
 
 **One-line summary:** A 21 Nov 2026 Deep Truth memo splits two board acts: accepting Jensen Huang’s resignation on 11 Nov was a defensible response to a code-of-conduct risk and a national-security exposure; announcing on 17 Nov that he would not return, while the board’s own investigation was still open, was premature on the public record.
