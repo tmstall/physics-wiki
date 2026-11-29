@@ -1,6 +1,6 @@
 ---
 tags: [papers, cgc, gluons, bcfw, heavy-ion, qcd]
-last_updated: 2026-11-15
+last_updated: 2026-11-28
 status: analysis-ingest
 related_papers: [alice-jpsi-gluon-saturation, cms-jet-diffusion-wake, yang-mills-existence-mass-gap, parton-jets]
 source_analysis: "raw/analyses/2026-11-08_doi-10.1007-jhep08-2026-106_gluon-production-cgc-bcfw.md"
@@ -28,6 +28,15 @@ A dense nucleus at collider energy is a flattened sheet of color charge. Solving
 - The last longitudinal integral and the mixed-direction color relations are asserted by analogy with the scattering case.
 - Gauge invariance is assembled from Ward identities and invariant sub-amplitudes, not derived as an independent theorem.
 
+## Deep-dive clarifications
+
+The 2026-11-08 appendix explains the method. It does not add a cross section.
+
+- **BCFW is a dial and a partial-fraction rebuild.** Add a complex number to two momenta and subtract it so momentum is still conserved. The physical answer is the dial at zero. The amplitude blows up at a few settings of that dial, and those blowups rebuild the answer, the way a transfer function is rebuilt from its poles. This is valid only if the amplitude dies off when the dial is turned far. If it does not, a piece is missed. That missing piece is a boundary term, and proving the falloff for these shifts is the Appendix C issue.
+- **Each blowup is two smaller physical amplitudes.** At the blowup an internal line is a real particle, so the process splits into “make it” times “it does the rest.” The pieces are whole amplitudes. They are not gauge-dependent diagram fragments that have to cancel at the end.
+- **The transverse-coordinate trick keeps nucleus gluons legal under the dial.** A nucleus gluon is off-shell and must stay pointed along the source. The paper writes its momentum as a piece along that direction plus two transverse numbers, the sideways kick in its two helicity components. Those two numbers do not depend on the helper reference vector. The “stay attached to the source” rule then cannot be broken by the shift, and you can see which propagators a given shift can move.
+- **Two new poles come with the nucleus.** One: the nucleus’s gluon, normally just a push from the source, becomes a real on-shell gluon. Nucleus amplitudes then factor into ordinary amplitudes that are already known. That is the bootstrap in §5. Two: a pole in the fast source line’s eikonal propagator splits that line into “before the kink” and “after the kink” (§7). Which two legs carry the dial decides which of these poles show up.
+
 ## Connections
 
 - Saturation evidence in data, not this amplitude: [[alice-jpsi-gluon-saturation]]
@@ -41,4 +50,4 @@ A dense nucleus at collider energy is a flattened sheet of color charge. Solving
 
 ## Source
 
-- `raw/analyses/2026-11-08_doi-10.1007-jhep08-2026-106_gluon-production-cgc-bcfw.md`
+- `raw/analyses/2026-11-08_doi-10.1007-jhep08-2026-106_gluon-production-cgc-bcfw.md` (re-sourced 2026-11-28; file now includes the 2026-11-08 deep-dive appendix)

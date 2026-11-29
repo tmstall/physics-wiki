@@ -125,7 +125,7 @@ notes: Staged by automation ingest-wiki.ps1 (2026-11-28). Build/Grok consumes pe
 | done | 2026-11-07_primer_lean-proof-assistant.md | 2026-11-15 | [[lean-proof-assistant]] |
 | done | 2026-11-08_arxiv-2611.00230_lhcb-b0-mumu-evidence-bs-mumu-run3.md | 2026-11-15 | [[lhcb-b0-mumu-run3]] |
 | done | 2026-11-08_arxiv-2611.07074_ligo-quantum-noise-engineering-review.md | 2026-11-15 | [[ligo-frequency-dependent-squeezing]] |
-| done | 2026-11-08_doi-10.1007-jhep08-2026-106_gluon-production-cgc-bcfw.md | 2026-11-15 | [[gluon-production-cgc-bcfw]] |
+| done | 2026-11-08_doi-10.1007-jhep08-2026-106_gluon-production-cgc-bcfw.md | 2026-11-15 | [[gluon-production-cgc-bcfw]]; re-sourced 2026-11-28 with 2026-11-08 deep-dive appendix |
 | done | 2026-11-11_arxiv-2603.21852_eml-single-operator-elementary-functions.md | 2026-11-15 | [[eml-single-operator]] |
 | done | 2026-11-12_ymgroup-assessment-1_openai-yang-mills-validation.md | 2026-11-15 | folded into [[yang-mills-existence-mass-gap]]; not a second page |
 | done | 2026-11-13_doi-10.1186-s12940-026-01288-6_icbe-emf-whole-body-emf-limits-ntp.md | 2026-11-15 | [[icbe-emf-whole-body-limits]] |
