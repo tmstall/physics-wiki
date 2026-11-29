@@ -1698,3 +1698,9 @@ Headless run continued with no pause. No matching ingest-directive card. No twin
 
 Ten successes, so the light lint is the full lint. Catalog matches disk: 298 papers, 62 concepts, 19 synthesis files (18 hubs + companion). Verdict PASS. Report: `LINT_REPORT_2026-11-28.md`.
 
+## [2026-11-28] ingest | ATLAS instantons — re-source to DD-1 deep-dive version
+
+One-time exception to “raw/ is immutable,” this file only. The 2026-11-28 ingest used the pre-dive analysis while DD-1 was still running. The old raw and archive copies (191,313 bytes, sha256 `1256aa46d0c2eaf5…`) were moved to `_to_delete\raw-analyses\` and `_to_delete\incoming-md-archive\`. Nothing was deleted. The deep-dive file (203,466 bytes, sha256 `ff9d311ee6fcd408…`) is the old file plus `## Appendix — Deep-Dive Discussion Log, DD-1 (2026-11-28)`; the first 191,313 bytes match. It now sits in `raw/analyses/` and `incoming/md/archive/` under the same basename. The `incoming/md` root no longer holds it.
+
+[[atlas-qcd-instanton-search]] keeps the existing claims and adds **Deep-dive clarifications**: rates are calculable only where instantons are rare (exponential in 1/coupling, collision energy as a size filter, factor-of-about-20 band); soft QCD is simulated because tuning the signal corner is circular; the 10–20 GeV track-sum window is a partial mass cut whose shape is theory-insensitive, and the harder-window nulls do not probe that corner; ABCD is a data prediction plus a simulation-averaged non-closure correction (Epos uncorrected miss up to 20% against a ~14% signal). No new result. [[eta-prime-mesic-nucleus]], [[nuclear-dense-matter-precision]], and the index row were left unchanged.
+

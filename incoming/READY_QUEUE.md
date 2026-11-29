@@ -138,5 +138,5 @@ notes: Staged by automation ingest-wiki.ps1 (2026-11-28). Build/Grok consumes pe
 | done | 2026-11-20_hexagon-2611.00175v1_hawking-page-transition-weak-coupling.md | 2026-11-28 | [[hawking-page-weak-coupling]] |
 | done | 2026-11-25_arxiv-2611.34924_algebraic-quantization-gravity-null-cone_rev3.md | 2026-11-28 | [[algebraic-quantization-gravity-null-cone]] |
 | done | 2026-11-25_doi-10.1051-0004-6361-202662243_euclid-quasar-z8-j1504.md | 2026-11-28 | [[euclid-quasar-z8-j1504]] |
-| done | 2026-11-27_arxiv-2611.22092_atlas-qcd-instanton-search-low-mass-isotropic.md | 2026-11-28 | [[atlas-qcd-instanton-search]] |
+| done | 2026-11-27_arxiv-2611.22092_atlas-qcd-instanton-search-low-mass-isotropic.md | 2026-11-28 | [[atlas-qcd-instanton-search]]; re-sourced 2026-11-28 with DD-1 appendix |
 | done | 2026-11-28_doi-10.3847-2041-8213-aea901_cas-a-jwst-dust-clumps-shell-merger.md | 2026-11-28 | [[cas-a-jwst-dust-clumps]] |

@@ -35,6 +35,15 @@ The analysis tries not to trust one simulation. It asks data in the boring bins 
 - The higher-energy nulls are reassuring and probe a harder corner than the one where the generators fail worst.
 - Single dataset, one experiment. Heavy flavor and the mass spectrum are unmeasured. Nothing below 20 GeV is under theoretical control, and that is where most of the predicted rate sits.
 
+## Deep-dive clarifications
+
+The DD-1 appendix (2026-11-28) explains the design. It does not add a measurement.
+
+- **Rates are calculable only where instantons are rare.** The tunneling rate is exponential in one over the strong coupling. The coupling is weak for a small instanton and strong for a large one, so the calculation is trustworthy exactly where the rate has fallen off a cliff. A proton collision supplies a size filter: the energy available to the burst (its mass) cuts off the largest lumps. The search sits in the middle, instanton masses of a few tens of GeV, where a small ambiguity in which scale sets the coupling becomes the quoted factor-of-about-20 theory band. That is why a rate 2.3 times nominal is neither a confirmation nor a rejection.
+- **Soft QCD is simulated, not calculated.** Ordinary gentle collisions have no first-principles rate. Generators mix theory with knobs fitted to older data. They disagree with each other, and with the data, in the round, few-track corner where an instanton would hide. Tuning a generator to that corner could swallow a real signal into the background, so the fit would be circular. Simulations are kept as a correction, not as the background answer.
+- **The 10–20 GeV window is a partial mass cut.** ATLAS sums the transverse momentum of charged tracks and keeps that band. The sum misses neutrals, particles near the beam, and motion along the beam, so it is only part of the instanton mass and is fed mainly by events at the bottom of the generator’s above-20 GeV range. Inside the slice the signal *shape* barely depends on the shaky rate, which is what the classifier uses. The higher windows (20–30 and 30–40 GeV) come back empty, and they should: instantons are much rarer there. Those nulls do not vouch for the background in the soft corner, which is where the generators miss the data most.
+- **ABCD is data, then a simulation patch.** Two nearly independent scores cut the sample into four boxes. The background in the “both high” box is predicted from the other three using real data. Independence fails at high scores, so the same prediction is run on simulated background, the miss is averaged over three generators, and that factor corrects the data prediction bin by bin. On Epos alone the uncorrected rule misses by up to 20% in the signal region, while the claimed signal is about 14% of the background. The patch is larger than the effect it is asked to reveal.
+
 ## Connections
 
 - The $\eta'$ mass is the classic instanton *consequence*, not this search: [[eta-prime-mesic-nucleus]]
@@ -51,4 +60,4 @@ The analysis tries not to trust one simulation. It asks data in the boring bins 
 
 ## Source
 
-- `raw/analyses/2026-11-27_arxiv-2611.22092_atlas-qcd-instanton-search-low-mass-isotropic.md`
+- `raw/analyses/2026-11-27_arxiv-2611.22092_atlas-qcd-instanton-search-low-mass-isotropic.md` (re-sourced 2026-11-28; file now includes the DD-1 appendix)
