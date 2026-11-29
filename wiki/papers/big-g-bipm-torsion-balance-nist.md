@@ -34,6 +34,7 @@ A torsion balance is a mechanical integrator. Laboratory masses write a few tens
 ## Connections
 
 - Precision-metrology cousins (clocks and proper time, not a $G$ measurement): [[quantum-proper-time-ion-clocks]], [[thorium-229-nuclear-clock]]
+- A gravimeter forecast whose floor is systematics, not a new $G$: [[lunar-tidal-frame-degeneracy]]
 
 ## Source
 

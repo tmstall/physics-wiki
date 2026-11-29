@@ -1,8 +1,8 @@
 ---
 tags: [concepts, black-holes, thermodynamics]
-last_updated: 2026-09-05
+last_updated: 2026-11-28
 status: draft
-related_papers: [entropy-maximization-bh-mergers, horizon-direct-wave-gw250114, evaporating-charged-black-holes, hawking-radiation-charge-shell, black-hole-third-law-violation, gravity-from-entropy, bh-thermo-far-from-equilibrium]
+related_papers: [entropy-maximization-bh-mergers, horizon-direct-wave-gw250114, evaporating-charged-black-holes, hawking-radiation-charge-shell, black-hole-third-law-violation, gravity-from-entropy, bh-thermo-far-from-equilibrium, hawking-page-weak-coupling, algebraic-quantization-gravity-null-cone]
 ---
 
 # Black Hole Thermodynamics
@@ -16,6 +16,10 @@ Bigger horizon → more entropy. Mergers increase total area (second law). [[ent
 The classical **third law** (you cannot drive surface gravity $\kappa$ to zero in finite time) was the shakiest pillar. [[black-hole-third-law-violation]] constructs vacuum 5D counterexamples that reach extremality ($\kappa=0$, $T_H=0$) in finite time—including from pure gravitational waves—so the analogy with Nernst’s third law does **not** hold as a general theorem of GR.
 
 **Far from equilibrium (2026-09-05):** [[bh-thermo-far-from-equilibrium]] rebuilds the first law for finite processes on a **marginally trapped surface** (quasi-local), not the teleological event horizon — the entropy surface you can locate *now*, with a budget that recovers BCH at equilibrium.
+
+**Hawking–Page at weak coupling (2026-11-28):** [[hawking-page-weak-coupling]] computes the quartic coefficient in the $\mathcal{N}=4$ Polyakov-loop free energy and finds it negative, so the gauge-theory cousin of the gas-to-black-hole switch starts first order where there is no geometry. The sign has a wide margin. An outside group has not reproduced the number, and the calculation does not show the line stays first order up to strong coupling.
+
+**Area law from a null-cone trace (2026-11-28):** [[algebraic-quantization-gravity-null-cone]] recovers $A/4$ plus Sen’s $106/45$ logarithm from a real-time boost at the corner. That is the Euclidean weighting done in Lorentzian signature, not a count of microstates. The claim that a capped diamond has finitely many states assumes the trace it uses to prove finiteness. Read the area law here as a consistency check, not as a completed microstate count.
 
 ## Related
 

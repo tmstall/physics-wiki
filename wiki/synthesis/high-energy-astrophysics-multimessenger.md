@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, astrophysics, multi-messenger, interstellar-medium, high-energy-astrophysics]
-last_updated: 2026-11-15
+last_updated: 2026-11-28
 status: synthesis
-related_papers: [magnetar-slsn-2017egm-fermi, ice-core-fe60-local-cloud, muse-quasar-filament-z3, jwst-ulirg-hydrocarbons, early-universe-popiii-flash-ionization, iras-21204-fuor, supernova-onion-expansion, interstellar-glaciers-spherex, interstellar-sulfur-ice, aquila-booster-pevatron, cygnus-x3-pevatron-bubble, lab-blazar-pair-instability, dephasingless-flying-focus-wakefield, beyond-iron-ultraheavy-cosmic-rays, peters-cycle-cosmic-rays, dr21-magnetic-accretion, dense-plasma-opacity-revision, icecube-galactic-plane-neutrinos, pks2233-neutrino-lensing, stellar-spin-repeating-partial-tde, missing-watts-tarantula, vacuum-birefringence-magnetar-xrays, eccentric-massive-protobinary-core-merger, ch3oh-hcn-3i-atlas-outgassing, rapid-orbital-decay-erassu-j060839, tempos-metal-poor-o-stars, sgr-a-pevatron-magnetic-penrose, grb-220706a-month-long-engine, super-chandrasekhar-magnetized-white-dwarfs, hypersoft-x-ray-sources]
+related_papers: [magnetar-slsn-2017egm-fermi, ice-core-fe60-local-cloud, muse-quasar-filament-z3, jwst-ulirg-hydrocarbons, early-universe-popiii-flash-ionization, iras-21204-fuor, supernova-onion-expansion, interstellar-glaciers-spherex, interstellar-sulfur-ice, aquila-booster-pevatron, cygnus-x3-pevatron-bubble, lab-blazar-pair-instability, dephasingless-flying-focus-wakefield, beyond-iron-ultraheavy-cosmic-rays, peters-cycle-cosmic-rays, dr21-magnetic-accretion, dense-plasma-opacity-revision, icecube-galactic-plane-neutrinos, pks2233-neutrino-lensing, stellar-spin-repeating-partial-tde, missing-watts-tarantula, vacuum-birefringence-magnetar-xrays, eccentric-massive-protobinary-core-merger, ch3oh-hcn-3i-atlas-outgassing, rapid-orbital-decay-erassu-j060839, tempos-metal-poor-o-stars, sgr-a-pevatron-magnetic-penrose, grb-220706a-month-long-engine, super-chandrasekhar-magnetized-white-dwarfs, hypersoft-x-ray-sources, cas-a-jwst-dust-clumps]
 ---
 
 # High-Energy Astrophysics, Multi-Messenger Signals & Early-Universe Thermal History
@@ -33,6 +33,7 @@ This synthesis is **astrophysical messengers and thermal history**. SMBH fuel–
 | Flying-focus LWFA / dense plasma | Lab accelerator plasma | Dephasingless electron gain; opacity | [[dephasingless-flying-focus-wakefield]], [[dense-plasma-opacity-revision]] |
 | $^{60}$Fe in ice | Local ISM (~$10^4$–$10^5$ yr) | SN ash structure in the LIC | [[ice-core-fe60-local-cloud]] |
 | SN ejecta layering | Explosion physics | Onion structure of ejecta | [[supernova-onion-expansion]] |
+| JWST mid-IR dust clumps | Cas A reverse shock (~340 yr) | One grain family per clump; silica extent vs shell merger | Cold-dust mass; 3D yield; merger as settled | [[cas-a-jwst-dust-clumps]] |
 | Lyα (MUSE) | Cosmic noon ($z\sim3$) | Filament density + CGM→IGM handoff | [[muse-quasar-filament-z3]], [[cosmic-web]] |
 | Mid-IR molecular absorption (JWST) | Local ULIRG nuclei | CR-driven grain/PAH cracking | [[jwst-ulirg-hydrocarbons]] |
 | Ice inventories (SPHEREx) | Galactic star-forming ISM | Volatile fuel pipes | [[interstellar-glaciers-spherex]], [[interstellar-sulfur-ice]] |
@@ -83,9 +84,11 @@ This synthesis is **astrophysical messengers and thermal history**. SMBH fuel–
 
 ## Thread B — Nucleosynthetic fossils and local multi-messenger
 
-**Papers:** [[ice-core-fe60-local-cloud]], [[supernova-onion-expansion]], [[beyond-iron-ultraheavy-cosmic-rays]], [[interstellar-glaciers-spherex]]
+**Papers:** [[ice-core-fe60-local-cloud]], [[supernova-onion-expansion]], [[beyond-iron-ultraheavy-cosmic-rays]], [[interstellar-glaciers-spherex]], [[cas-a-jwst-dust-clumps]]
 
 [[ice-core-fe60-local-cloud]]: EPICA ice (40–80 kyr BP) shows lower $^{60}$Fe flux than modern snow — the Sun entered a richer patch of the Local Interstellar Cloud tens of kyr ago; modern $^{60}$Fe is still SN ash carried by the cloud, not a fresh local blast.
+
+**Addendum (2026-11-28).** [[cas-a-jwst-dust-clumps]] reads the same onion while it is still hot. Three 1-arcsec clumps each hold one grain family: glassy silica, forsterite, amorphous carbon. Silica-like dust covers most of the bright reverse-shocked ring. Warm-dust masses are floors near $10^{-7}\,M_\odot$ per clump and $10^{-4}\,M_\odot$ remnant-wide; the cold dust from earlier far-infrared work is invisible past 28 μm. A complete shell merger in three 1D 13 $M_\odot$ models puts silica across the observed band; the no-merger silicon layer is a thin sliver. The depth margin is about 0.1 $M_\odot$, so the *extent* of silica is the argument, and it is qualitative. Table 3 is yes/no. Do not treat the merger as settled, and do not add the warm floor to the cold-dust budget. This is the young, spatially resolved cousin of [[supernova-onion-expansion]] and of the $^{60}$Fe ice record.
 
 **Intuition:** $^{60}$Fe is a still-smoldering fuse from core-collapse nucleosynthesis. Antarctic ice is a strip chart of windshield collection. Time variation maps LIC internal structure along the Solar trajectory.
 

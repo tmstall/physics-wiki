@@ -40,6 +40,7 @@ Resonant control rings the right bell but drowns it with the tuning fork at the 
 
   - Concepts: [[color-centers]]
 - Group-IV cousin (SiV strain / symmetry): [[siv-hydrostatic-strain-symmetry]], [[silicon-vacancy]]
+- NV charge returns by tunneling from nitrogen; not an optical drive: [[nv-charge-equilibration-tunneling]]
 - Metrology / quantum-hardware culture shared with [[optical-ion-clocks]] and [[certified-randomness-amplification]] (different platforms, same control discipline).
 
 ## Open questions

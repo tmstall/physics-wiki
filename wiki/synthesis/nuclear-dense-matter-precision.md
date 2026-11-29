@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, nuclear-physics, qcd, dense-matter, heavy-ion, precision]
-last_updated: 2026-11-15
+last_updated: 2026-11-28
 status: synthesis
-related_papers: [rhic-net-proton-fluctuations, na61-isospin-kaon-asymmetry, emc-effect-marathon-a3, color-superconductivity-qcd, nucleus-shell-src-memory, star-jpsi-spin-interference, alice-jpsi-gluon-saturation, high-pt-physics-cern-isr, eta-prime-mesic-nucleus, b-meson-fcnc-anomaly, levinthal-high-pt-isr, nucleus-tells-on-itself, intrinsic-charm-proton-nnpdf, x2370-pseudoscalar-glueball, alice-oo-nene-nuclear-geometry-flow, tracking-baryon-number-nuclear-collisions, equilibrated-fraction-oo-qcd, baryon-semileptonic-polarization-entanglement, zz-entanglement-higgs-decays, star-pt-correlations-qcd-critical, cms-black-holes-sphalerons-svm, star-oxygen-jet-quenching, heavy-quark-non-gaussian-transport, gluon-production-cgc-bcfw, lhcb-b0-mumu-run3, yang-mills-existence-mass-gap]
+related_papers: [rhic-net-proton-fluctuations, na61-isospin-kaon-asymmetry, emc-effect-marathon-a3, color-superconductivity-qcd, nucleus-shell-src-memory, star-jpsi-spin-interference, alice-jpsi-gluon-saturation, high-pt-physics-cern-isr, eta-prime-mesic-nucleus, b-meson-fcnc-anomaly, levinthal-high-pt-isr, nucleus-tells-on-itself, intrinsic-charm-proton-nnpdf, x2370-pseudoscalar-glueball, alice-oo-nene-nuclear-geometry-flow, tracking-baryon-number-nuclear-collisions, equilibrated-fraction-oo-qcd, baryon-semileptonic-polarization-entanglement, zz-entanglement-higgs-decays, star-pt-correlations-qcd-critical, cms-black-holes-sphalerons-svm, star-oxygen-jet-quenching, heavy-quark-non-gaussian-transport, gluon-production-cgc-bcfw, lhcb-b0-mumu-run3, yang-mills-existence-mass-gap, atlas-qcd-instanton-search]
 ---
 
 
@@ -38,6 +38,7 @@ This synthesis is **nuclear / dense-matter precision**. Multi-messenger HEA and 
 | High-$p_T$ spectra / jets | CERN ISR (historical) | Hard parton scattering baseline of QCD jets | Modern pQCD precision | [[high-pt-physics-cern-isr]], [[parton-jets]] |
 | Color-SC phases (theory) | NS cores (indirect) | Inevitable pairing at high $\mu$; EOS handles | Which phase (CFL/2SC/…) in real stars | [[color-superconductivity-qcd]] |
 | η′–nucleus potential | FRS+WASA semi-exclusive | Optical potential bounds; partial mass shift hints | Discovery of η′-mesic nucleus | [[eta-prime-mesic-nucleus]] |
+| Soft isotropic excess (instanton-shaped) | ATLAS low-pileup $pp$, 2015 | A 3.5σ shape excess at $\Sigma p_T$ 10–20 GeV; rate factor ~2.3 is inside a factor-of-20 theory band | That the excess is QCD instantons; strangeness and charm were not counted | [[atlas-qcd-instanton-search]] |
 
 **Intuition:** Precision nuclear physics is a multi-sensor dashboard. Cumulants listen for critical hypersensitivity in the fireball. Kaon charge ratios ask whether $u$ and $d$ stay twins in strangeness production. EMC ratios ask whether bound nucleons keep free PDF maps. SRC ratios ask whether the hard core forgets the shell model. UPC spin interference is a polarized double slit on nuclear gluons. Color SC is the theory label for the cold dense corner the beam experiments never fully reach.
 
@@ -130,6 +131,8 @@ This synthesis is **nuclear / dense-matter precision**. Multi-messenger HEA and 
 **Papers:** [[eta-prime-mesic-nucleus]], [[color-superconductivity-qcd]], [[b-meson-fcnc-anomaly]] (flavor, thin overlap)
 
 [[eta-prime-mesic-nucleus]]: semi-exclusive search for η′ bound in a carbon remnant tightens the optical potential without a discovery claim — a density probe of U(1)$_A$ / topological mass.
+
+**Addendum (2026-11-28).** [[atlas-qcd-instanton-search]] is the first LHC look for the same tunneling events that give the η′ most of its mass. Low-pileup 2015 data show a 3.5σ excess of soft, round events in a window the generator barely trusts. The excess is systematic-limited: a 13.5% background shift removes it, and the flavor fingerprint (extra strangeness and charm) was not measured. A factor 2.3 above the nominal rate sits inside a theory band of about twenty either way. File it next to [[eta-prime-mesic-nucleus]] as an unconfirmed shape hint, not as a discovery of instantons and not as a mass measurement.
 
 **Intuition:** Trap a fat topological meson in a nucleus and ask whether the vacuum softens. Coincidence protons kill the quasi-free noise that buried earlier inclusive tries.
 

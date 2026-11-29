@@ -39,6 +39,7 @@ This page is the **structural** SN anchor next to engine and ash messengers on [
 - Magnetar-powered SLSN gamma-ray engine: [[magnetar-slsn-2017egm-fermi]]
 - Local supernova ash in ice / ISM: [[ice-core-fe60-local-cloud]]
 - Extreme nuclei / CR context: [[beyond-iron-ultraheavy-cosmic-rays]], [[aquila-booster-pevatron]]
+- Dust in single Cas A clumps as a chemistry tag, not this expansion onion: [[cas-a-jwst-dust-clumps]]
 - Synthesis: [[high-energy-astrophysics-multimessenger]]
 
 ## Source

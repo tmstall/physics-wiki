@@ -1,8 +1,8 @@
 # Physics Wiki — Index
 
-Master catalog. Updated **2026-11-22** — one Deep Truth memo (NVIDIA board; new Islands shelf). Updated **2026-11-15** — 17 new; one PBH journal twin skipped; Yang–Mills deep dive and assessment folded into one page.
+Master catalog. Updated **2026-11-28** — ten new papers: lunar-tide degeneracy, 1D continuum Lieb–Robinson, water core-hole breakup, NV charge tunneling, spinless modular bootstrap, weak-coupling Hawking–Page, null-cone gravity (finiteness conditional), Euclid J1504, ATLAS instanton excess, Cas A clump dust. Updated **2026-11-22** — one Deep Truth memo (NVIDIA board; new Islands shelf).
 
-**Papers:** 288 · **Concepts:** 62 · **Synthesis:** 18 (+ companion [[measurement-threads-1-7-refresher]])  
+**Papers:** 298 · **Concepts:** 62 · **Synthesis:** 18 (+ companion [[measurement-threads-1-7-refresher]])  
 **Scope:** physics-first + **multi-agent / collective AI** (same vault; see `AGENTS.md`)
 
 ---
@@ -102,6 +102,7 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[color-space-geometry]] | Non-Riemannian rebuild of color geometry |
 | [[feynman-path-integral-single-photons]] | Direct lab test of Feynman’s two path-integral postulates |
 | [[levitated-oscillator-stationary-entanglement]] | Room-temp levitated bead; stationary motion–light entanglement, thin margin |
+| [[lieb-robinson-1d-continuum-fermions]] | 1D continuum fermions: state-weighted light cone, exponentially bent; free front is linear |
 
 ### Concepts
 | Page | Summary |
@@ -166,6 +167,9 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[entanglement-islands-page-curves-kerr-ads]] | Kerr-AdS islands; Page curve can jump at swallow-tail |
 | [[gauss-bonnet-qnm-spectral-atlas]] | 5D–26D Gauss–Bonnet ringdown atlas; DECIGO claim does not survive |
 | [[primordial-black-holes-are-5d]] | Dark Dimension: standard PBH channels sit below ~$10^{23}$ g, so 5D; title is a mass ceiling |
+| [[spinless-modular-bootstrap-large-c]] | Large-$c$ spinless gap $\le c/9.1266$; does not reach the BTZ line $c/12$ |
+| [[hawking-page-weak-coupling]] | $\mathcal{N}=4$ quartic coefficient negative; Hawking–Page starts first order at weak coupling |
+| [[algebraic-quantization-gravity-null-cone]] | Null-cone diamonds recover $A/4$ and $106/45$; finite states are conditional |
 
 ### Concepts
 | Page | Summary |
@@ -212,6 +216,7 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[big-ring-ultra-large-structure]] | ~400 Mpc Mg II ring |
 | [[mond-external-field-sparc]] | SPARC EFE matches environment field |
 | [[euclid-high-z-quasar-census]] | Euclid multiplies z>7 quasars |
+| [[euclid-quasar-z8-j1504]] | First $z=8.13$ quasar; ~$3.6\times10^8\,M_\odot$ coasting at ~0.26 Eddington |
 | [[gw170817-jet-hubble]] | GW170817 jet geometry & H0 |
 | [[gigaparsec-anisotropic-structures]] | Gpc-scale anisotropic structures |
 | [[gamma-glow-pbh-detector]] | Diffuse gamma glow as PBH probe |
@@ -284,6 +289,7 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | Page | Summary |
 | --- | --- |
 | [[snv-super-coherent-excitation]] | SUPER control of diamond SnV |
+| [[nv-charge-equilibration-tunneling]] | NV$^-$ recharges by tunneling from N; temperature-flat; distance sets the clock |
 | [[siv-hydrostatic-strain-symmetry]] | SiV strain symmetry flip |
 | [[photonic-supersolid]] | Polariton supersolid |
 | [[quantum-metallurgy-cdw]] | Hexatic CDW melting |
@@ -374,6 +380,7 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[heavy-quark-non-gaussian-transport]] | Heavy-quark kick tails are lopsided; no collider shift |
 | [[lhcb-b0-mumu-run3]] | $B^0\to\mu^+\mu^-$ at 3.0σ; rates match the Standard Model |
 | [[gluon-production-cgc-bcfw]] | Off-shell recursion re-derives the known dilute–dense amplitude |
+| [[atlas-qcd-instanton-search]] | 3.5σ soft excess in low-pileup data; shape only; flavor tag unused |
 
 ### Concepts
 | Page | Summary |
@@ -447,6 +454,7 @@ Graduated from Islands (2026-08-29): paper list for engines / CR / multimessenge
 | [[sgr-a-pevatron-magnetic-penrose]] | Sgr A* magnetic Penrose PeVatron; energy scale holds, flux omits decay odds |
 | [[grb-220706a-month-long-engine]] | GRB 220706A X-ray flares to ~27 rest-frame days; SN claim is dust-fragile |
 | [[hypersoft-x-ray-sources]] | 84 Chandra sources below 0.3 keV; luminosity is a temperature assumption |
+| [[cas-a-jwst-dust-clumps]] | One grain per Cas A clump; widespread silica favors a shell merger, qualitatively |
 
 ---
 
@@ -492,6 +500,7 @@ Graduated from Islands (2026-08-29 audit): large multi-paper shelf with a clear 
 | [[coleoid-3d-genome-architecture]] | Squid/octopus loops reinvented; one deletion shrinks embryonic brains |
 | [[orbformer-wavefunction-foundation-model]] | One ab initio model across molecules, including bond breaking |
 | [[electron-hole-migrate-molecule]] | Attosecond XFEL movie of hole migration; ~7 fs coherence |
+| [[water-ultrafast-double-dissociation]] | ~550 eV: Auger lines are singlet atomic O, not OH; both H atoms not directly seen |
 
 ---
 
@@ -529,6 +538,14 @@ True one-offs that fail the graduation bar (≥2–3 related papers + clear sect
 | --- | --- |
 | [[life2-telescope-array-biosignatures]] | Life 2.0: ~900×1 m array for ppm transit biosignatures (concept) |
 | [[tesla-thermoformed-tactile-sensor]] | Tesla US 2026/0310299 A1: two orders for curved robot-skin grids; no device data |
+
+### Geodesy / solid Earth
+
+One-paper shelf (2026-11-28). Synthetic gravimeter forecast: a 45-degree lunar tide is indistinguishable from a frame error. Not atmosphere, not aurora.
+
+| Page | Summary |
+| --- | --- |
+| [[lunar-tidal-frame-degeneracy]] | Cross tide ≡ Moon tilt / 3; formal floors lie once constituent lag is free |
 
 ### Magnetosphere / aurora
 

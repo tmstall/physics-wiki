@@ -38,6 +38,7 @@ In one dimension you cannot walk around someone: collisions are mandatory, so st
 - Cold-atom foundations neighbors: [[problem-of-time-cold-atoms]], [[massive-tunneling-schrodinger-cats]], [[three-body-quantum-company]]
 - 2D moiré fractional optical fingerprints: [[anyon-trions-twisted-mote2]]
 - 1D anyon momentum tails (theory): [[1d-anyons-momentum-tails]]
+- A state-weighted speed limit for continuum fermions, not this holonomy ladder: [[lieb-robinson-1d-continuum-fermions]]
 - Key terms: Lieb–Liniger, Tonks–Girardeau, super-Tonks–Girardeau, Tomonaga–Luttinger liquid, Haldane exclusion statistics, quantum holonomy, Friedel oscillations
 
 - Synthesis: [[amo-quantum-state-control]] (AMO state control)

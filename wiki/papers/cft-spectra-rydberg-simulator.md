@@ -34,6 +34,7 @@ CFT in a finite box predicts a discrete “chord” of excitation energies whose
 - Cold-atom / QI neighbors: [[quantum-state-sculptor]], [[fractional-fermi-sea-1d-bosons]], [[problem-of-time-cold-atoms]]
 - Topology / braids (different angle): [[nonabelian-photonic-braiding]]
 - CFT language cousin (holography): [[qg-deep-dive-2-info-holography]]
+- Large-$c$ spinless bound on the lightest primary, not a measured spectrum: [[spinless-modular-bootstrap-large-c]]
 - Synthesis: [[amo-quantum-state-control]]; light [[condensed-matter-topology-fractionalization]] (criticality / CDW order context)
 
 ## Open questions

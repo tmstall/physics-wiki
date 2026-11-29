@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, chemistry, biotech, catalysis, ultrafast-chemistry]
-last_updated: 2026-10-31
+last_updated: 2026-11-28
 status: synthesis
-related_papers: [boronate-velcro-synthetic-cells, kinetic-barcoding-cas13a, magnesium-benzidine-rearrangement, water-double-life-nanoconfinement, droplet-rewrites-ring, millisecond-pharma-factory, ruthenium-atom-catalysis, bond-breaking-discount, one-bond-inductive-effect, gpu-mass-spectrometry, water-rna-polymerase, enzyme-resistance-tax, cryptochrome-ascorbate-compass, interstellar-sulfur-ice, phosphorus-radical-hydroamination, ultrafast-chemical-shifts, two-lasers-one-reaction, molecular-bias-point, electron-hole-migrate-molecule, desktop-ct-electron-clouds, ch3oh-hcn-3i-atlas-outgassing, orbformer-wavefunction-foundation-model, coleoid-3d-genome-architecture, gravity-stretched-light-solidified-fibers]
+related_papers: [boronate-velcro-synthetic-cells, kinetic-barcoding-cas13a, magnesium-benzidine-rearrangement, water-double-life-nanoconfinement, droplet-rewrites-ring, millisecond-pharma-factory, ruthenium-atom-catalysis, bond-breaking-discount, one-bond-inductive-effect, gpu-mass-spectrometry, water-rna-polymerase, enzyme-resistance-tax, cryptochrome-ascorbate-compass, interstellar-sulfur-ice, phosphorus-radical-hydroamination, ultrafast-chemical-shifts, two-lasers-one-reaction, molecular-bias-point, electron-hole-migrate-molecule, desktop-ct-electron-clouds, ch3oh-hcn-3i-atlas-outgassing, orbformer-wavefunction-foundation-model, coleoid-3d-genome-architecture, gravity-stretched-light-solidified-fibers, water-ultrafast-double-dissociation]
 ---
 
 # Chemistry and Biotech Methods
@@ -27,7 +27,7 @@ Stack them and five threads appear. Stay separate from [[condensed-matter-topolo
 | **B — Catalysis & bonding rules** | What shortens bond-breaking cost or localizes inductive effects? | [[ruthenium-atom-catalysis]], [[bond-breaking-discount]], [[one-bond-inductive-effect]], [[magnesium-benzidine-rearrangement]], [[phosphorus-radical-hydroamination]] |
 | **C — Water & biomachines** | How does water behave in nanoconfinement and active sites? | [[water-double-life-nanoconfinement]], [[water-rna-polymerase]] |
 | **D — Readout & evolution tools** | How do you barcode, score resistance, or accelerate MS? | [[kinetic-barcoding-cas13a]], [[enzyme-resistance-tax]], [[gpu-mass-spectrometry]] |
-| **E — Ultrafast molecular control** | Can light / bias steer one reaction path on molecular timescales? | [[ultrafast-chemical-shifts]], [[two-lasers-one-reaction]], [[molecular-bias-point]] |
+| **E — Ultrafast molecular control** | Can light / bias steer one reaction path on molecular timescales? | [[ultrafast-chemical-shifts]], [[two-lasers-one-reaction]], [[molecular-bias-point]], [[water-ultrafast-double-dissociation]], [[electron-hole-migrate-molecule]] |
 | **Neighbors** | Astrochem ice; avian compass ascorbate null | [[interstellar-sulfur-ice]], [[cryptochrome-ascorbate-compass]] |
 
 **Intuition:** Treat the shelf like a toolbox drawer. Soft compartments change the *reactor*. Catalysis changes the *opcode cost*. Water pages change the *solvent assumptions*. Readout pages change the *telemetry*. Ultrafast pages change the *clock*.
@@ -44,7 +44,7 @@ Stack them and five threads appear. Stay separate from [[condensed-matter-topolo
 
 **D — Tools.** Cas13a kinetic barcodes, evolutionary resistance “tax,” and GPU MS are enabling tech — cite for method, not for a unified biotech theory.
 
-**E — Ultrafast chemistry.** Chemical-shift movies and two-laser / bias-point control sit next to [[ultrafast-optics-and-solid-state-emitters]] without merging: here the *molecule* is the device under test.
+**E — Ultrafast chemistry.** Chemical-shift movies and two-laser / bias-point control sit next to [[ultrafast-optics-and-solid-state-emitters]] without merging: here the *molecule* is the device under test. [[water-ultrafast-double-dissociation]] adds a core-hole stopwatch on gas-phase water: above the oxygen 1s edge the Auger fingerprint is a free singlet oxygen atom, not the OH fragment claimed in 2005. Both hydrogens leaving as atoms is energetically allowed and not coincidence-confirmed. That is a gas-phase clock, not the confined-water rule in Thread C.
 
 **Neighbors.** Interstellar sulfur ice is astrochem; cryptochrome ascorbate null is quantum-biology adjacent to measurement / spin chemistry — keep them labeled as neighbors, not core threads.
 

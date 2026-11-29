@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, quantum-gravity, thermodynamics, quantum-information, foundations]
-last_updated: 2026-10-01
+last_updated: 2026-11-28
 status: synthesis
-related_papers: [quantum-relative-entropy-einstein-equations, gravity-from-entropy, hawking-radiation-charge-shell, evaporating-charged-black-holes, topological-cosmological-constant, temporal-imbalance-gravity, entanglement-islands-page-curves-kerr-ads, geodesic-tessellation-schwarzschild-holography]
+related_papers: [quantum-relative-entropy-einstein-equations, gravity-from-entropy, hawking-radiation-charge-shell, evaporating-charged-black-holes, topological-cosmological-constant, temporal-imbalance-gravity, entanglement-islands-page-curves-kerr-ads, geodesic-tessellation-schwarzschild-holography, algebraic-quantization-gravity-null-cone]
 ---
 
 # Entropic and Information-Theoretic Routes to Gravity
@@ -17,7 +17,9 @@ related_papers: [quantum-relative-entropy-einstein-equations, gravity-from-entro
 
 No single paper owns both. Stack them and three layers appear: (1) **local horizon thermodynamics → Einstein** (Jacobson lineage, now with relative entropy), (2) **horizon-optional entropic/compression frameworks** (GfE analysis), (3) **neighbor constraints** from standard semiclassical BH thermo and exploratory time-first models. The tensions live where “derived Einstein equations” still smuggle in $S=A/4G$, or where compression-error language is mistaken for a drop-in field equation used in precision tests.
 
-**2026-10-01:** [[geodesic-tessellation-schwarzschild-holography]] counts area with a uniform geodesic spray and then *assigns* $1/4G$ per ray to recover Bekenstein–Hawking entropy — a calibration, not a derivation. It belongs next to layer (1) as a cautionary neighbor. [[entanglement-islands-page-curves-kerr-ads]] is the information-paradox cousin (Page curve), not an Einstein-from-entropy derivation.
+**2026-10-01:** [[geodesic-tessellation-schwarzschild-holography]] counts area with a uniform geodesic spray and then *assigns* $1/4G$ per ray to recover Bekenstein–Hawking entropy — a calibration, not a derivation. It belongs next to layer (1) as a cautionary neighbor.
+
+**2026-11-28:** [[algebraic-quantization-gravity-null-cone]] also recovers $A/4$, from a real-time boost at a diamond’s corner, plus Sen’s $106/45$ logarithm. The area term is the same weighting, not a count of states. The finite-dimensional Hilbert space is conditional on trace-level gluing. Do not file it as a completed derivation of Einstein gravity from information. [[entanglement-islands-page-curves-kerr-ads]] is the information-paradox cousin (Page curve), not an Einstein-from-entropy derivation.
 
 This synthesis is **entropic / QI foundations of gravity**. Evaporation endpoints, NEC violation, and double-copy thermality live on [[black-hole-evaporation-energy-conditions]] (constraint library). Massive gravity, warp metrics, MOND, and ontology rewrites live on [[modified-speculative-gravity]]. Strong-field *observations* (waveforms, S-stars) live on [[gravitational-wave-strong-field-probes]] / [[smbh-stellar-encounters]].
 
@@ -31,6 +33,7 @@ This synthesis is **entropic / QI foundations of gravity**. Evaporation endpoint
 | Gravity-from-entropy / compression | Horizon-optional entropy-as-coding-cost framing of gravitational dynamics | [[gravity-from-entropy]] | Speculative / analysis-level |
 | Standard semiclassical BH thermo | Hawking flux, area law, NEC bookkeeping — **inputs and constraints**, not competitors | [[hawking-radiation-charge-shell]], [[evaporating-charged-black-holes]], [[black-hole-thermodynamics]] | Community toolkit |
 | Exploratory time-first / topological $\Lambda$ | Different ontology bolts | [[temporal-imbalance-gravity]], [[topological-cosmological-constant]] | Exploratory neighbors |
+| Null-cone diamonds, algebra first | Glues light-cone regions; recovers $A/4$ and Sen’s $106/45$ from a corner boost | [[algebraic-quantization-gravity-null-cone]] | Finiteness is conditional; clock under challenge; not a microstate count |
 
 **Intuition:** Layer 1 is “fix the Clausius step so QFT doesn’t explode.” Layer 2 is “maybe you never needed the horizon cash register.” Do not mash them into one claim.
 

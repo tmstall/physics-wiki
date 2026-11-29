@@ -33,6 +33,7 @@ Sudden ionization launches a coherent superposition of cation states — a hole 
 
 - Methods / chemistry: [[chemistry-biotech-methods]]
 - Ultrafast sources and probes: [[ultrafast-optics-and-solid-state-emitters]], [[ultrafast-chemical-shifts]]
+- A core-hole clock that records a free oxygen atom, not hole migration: [[water-ultrafast-double-dissociation]]
 
 ## Source
 

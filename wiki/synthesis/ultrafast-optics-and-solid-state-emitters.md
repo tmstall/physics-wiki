@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, ultrafast-optics, nanophotonics, solid-state, quantum-emitters, fieldoscopy]
-last_updated: 2026-10-31
+last_updated: 2026-11-28
 status: synthesis
-related_papers: [ito-nanocrystal-fieldoscopy, attosecond-stm-lightwave, hot-electron-coherent-phonons-ptcu, snv-super-coherent-excitation, siv-hydrostatic-strain-symmetry, tise2-core-level-cdw-excitons, photon-number-optical-analogy-control, evanescent-wave-transverse-spin, topo-chirality-structured-light, freeze-fiber-brillouin, bessy-tes-soft-xray-spectrometer, erte3-competing-cdw-time-domain, mmwave-optical-microcomb, correlated-electrons-xray-hhg, mirror-that-lies-diffractive-concealment, 25gpps-diffractive-microscope, recycling-idler-quantum-superresolution, desktop-ct-electron-clouds, woven-ferroelectric-domains-optical, narrowband-tunable-euv-soft-xray-harmonics, nonlinear-circular-dichroism-berry-curvature, xuv-stimulated-raman-phase-control-helium]
+related_papers: [ito-nanocrystal-fieldoscopy, attosecond-stm-lightwave, hot-electron-coherent-phonons-ptcu, snv-super-coherent-excitation, siv-hydrostatic-strain-symmetry, tise2-core-level-cdw-excitons, photon-number-optical-analogy-control, evanescent-wave-transverse-spin, topo-chirality-structured-light, freeze-fiber-brillouin, bessy-tes-soft-xray-spectrometer, erte3-competing-cdw-time-domain, mmwave-optical-microcomb, correlated-electrons-xray-hhg, mirror-that-lies-diffractive-concealment, 25gpps-diffractive-microscope, recycling-idler-quantum-superresolution, desktop-ct-electron-clouds, woven-ferroelectric-domains-optical, narrowband-tunable-euv-soft-xray-harmonics, nonlinear-circular-dichroism-berry-curvature, xuv-stimulated-raman-phase-control-helium, nv-charge-equilibration-tunneling]
 ---
 
 # Ultrafast Optics and Solid-State Emitters
@@ -70,11 +70,12 @@ This synthesis is **probe/control hardware at light’s own timescale**. Enginee
 
 ## Thread B — Solid-state quantum emitters
 
-**Papers:** [[snv-super-coherent-excitation]], [[siv-hydrostatic-strain-symmetry]]  
+**Papers:** [[snv-super-coherent-excitation]], [[siv-hydrostatic-strain-symmetry]], [[nv-charge-equilibration-tunneling]]  
 **Concepts:** [[color-centers]], [[silicon-vacancy]]
 
 - [[snv-super-coherent-excitation]]: two far-detuned picosecond pulses coherently invert SnV without parking on resonance — SUPER control as a laser-trick for diamond defects.
 - [[siv-hydrostatic-strain-symmetry]]: DFT (r²SCAN) maps how hydrostatic compression smoothly tunes SiV⁻ optical and hyperfine properties / symmetry.
+- [[nv-charge-equilibration-tunneling]]: after NV⁻ is ionized, the electron tunnels back from a nearby nitrogen. Temperature barely matters; nitrogen distance sets a clock from nanoseconds to hours. That is charge recovery, not an optical drive. Absolute times are a two-sample fit.
 
 **Intuition:** Color centers are atom-like qubits in a rock. Thread B asks how you **drive** them (SUPER) and **tune** them (strain), not how you prepare a lattice NOON cat ([[amo-quantum-state-control]]).
 

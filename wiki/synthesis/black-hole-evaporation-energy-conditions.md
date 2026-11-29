@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, black-holes, semiclassical-gravity, general-relativity]
-last_updated: 2026-10-01
+last_updated: 2026-11-28
 status: synthesis
-related_papers: [evaporating-charged-black-holes, hawking-radiation-charge-shell, frozen-in-gravitational-fields, quantum-jamming, pre-bang-leftovers, black-hole-third-law-violation, qg-deep-dive-2-info-holography, qg-deep-dive-3-holographic-codes, warp-drive-positive-energy, quantum-relative-entropy-einstein-equations, bh-thermo-far-from-equilibrium, entanglement-islands-page-curves-kerr-ads, looking-inside-a-quantum-black-hole]
+related_papers: [evaporating-charged-black-holes, hawking-radiation-charge-shell, frozen-in-gravitational-fields, quantum-jamming, pre-bang-leftovers, black-hole-third-law-violation, qg-deep-dive-2-info-holography, qg-deep-dive-3-holographic-codes, warp-drive-positive-energy, quantum-relative-entropy-einstein-equations, bh-thermo-far-from-equilibrium, entanglement-islands-page-curves-kerr-ads, looking-inside-a-quantum-black-hole, hawking-page-weak-coupling]
 ---
 
 # Black Hole Evaporation, Energy Conditions, and Regular Endpoints
@@ -22,6 +22,8 @@ A separate *origin* thread — not covered in the routes below — is early-univ
 **Foundations addendum (2026-09-05):** [[bh-thermo-far-from-equilibrium]] rebuilds the first law for finite, far-from-equilibrium processes and puts dynamical entropy on a **marginally trapped surface** (quasi-local), not the teleological event horizon. That strengthens the “what surface carries entropy mid-process?” question that Routes 1–3 already touch when horizons move. See also [[black-hole-thermodynamics]] and [[entropic-information-gravity]].
 
 **Islands / Page curve (2026-09-20):** [[entanglement-islands-page-curves-kerr-ads]] extends the island rule to Kerr-AdS and shows the Page curve can inherit a **jump** from the swallow-tail phase structure — ensemble-dependent bookkeeping, not a new sky observable.
+
+**Weak-coupling switch (2026-11-28):** [[hawking-page-weak-coupling]] finds the $\mathcal{N}=4$ quartic coefficient negative, so the gauge-theory cousin of Hawking–Page starts first order where there is no classical geometry. That is a phase diagram at weak coupling. It is not an evaporation endpoint, and an outside group has not reproduced the coefficient.
 
 ---
 

@@ -1654,3 +1654,47 @@ One pending row. Deep Truth memo, not a Framework paper. No matching directive. 
 
 One success, so no separate light lint. Catalog matches disk: 288 papers, 62 concepts, 19 synthesis files (18 hubs + companion). Verdict PASS. Report: `LINT_REPORT_2026-11-22.md`.
 
+## [2026-11-28] ingest | Batch 1 — lunar-tide degeneracy, continuum Lieb–Robinson, water core hole, NV tunneling, modular slope
+
+Headless run (`INGEST_HEADLESS.md`): no triage stop, no batch pause. No matching ingest-directive card. No twins. No existing DOI or title page for any of the five.
+
+### Papers created
+- [[lunar-tidal-frame-degeneracy]] — from `2026-11-08_doi-10.3847-1538-4357-aeacd5_lunar-tidal-frame-degeneracy-sine-quadrature.md`. Islands, geodesy. Cross coefficient ≡ Moon tilt / 3. No data, no detection.
+- [[lieb-robinson-1d-continuum-fermions]] — from `2026-11-13_arxiv-2611.11655_lieb-robinson-bound-1d-continuum-fermions.md`. State-weighted, 1D only, exponentially bent cone.
+- [[water-ultrafast-double-dissociation]] — from `2026-11-19_doi-10.1103-c1hm-82p2_water-ultrafast-double-dissociation.md`. Singlet atomic oxygen, not OH. Two H atoms not coincidence-confirmed.
+- [[nv-charge-equilibration-tunneling]] — from `2026-11-19_doi-10.1103-l3yf-k48t_nv-charge-equilibration-tunneling.md`. Temperature-flat tunnel from nitrogen. Absolute times are a fit.
+- [[spinless-modular-bootstrap-large-c]] — from `2026-11-20_hexagon-2611.00174v1_spinless-modular-bootstrap-large-c.md`. Large-$c$ slope 9.1266. Deep dive folded into the page. Does not reach $c/12$.
+
+### Hubs touched
+- Concepts: [[color-centers]] (NV charge clock added; no new concept stub)
+- Synthesis: [[chemistry-biotech-methods]] (Thread E), [[ultrafast-optics-and-solid-state-emitters]] (Thread B)
+- No new synthesis hub. Lunar tide stays an Islands singleton. Lieb–Robinson and the modular slope do not get concept stubs.
+
+### Catalog
+- Papers **288 → 293** · Concepts 62 · Synthesis 18
+- Successes this run: 5. Queue remaining: 5 pending.
+
+## [2026-11-28] ingest | Batch 2 — weak-coupling Hawking–Page, null-cone gravity, Euclid J1504, ATLAS instantons, Cas A dust
+
+Headless run continued with no pause. No matching ingest-directive card. No twins. No existing DOI or title page for any of the five. Deep dives stay inside the paper pages.
+
+### Papers created
+- [[hawking-page-weak-coupling]] — from `2026-11-20_hexagon-2611.00175v1_hawking-page-transition-weak-coupling.md`. $\mathcal{N}=4$ quartic coefficient negative. Computation, not a proof that the line stays first order at all couplings.
+- [[algebraic-quantization-gravity-null-cone]] — from `2026-11-25_arxiv-2611.34924_algebraic-quantization-gravity-null-cone_rev3.md`. $A/4$ and $106/45$ check. Finite diamond states are conditional on trace gluing.
+- [[euclid-quasar-z8-j1504]] — from `2026-11-25_doi-10.1051-0004-6361-202662243_euclid-quasar-z8-j1504.md`. $z=8.129$. Mass is a calibration range around $3.6\times10^8\,M_\odot$. Not the 31-quasar census.
+- [[atlas-qcd-instanton-search]] — from `2026-11-27_arxiv-2611.22092_atlas-qcd-instanton-search-low-mass-isotropic.md`. 3.5σ systematic-limited shape excess. Not an instanton discovery.
+- [[cas-a-jwst-dust-clumps]] — from `2026-11-28_doi-10.3847-2041-8213-aea901_cas-a-jwst-dust-clumps-shell-merger.md`. One grain family per clump. Shell merger is a qualitative consistency check.
+
+### Hubs touched
+- Concepts: [[black-hole-thermodynamics]] (weak-coupling sign; area law is weighting, not a microstate count)
+- Synthesis: [[black-hole-evaporation-energy-conditions]], [[entropic-information-gravity]], [[black-hole-feedback-and-changing-look-agn]], [[nuclear-dense-matter-precision]], [[high-energy-astrophysics-multimessenger]]
+- No new concept stub. No new synthesis hub.
+
+### Catalog
+- Papers **293 → 298** · Concepts 62 · Synthesis 18
+- Successes this run: 10. Queue remaining: 0 pending.
+
+## [2026-11-28] lint | Full lint after empty queue
+
+Ten successes, so the light lint is the full lint. Catalog matches disk: 298 papers, 62 concepts, 19 synthesis files (18 hubs + companion). Verdict PASS. Report: `LINT_REPORT_2026-11-28.md`.
+

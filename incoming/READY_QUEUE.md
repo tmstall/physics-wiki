@@ -1,7 +1,7 @@
 # READY_QUEUE
 
-staged_at: 2026-11-22
-notes: Staged by automation ingest-wiki.ps1 (2026-11-22). Build/Grok consumes pending rows.
+staged_at: 2026-11-28
+notes: Staged by automation ingest-wiki.ps1 (2026-11-28). Build/Grok consumes pending rows.
 
 | status | filename | staged_at | notes |
 | --- | --- | --- | --- |
@@ -130,3 +130,13 @@ notes: Staged by automation ingest-wiki.ps1 (2026-11-22). Build/Grok consumes pe
 | done | 2026-11-12_ymgroup-assessment-1_openai-yang-mills-validation.md | 2026-11-15 | folded into [[yang-mills-existence-mass-gap]]; not a second page |
 | done | 2026-11-13_doi-10.1186-s12940-026-01288-6_icbe-emf-whole-body-emf-limits-ntp.md | 2026-11-15 | [[icbe-emf-whole-body-limits]] |
 | done | 2026-11-21_deep-truth_nvidia-board-jensen-huang-exit.md | 2026-11-22 | [[nvidia-board-jensen-huang-exit]] |
+| done | 2026-11-08_doi-10.3847-1538-4357-aeacd5_lunar-tidal-frame-degeneracy-sine-quadrature.md | 2026-11-28 | [[lunar-tidal-frame-degeneracy]] |
+| done | 2026-11-13_arxiv-2611.11655_lieb-robinson-bound-1d-continuum-fermions.md | 2026-11-28 | [[lieb-robinson-1d-continuum-fermions]] |
+| done | 2026-11-19_doi-10.1103-c1hm-82p2_water-ultrafast-double-dissociation.md | 2026-11-28 | [[water-ultrafast-double-dissociation]] |
+| done | 2026-11-19_doi-10.1103-l3yf-k48t_nv-charge-equilibration-tunneling.md | 2026-11-28 | [[nv-charge-equilibration-tunneling]] |
+| done | 2026-11-20_hexagon-2611.00174v1_spinless-modular-bootstrap-large-c.md | 2026-11-28 | [[spinless-modular-bootstrap-large-c]] |
+| done | 2026-11-20_hexagon-2611.00175v1_hawking-page-transition-weak-coupling.md | 2026-11-28 | [[hawking-page-weak-coupling]] |
+| done | 2026-11-25_arxiv-2611.34924_algebraic-quantization-gravity-null-cone_rev3.md | 2026-11-28 | [[algebraic-quantization-gravity-null-cone]] |
+| done | 2026-11-25_doi-10.1051-0004-6361-202662243_euclid-quasar-z8-j1504.md | 2026-11-28 | [[euclid-quasar-z8-j1504]] |
+| done | 2026-11-27_arxiv-2611.22092_atlas-qcd-instanton-search-low-mass-isotropic.md | 2026-11-28 | [[atlas-qcd-instanton-search]] |
+| done | 2026-11-28_doi-10.3847-2041-8213-aea901_cas-a-jwst-dust-clumps-shell-merger.md | 2026-11-28 | [[cas-a-jwst-dust-clumps]] |
