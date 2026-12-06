@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "fcc5672d4a162d7d",
+        "id": "c74cd00e1677b53b",
         "type": "tabs",
         "children": [
           {
-            "id": "d8e3c86abd232caf",
+            "id": "de50ff611b43d56e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/index.md",
-                "mode": "preview",
+                "file": "wiki/synthesis/entropic-information-gravity.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "entropic-information-gravity"
             }
           }
         ]
@@ -40,7 +40,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical",
+                "sortOrder": "byModifiedTime",
                 "autoReveal": false,
                 "showSearch": true,
                 "searchQuery": ""
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 388.5
   },
   "right": {
     "id": "17eb6608e7d9bb90",
@@ -201,52 +201,54 @@
       "bases:Create new base": false
     }
   },
-  "active": "d8e3c86abd232caf",
+  "active": "de50ff611b43d56e",
   "lastOpenFiles": [
-    "index.md",
-    "wiki/log.md",
-    "LINT_REPORT_2026-08-22.md",
-    "LINT_REPORT_2026-09-20.md",
-    "_finish_wave_0920.py",
-    "LINT_REPORT_2026-08-16.md",
-    "LINT_REPORT_2026-09-05.md",
-    "LINT_REPORT_2026-09-12.md",
-    "wiki/synthesis/amo-quantum-state-control.md",
-    "wiki/papers/zz-entanglement-higgs-decays.md",
-    "wiki/papers/topology-of-the-universe.md",
-    "wiki/papers/lbt-yp-primordial-helium.md",
-    "wiki/papers/unconventional-materials-light-dm.md",
-    "wiki/papers/rapid-orbital-decay-erassu-j060839.md",
-    "wiki/papers/entanglement-islands-page-curves-kerr-ads.md",
+    "raw/analyses/2026-10-14_arxiv-2410.23068_sign-changing-dark-energy-teleparallel-gravity.md",
     "wiki/index.md",
-    "wiki/papers/tc-vertical-alignment.md",
-    "incoming/New/ODT/Woven ferroelectric domains and optical control.odt",
-    "incoming/New/Woven ferroelectric domains and optical control.md",
-    "incoming/New/ODT/Watching an Electron Hole Migrate Across a Molecule in Real Time.odt",
-    "incoming/New/Watching an Electron Hole Migrate Across a Molecule in Real Time.md",
-    "incoming/New/ODT/Vacuum birefringence in magnetar X-rays.odt",
-    "incoming/New/Vacuum birefringence in magnetar X-rays.md",
-    "incoming/New/ODT/The Missing Watts of the Tarantula.odt",
-    "incoming/New/The Missing Watts of the Tarantula.md",
-    "incoming/New/ODT/The 25-Gigapixel-Per-Second Microscope.odt",
-    "incoming/New/The 25-Gigapixel-Per-Second Microscope.md",
-    "incoming/New/ODT/Recycling the Idler.odt",
-    "incoming/New/Recycling the Idler.md",
-    "incoming/New/ODT/Light-induced topological band inversion in SnTe.odt",
-    "incoming/New/Light-induced topological band inversion in SnTe.md",
-    "incoming/New/ODT/Google DeepMind Cracks the Hurricane Forecasting Bottleneck.odt",
-    "incoming/New/Google DeepMind Cracks the Hurricane Forecasting Bottleneck.md",
-    "incoming/New/ODT/Extracting reasoning traces from proprietary LLMs.odt",
-    "incoming/New/Extracting reasoning traces from proprietary LLMs.md",
-    "incoming/New/Desktop CT Scanner for Electron Clouds.md",
+    "incoming/md/2026-11-30_arxiv-1209.3304_swingle-large-n-mera-holographic-spacetimes.md",
+    "incoming/md/2026-11-30_arxiv-1209.3304_swingle-large-n-mera-holographic-spacetimes_DD-2_2026-12-05.md",
+    "incoming/md/2026-12-05_podcast_lex-fridman-506-kokotajlo-superintelligent-ai.md",
+    "incoming/automation/scratch/work/20261204-164259_ingest/run.log",
+    "incoming/automation/scratch/work/20261204-164259_ingest",
+    "incoming/automation/queue/ingest.lock",
+    "incoming/automation/scratch/ingest.lock.test-2026-12-03",
+    "incoming/automation/scratch/_patch_lock_2026-12-03.py",
+    "incoming/automation/scratch/sync-gate.ps1.bak-2026-12-03",
+    "incoming/automation/scratch/ingest-wiki.ps1.bak-2026-12-03",
+    "incoming/automation/queue/ingest.lock.stale-2026-11-28",
+    "incoming/md/2026-12-02_deep-dive_dark-matter-axions.md",
+    "wiki/papers/evaporating-charged-black-holes.md",
+    "raw/analyses/2026-11-28_doi-10.3847-2041-8213-aea901_cas-a-jwst-dust-clumps-shell-merger.md",
+    "raw/analyses/2026-11-19_doi-10.1103-c1hm-82p2_water-ultrafast-double-dissociation.md",
+    "index.md",
+    "wiki/papers/filming-plasma-birth.md",
+    "wiki/concepts/warm-dense-matter.md",
+    "wiki/synthesis/plasma-hed-lab.md",
+    "wiki/papers/beam-driven-plasma-mirror.md",
+    "wiki/synthesis/entropic-information-gravity.md",
+    "wiki/papers/geodesic-tessellation-schwarzschild-holography.md",
+    "wiki/concepts/black-hole-interiors.md",
+    "wiki/synthesis/dark-matter-detection-channels.md",
+    "wiki/papers/axion-detector-quantum-erasure.md",
+    "incoming/md/2026-11-08_doi-10.1007-jhep08-2026-106_gluon-production-cgc-bcfw.md",
+    "incoming/md/2026-11-08_doi-10.1007-jhep08-2026-106_gluon-production-cgc-bcfw_deepdive-pending.md",
+    "file:C:/Users/tmsta/Desktop/Recipes-Cheat-Sheet.md",
+    "incoming/md/2026-11-27_arxiv-2611.22092_atlas-qcd-instanton-search-low-mass-isotropic.md",
+    "LINT_REPORT_2026-11-28.md",
+    "wiki/papers/euclid-quasar-z8-j1504.md",
+    "wiki/papers/algebraic-quantization-gravity-null-cone.md",
+    "incoming/automation/scratch/work/20261128-203626_ingest/grok-out.txt",
+    "raw/analyses/figures/lemm-2611.11655_fig3.png",
+    "raw/analyses/figures/lemm-2611.11655_fig2.png",
+    "raw/analyses/figures/lemm-2611.11655_fig1.png",
+    "raw/analyses/figures/eser-aeacd5_analyst-floor.png",
+    "raw/analyses/figures/eser-aeacd5_fig9.png",
+    "raw/analyses/figures/eser-aeacd5_fig8.png",
+    "raw/analyses/figures/eser-aeacd5_fig2.png",
+    "incoming/automation/scratch/work/20261128-203626_ingest/run.log",
     "incoming/New/_odt_media/Pictures/10000000000009BC00000856975079FF.png",
     "incoming/New/_odt_media/Pictures/100000000000035200000277FC753F76.jpg",
     "incoming/New/_odt_media/Pictures/10000000000003520000014EF143FCA9.png",
-    "Untitled.canvas",
-    "SpaceX_exported_data/ttl/30d/export_data/0b555e90-6d15-442d-a448-aaaf8951e557/prod-mc-asset-server/smflym6SHPvsBPOl-profile-picture.webp",
-    "SpaceX_exported_data/ttl/30d/export_data/0b555e90-6d15-442d-a448-aaaf8951e557/prod-mc-asset-server/ndvVH00uaQ5xl889-profile-picture.webp",
-    "SpaceX_exported_data/ttl/30d/export_data/0b555e90-6d15-442d-a448-aaaf8951e557/prod-mc-asset-server/fqed5OrQsIKMnSfA-profile-picture.webp",
-    "SpaceX_exported_data/ttl/30d/export_data/0b555e90-6d15-442d-a448-aaaf8951e557/prod-mc-asset-server/NJlQQ5ApTOvwFYI7-profile-picture.webp",
-    "SpaceX_exported_data/ttl/30d/export_data/0b555e90-6d15-442d-a448-aaaf8951e557/prod-mc-asset-server/GuSJKMWCjNQdNbEr-profile-picture.webp"
+    "Untitled.canvas"
   ]
 }

@@ -31,9 +31,45 @@ $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'pipeline-lib.ps1')
 Initialize-PipelineEnv
 
-# Single-instance lock (auto-ingest + manual share queue\ingest.lock)
+# Single-instance lock (auto-ingest + manual share queue\ingest.lock).
+# Exclusive while we run; finally removes ingest.lock only if it still records our PID.
+# A leftover file whose PID is not a running pwsh/powershell process is stale:
+# rename it to ingest.lock.stale-<yyyy-MM-dd-HHmm> (never delete stale locks) and continue.
+function Get-IngestLockPid([string]$LockPath) {
+    if (-not (Test-Path -LiteralPath $LockPath)) { return $null }
+    $t = [IO.File]::ReadAllText($LockPath)
+    if ($t -match 'pid\s+(\d+)') { return [int]$Matches[1] }
+    return $null
+}
+function Test-IngestLockPidLive($ProcId) {
+    if ($null -eq $ProcId) { return $false }
+    $proc = Get-Process -Id $ProcId -ErrorAction SilentlyContinue
+    if (-not $proc) { return $false }
+    return @('pwsh', 'powershell', 'powershell_ise') -contains $proc.ProcessName
+}
+function Move-StaleIngestLock([string]$LockPath) {
+    $stamp = Get-Date -Format 'yyyy-MM-dd-HHmm'
+    $dest = "$LockPath.stale-$stamp"
+    if (Test-Path -LiteralPath $dest) {
+        $dest = "$LockPath.stale-$stamp-" + (Get-Date -Format 'ss')
+    }
+    if (Test-Path -LiteralPath $dest) {
+        $dest = "$LockPath.stale-$stamp-" + [guid]::NewGuid().ToString('N').Substring(0, 6)
+    }
+    Move-Item -LiteralPath $LockPath -Destination $dest
+    Write-Host "ingest-wiki: renamed stale lock to $(Split-Path $dest -Leaf)"
+}
+
 $ingestLockPath = Join-Path $script:QueueDir 'ingest.lock'
 New-Item -ItemType Directory -Path $script:QueueDir -Force | Out-Null
+if (Test-Path -LiteralPath $ingestLockPath) {
+    $existingPid = $null
+    try { $existingPid = Get-IngestLockPid $ingestLockPath } catch { }
+    if (-not (Test-IngestLockPidLive $existingPid)) {
+        Write-Host "ingest-wiki: stale lock (pid $existingPid not running), renaming and continuing."
+        Move-StaleIngestLock $ingestLockPath
+    }
+}
 try {
     $script:IngestLock = [IO.File]::Open($ingestLockPath, 'OpenOrCreate', 'ReadWrite', 'None')
 } catch {
@@ -445,7 +481,18 @@ try {
     throw
 }
 } finally {
-    if ($script:IngestLock) { try { $script:IngestLock.Close() } catch { } }
+    if ($script:IngestLock) {
+        try { $script:IngestLock.Close() } catch { }
+        $script:IngestLock = $null
+    }
+    if (Test-Path -LiteralPath $ingestLockPath) {
+        try {
+            $lockPid = Get-IngestLockPid $ingestLockPath
+            if ($null -ne $lockPid -and $lockPid -eq $PID) {
+                Remove-Item -LiteralPath $ingestLockPath -Force
+            }
+        } catch { }
+    }
 }
 if ($null -eq $script:IngestExitCode) { $script:IngestExitCode = 1 }
 exit $script:IngestExitCode

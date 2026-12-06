@@ -7,7 +7,27 @@ param([string]$Repo = 'C:\Users\tmsta\Documents\Projects\Physics-Wiki')
 $ErrorActionPreference = 'Stop'
 try {
     if (-not (Test-Path (Join-Path $Repo '.git'))) { Write-Output 'GATE: repo not found'; exit 20 }
-    if (Test-Path (Join-Path $Repo 'incoming\automation\queue\ingest.lock')) { Write-Output 'GATE: ingest running, skip'; exit 0 }
+    $lockPath = Join-Path $Repo 'incoming\automation\queue\ingest.lock'
+    if (Test-Path -LiteralPath $lockPath) {
+        $lockPid = $null
+        $live = $false
+        try {
+            $text = [IO.File]::ReadAllText($lockPath)
+            if ($text -match 'pid\s+(\d+)') { $lockPid = [int]$Matches[1] }
+            if ($null -ne $lockPid) {
+                $proc = Get-Process -Id $lockPid -ErrorAction SilentlyContinue
+                if ($proc -and @('pwsh', 'powershell', 'powershell_ise') -contains $proc.ProcessName) {
+                    $live = $true
+                }
+            }
+        } catch { }
+        if ($live) {
+            Write-Output 'GATE: ingest running, skip'
+            exit 0
+        }
+        $pidLabel = if ($null -ne $lockPid) { "$lockPid" } else { 'unknown' }
+        Write-Output "GATE: stale lock (pid $pidLabel not running), ignoring"
+    }
     Set-Location $Repo
     $lint = @(Get-ChildItem -Path $Repo -Filter 'LINT_REPORT_*.md' -File -ErrorAction SilentlyContinue | ForEach-Object { $_.Name })
     $paths = @('wiki/', 'AGENTS.md') + $lint
