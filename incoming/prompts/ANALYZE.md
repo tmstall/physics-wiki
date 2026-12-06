@@ -179,7 +179,7 @@ Explanatory flow fixed §§3–4. Remaining Claude wins were **Assumption Audit,
 - When the paper explicitly compares against rival claims or catalogs, give that comparison its own short subsection — specialists read for adjudication.
 - Keep “capability / forecast” vs “measurement achieved” separated in title, §5, takeaways, and §9 (classic failure mode: spin-sensitive star → “spin measured”).
 - **Theory / foundations Letters:** name what is **proven** vs **imported** vs **assembled from prior math** (e.g. area law imported; coherent-state relative entropy on horizons often leans on prior modular results). Predictive Content will often be “relabels rather than predicts” — say so as a finding.
-- **Deep-dive appendix (optional but encouraged)** when the paper is modular-theory / algebraic-QFT heavy or the reader has already asked unpacking questions: after §9, add `## Appendix — Deep-Dive` covering modular/KMS-from-zero, key geometric identifications, and each load-bearing step in slower motion. Spine §§1–9 first; pedagogy second.
+- **Deep-dive appendix (optional but encouraged)** when the paper is modular-theory / algebraic-QFT heavy or the reader has already asked unpacking questions: after §9, add `## Appendix — Deep-Dive` covering modular/KMS-from-zero, key geometric identifications, and each load-bearing step in slower motion. Spine §§1–9 first; pedagogy second. This applies only to pedagogy written during the analyze pass itself. Interactive deep-dive sessions after the analysis go in separate companion files (`<stem>_DD-N_<date>.md`) per [`DEEP_DIVE.md`](DEEP_DIVE.md), never appended to the analysis.
 - **ASTRID bakeoff lesson:** Claude beat Grok on Audit / §5 / §6 *coverage density* (BHAD >1 dex, seed free-parameter watch, non-monotonic bias as headline novelty, specific falsifiable $k$ and mass cuts). Keep those **topic** rules. v2 of the Grok ASTRID file then failed by paraphrasing Claude’s Watch/§5/§6 almost line-for-line — that is not allowed; v3 rewrote those sections independently. Gap labels ≠ reusable sentences.
 
 ---
@@ -204,7 +204,7 @@ Use [`../analysis-pack/RUBRIC.md`](../analysis-pack/RUBRIC.md). Be harsh on D11 
 | --- | --- |
 | Draft / bakeoff / gate FAIL | Chat only, or `incoming/analysis-pack/bakeoff/` if user asks to save |
 | Gate PASS (default complete) | (1) `incoming/md/g_YYYY-MM-DD_<id>_<slug>.md` (**`g_` prefix** = Grok) **and** (2) sync copy to Google Drive `G:\My Drive\Technical Papers\Analyses\` (same basename) so Obsidian on tablet/elsewhere can open it |
-| After staging | Human/Cowork runs **`copy`**; Build later runs **`ingest`** |
+| After staging | Human/Claude runs **`copy`** (or `copy <name> …`); Claude or Build later runs **`ingest`** (or `ingest <name> …`) |
 
 Do not auto-`copy` or auto-`ingest` from this trigger.
 

@@ -3,14 +3,36 @@
 Paste into Grok Build (or bind these trigger strings).  
 You operate under repo-root `AGENTS.md`. Paths: `incoming/PIPELINE.md`.
 
-**Purpose:** Interactive Q&A on a paper analysis, with every Deep Dive question and answer **appended into the analysis markdown** so Obsidian reading stays self-contained and restartable. Multiple deep-dive sessions **concatenate** on the same file.
+**Purpose:** Interactive Q&A on a paper analysis. **Convention (adopted 2026-12-05):** each deep-dive session is written to its **own companion file** next to the analysis, never appended to the analysis itself. The analysis stays fixed once written; deep dives can be closed at any good stopping point, staged by `copy`, and folded into the wiki by `ingest` without ever modifying `raw/`. Continuing a topic later opens the next DD number.
+
+Applies to every analyzer: Grok Build sessions and Claude chat sessions (e.g. the Deep Dive Conversations project) alike. A Claude chat deep dive writes or updates its DD file at logical points via the device shell, not only at the end.
+
+**Companion file name:** `<analysis-stem>_DD-N_YYYY-MM-DD.md` in the `incoming/md/` root, e.g. `2026-11-30_arxiv-1209.3304_swingle-large-n-mera-holographic-spacetimes_DD-2_2026-12-05.md`. `N` = 1 + the highest DD number already used for that analysis, counting embedded legacy deep-dive sections/appendices as DD-1…; the date is the session start.
+
+**Companion file frontmatter:**
+
+```yaml
+---
+type: deep-dive
+parent_analysis: <analysis basename>.md
+dd: N
+status: open          # open | closed
+analyzer: Claude      # Claude | Grok
+started: YYYY-MM-DDTHH:MM
+ended:                # set on close
+covers: [ ... ]       # sections/steps discussed
+candidates_done: [ ]  # Deep Dive candidate texts answered here
+---
+```
+
+Legacy: older analyses may contain embedded `## Deep Dive —` or `## Appendix — Deep-Dive` sections. Leave them in place; they still count toward numbering and toward which candidates are done.
 
 ---
 
 ## Hard rules
 
 - **Never modify `raw/`.**
-- Deep-dive writes happen **only** on a file in **`incoming/md/` root** (not `archive/`, not `_to_delete/`, not `wiki/`, not `analysis-pack/` unless the user explicitly overrides).
+- Deep-dive writes happen **only** in the session's companion DD file in the **`incoming/md/` root**. **Never edit the analysis file** (not even candidate checkboxes), and never write to `archive/`, `_to_delete/`, `wiki/`, or `analysis-pack/` unless the user explicitly overrides.
 - Answers are part of the analysis record (concept unpacking), not a separate wiki page — unless the user later asks to promote something into `wiki/concepts/`.
 - Do **not** auto-`copy` or auto-`ingest`.
 
@@ -45,35 +67,32 @@ Fuzzy-ok: basename, stem, or unique substring. Prefer exact basename match under
 4. If ambiguous: list candidates and **STOP**.
 5. If not found: say so and **STOP**.
 
-**Open or resume a Deep Dive section**
+**Open or resume a DD companion file**
 
-- Scan the file for `## Deep Dive —` headings.
-- If the **last** Deep Dive section has `**Status:** open` → **resume** it (restart-friendly).
-- Else **append** a new section at end of file (after §9 / prior deep dives / footer):
+- Look in the `incoming/md/` root for `<analysis-stem>_DD-*.md`.
+- If one has `status: open` → **resume** it (restart-friendly).
+- Else **create** a new companion file with the frontmatter above, then this body:
 
 ```markdown
 ---
 
-## Deep Dive — YYYY-MM-DD (session N)
+# Deep Dive DD-N — <paper short title>
 
-**Status:** open
-**Analyzer:** Grok
-**Started:** YYYY-MM-DDTHH:MM (local)
 **Source analysis:** `basename.md`
 
-*Ask questions in chat. Each Q&A is written into this section. Say `end deep dive` when finished.*
+*Ask questions in chat. Each Q&A is written into this file. Say `end deep dive` at any good stopping point.*
 
 ```
 
-- `N` = 1 + count of existing `## Deep Dive —` sections in the file.
-- Confirm in chat: `Deep dive open on incoming/md/<name> (session N, resumed|new).`
+- Optional first section `## Wiki context`: a short map of related wiki pages and why each connects (brief; full cross-linking is ingest's job).
+- Confirm in chat: `Deep dive DD-N open: incoming/md/<companion name> (resumed|new).`
 
 **Then list remaining Deep Dive candidates (required step):**
 
-1. Read `## Deep Dive candidates` in the file (if present). Prefer checkbox form:
+1. Read `## Deep Dive candidates` in the analysis (if present), read-only. An item counts as discussed if it is `- [x]` there (legacy) **or** listed in `candidates_done` of any DD file for this analysis. Checkbox form in the analysis:
    - `- [ ] …` = not yet discussed  
    - `- [x] …` = already discussed (optionally `— session K`)
-2. If candidates use plain bullets with no checkboxes, treat any bullet whose topic is clearly covered by an existing `### Q:` in any Deep Dive section as discussed; treat the rest as open. On first touch, you may normalize open items to `- [ ]` (do not invent new candidates).
+2. If candidates use plain bullets with no checkboxes, treat any bullet whose topic is clearly covered by an existing `### Q:` in any Deep Dive section as discussed; treat the rest as open. Do not edit the analysis to normalize them.
 3. In chat, print only the **undiscussed** ones, numbered:
 
 ```markdown
@@ -92,7 +111,7 @@ Reply with a number to take that candidate, or just ask your own question about 
 **If user picks a candidate** (number, quote, or “do #2”):
 
 1. Treat that bullet’s text as the question theme; answer fully in chat.
-2. Append to the open Deep Dive section:
+2. Append to the open DD file:
 
 ```markdown
 ### Q: <candidate text or tightened one-liner>
@@ -101,13 +120,13 @@ Reply with a number to take that candidate, or just ask your own question about 
 
 ```
 
-3. In `## Deep Dive candidates`, mark that item done: `- [x] … — session N`.
+3. Add that candidate's text to `candidates_done` in the DD file's frontmatter (never edit the analysis).
 4. Re-list **remaining** undiscussed candidates (short), or say “candidates cleared.”
 
 **If user asks a freeform question** (not from the list):
 
 1. Answer in chat (math-light, active voice, systems analogies; Framework reader calibration).
-2. **Immediately append** to the open Deep Dive section:
+2. **Immediately append** to the open DD file:
 
 ```markdown
 ### Q: <user’s question, tightened to one line>
@@ -126,15 +145,13 @@ Reply with a number to take that candidate, or just ask your own question about 
 
 ### `end deep dive`
 
-1. If no open session: say so; stop.
-2. In the open section, set:
-   - `**Status:** closed`
-   - `**Ended:** YYYY-MM-DDTHH:MM (local)`
-3. Optionally add a one-line session summary under the header (`**Session summary:** …`).
-4. **Sync to Google Drive (required):** copy the updated analysis file to  
+1. If no open DD file: say so; stop.
+2. In its frontmatter set `status: closed`, `ended:`, and final `covers:`.
+3. Optionally add a one-line `**Session summary:** …` under the title, and a `## Not covered` list if the dive stopped mid-topic (that list seeds DD-(N+1)).
+4. **Sync to Google Drive (required):** copy the closed DD file to  
    `G:\My Drive\Technical Papers\Analyses\`  
    (same basename). If `G:` is missing, start Google Drive for Desktop (`GoogleDriveFS.exe`) and wait for the mount, then copy. Confirm byte-size match.
-5. Confirm in chat: session N closed · local path · Drive path. File still remains in `incoming/md/` for later `copy` → wiki ingest.
+5. Confirm in chat: DD-N closed · local path · Drive path. The file stays in `incoming/md/`; the next `copy` stages it and `ingest` folds it into the paper's wiki page. Continuing the topic later opens DD-(N+1).
 
 ### Related shortcuts
 
@@ -150,9 +167,9 @@ Typo tolerance: `analaysis` / `analysis`, extra quotes, missing `.md` are fine i
 
 ## Obsidian / restart behavior
 
-- Vault can open `incoming/md/` (and later `raw/analyses/` after copy) — deep dives travel with the analysis.
-- Mid-session crash or new chat: run the same `start deep dive '<file>'` again → resumes the **open** section and continues appending.
-- After `end deep dive`, a later `start deep dive` on the same file starts **session N+1** (concatenated history preserved).
+- Vault can open `incoming/md/` (and later `raw/analyses/` after copy); DD files sort right after their analysis because they share its stem.
+- Mid-session crash or new chat: run the same `start deep dive '<file>'` again → resumes the **open** DD file and continues appending to it.
+- After `end deep dive`, a later `start deep dive` on the same analysis creates **DD-(N+1)**; earlier DD files are never reopened once closed (they may already be in `raw/`).
 
 ---
 
@@ -186,7 +203,8 @@ Candidates section stays in place as a checklist; Deep Dive sessions hold the fu
 ## Anti-patterns
 
 - Do not put deep-dive-only content in chat without writing the file (Obsidian would lose it).
-- Do not overwrite Claude text when deepening a Claude-named file — append only.
+- Do not append to or otherwise edit the analysis file; deep dives live only in DD companion files.
+- Do not reopen a closed DD file; start the next DD number instead.
 - Do not strip or “summarize away” prior Deep Dive sessions.
 - Do not invent paper claims in deep-dive answers; if uncertain, say so and tag *(analyst inference)*.
 - Do not auto-launch into answering all candidates at `start deep dive` — list remaining, then wait.

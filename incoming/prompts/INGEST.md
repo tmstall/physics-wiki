@@ -36,6 +36,17 @@ After each STOP, wait for an explicit user message. Do **not** auto-continue.
 
 ## 1. Build the work queue
 
+### Optional name filter: `ingest <name> [<name> …]`
+
+If the user names one or more analysis groups, the work queue is **only** those groups, and this overrides the READY_QUEUE and fallback rules below:
+
+- Match each `<name>` (basename, stem, arXiv/DOI id, or unique substring, case-insensitive) against `raw/analyses/*.md` and expand it to its group: the analysis plus its deep-dive companions (`<stem>_DD-N_*.md`) and any `g_` twin.
+- A name matching more than one analysis stem, or nothing, → list the candidates and **STOP** before ingesting anything.
+- Order: each parent analysis before its DD companions; groups in the order named.
+- Skip what is already ingested (paper page exists for the analysis; DD basename already in that page's `source_analysis`).
+- Update READY_QUEUE rows for these files as usual; leave every other `pending` row untouched.
+- Batches, pause tokens and lint cadence still apply.
+
 ### Preferred: READY_QUEUE.md
 
 If `incoming/READY_QUEUE.md` exists and has rows with status `pending`:
@@ -74,11 +85,18 @@ Before creating a new `wiki/papers/` page, search wiki + recent logs for:
 - DOI / arXiv id from the analysis filename or body
 - Distinctive title phrases
 
-If a matching paper page already exists: **skip** with a note (do not double-ingest). Mark queue row `skipped_duplicate`. Continue the batch with remaining slots filled from later queue items when possible.
+**Deep-dive companion files are exempt from this duplicate rule** — see “Deep-dive companion files” below. If a matching paper page already exists: **skip** with a note (do not double-ingest). Mark queue row `skipped_duplicate`. Continue the batch with remaining slots filled from later queue items when possible.
 
 **`g_` prefix (Grok vs Claude):** basenames may be `g_YYYY-MM-DD_…` (Grok) or `YYYY-MM-DD_…` (Claude). Strip a leading `g_` only when matching DOI/slug identity — a Grok analysis of the same paper as an already-ingested Claude analysis is still a **duplicate paper page** unless the user explicitly asks to merge deep-dive material into the existing wiki page. Prefer: skip new paper page; optionally offer to fold new `## Deep Dive —` sections into the existing `wiki/papers/` page or leave them only in `raw/analyses/`.
 
 **Deep Dive sections:** `## Deep Dive — YYYY-MM-DD (session N)` blocks are part of the analysis source. On ingest, either (a) summarize key clarifications into the wiki paper / concept hubs, or (b) link/note that deep dives live in the source analysis — do **not** create separate wiki pages per deep-dive session.
+
+**Deep-dive companion files (convention from 2026-12-05):** a file in `raw/analyses/` whose frontmatter says `type: deep-dive` (basename `<analysis-stem>_DD-N_YYYY-MM-DD.md`) is **not** a new paper and never gets its own paper page, even though it shares the paper's DOI/arXiv id.
+1. Resolve `parent_analysis:` to the paper page whose `source_analysis` contains that basename.
+2. If the parent is in the same batch, ingest the parent first. If the parent is neither ingested nor in the batch, mark the row `waiting_parent` and leave it pending.
+3. Append the DD basename to the paper page's `source_analysis` (keep it a single quoted string, `; `-separated as on existing pages) and add or extend a `## Deep dives` section on the paper page: one line per DD file (number, date, what it covered).
+4. Fold the clarifications into the paper page and the relevant concept/synthesis hubs; prefer creating or strengthening multi-paper concept pages the DD material justifies (e.g. `*Wiki seed:*` notes), following the usual no-thin-stub rule.
+5. Log as `## [YYYY-MM-DD] ingest | <Paper short title> DD-N — brief note`.
 
 ---
 
@@ -181,4 +199,4 @@ If the final file lands exactly on a 10-success boundary, run **one** lint only 
 - `raw/` is immutable.
 - Do not ingest undeclared files outside the current batch.
 - Do not auto-loop past pauses.
-- Cowork/`copy` owns staging; you own wiki ingest + lint only.
+- Claude `copy` owns staging; you own wiki ingest + lint only.
