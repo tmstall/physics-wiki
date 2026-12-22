@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, dark-matter, axions, cosmology, detectors, primordial-black-holes, gamma-rays]
-last_updated: 2026-11-15
+last_updated: 2026-12-22
 status: synthesis
-related_papers: [axion-detector-quantum-erasure, gamma-glow-pbh-detector, dark-photon-plasma-saturation, gw-induced-fermion-freeze-in, oyashio-extragalactic-gc-stream, alena-tensor-rotation-dm, mond-external-field-sparc, 43gev-gamma-ray-line-clusters, lz-dm-eft-high-energy-recoil, ultraheavy-dm-levitated-magnet-polonaise, unconventional-materials-light-dm, fdm-wave-lensing-hs0810, primordial-black-holes-are-5d, lvk-o4a-cosmological-gwb]
+related_papers: [axion-detector-quantum-erasure, qcd-axion-strong-cp-tutorial, gamma-glow-pbh-detector, dark-photon-plasma-saturation, gw-induced-fermion-freeze-in, oyashio-extragalactic-gc-stream, leda-4014647-rogue-one, alena-tensor-rotation-dm, mond-external-field-sparc, 43gev-gamma-ray-line-clusters, lz-dm-eft-high-energy-recoil, ultraheavy-dm-levitated-magnet-polonaise, unconventional-materials-light-dm, fdm-wave-lensing-hs0810, primordial-black-holes-are-5d, lvk-o4a-cosmological-gwb]
 ---
 
 # Dark Matter Detection Channels
@@ -26,6 +26,7 @@ This synthesis is **detection and bound channels**. Expansion history and LSS ph
 | Channel | What it claims | Wiki anchors | Claim type |
 | --- | --- | --- | --- |
 | Axion cavity quantum optics | Nonclassical $P$-signatures erased by mode averaging + tiny $g_{a\gamma\gamma}$ | [[axion-detector-quantum-erasure]] | Detector theory (classical forecasts exact under coarse-graining) |
+| QCD axion theory + search map | Strong CP → Peccei–Quinn → misalignment DM; haloscope / helioscope / LSW | [[qcd-axion-strong-cp-tutorial]] | Tutorial (not a detection; no new bound) |
 | Diffuse γ glow | Tight / closed low-mass evaporating PBH DM window | [[gamma-glow-pbh-detector]] | Cosmological bound |
 | Cluster γ-ray line (~43 GeV) | Narrow Fermi-LAT excess toward massive nearby clusters; GC null under canonical annihilation | [[43gev-gamma-ray-line-clusters]] | Indirect search (sub-discovery; contested) |
 | LZ high-E NR + NREFT | Same exposure, ROI→~270 keV, 293 EFT/inelastic models; one ~248 keV event @ 2.6σ global | [[lz-dm-eft-high-energy-recoil]] | Direct detection (anomaly; preprint) |
@@ -33,6 +34,7 @@ This synthesis is **detection and bound channels**. Expansion history and LSS ph
 | Unconventional crystal antennas | Light DM via CDW/demon/doped plasmons; daily anisotropy modulation (projected) | [[unconventional-materials-light-dm]] | Detector roadmap (theory) |
 | Dark-photon resonant heating | Nonlinear plasma saturation weakens $\varepsilon$ bounds by ~$10^3$–$10^7$ | [[dark-photon-plasma-saturation]] | Bound reinterpretation |
 | Extragalactic GC stream | Halo mass / inner slope from stream morphology | [[oyashio-extragalactic-gc-stream]] | Dynamical probe |
+| NGC 1052 trail dwarf | Half-light mass from stellar dispersion; trail-born vs interloper | [[leda-4014647-rogue-one]] | Dynamical probe |
 | Stochastic GWB → fermions | Freeze-in DM production | [[gw-induced-fermion-freeze-in]] | Production (not a search) |
 | Alena / MOND EFE | Rotation curves without particle DM | [[alena-tensor-rotation-dm]], [[mond-external-field-sparc]] | Contrast only → modified gravity |
 
@@ -44,9 +46,11 @@ This synthesis is **detection and bound channels**. Expansion history and LSS ph
 
 ## Thread A — Laboratory / quantum-optical sensors
 
-**Paper:** [[axion-detector-quantum-erasure]]
+**Papers:** [[axion-detector-quantum-erasure]], [[qcd-axion-strong-cp-tutorial]]
 
 [[axion-detector-quantum-erasure]]: fully quantum axion–photon conversion in cavity haloscopes. Mode averaging (quantum CLT) plus absurdly small conversion efficiency erase intrinsically nonclassical $P$-function signatures before readout. Classical oscillating-field forecasts are what the quantum theory predicts under realistic detector coarse-graining — not a lazy approximation.
+
+**Addendum (2026-12-22).** [[qcd-axion-strong-cp-tutorial]] files a 2 Dec 2026 teaching dive through Baudis, not a paper. It builds the strong CP problem, Peccei–Quinn, misalignment dark matter, and the three photon-conversion searches. It does not add a detection. Helioscopes and light-shining-through-a-wall now have a map on that page; they still lack a dedicated experimental paper. The $\eta'$ and the axion share the anomaly but not the same topological susceptibility — see [[eta-prime-mesic-nucleus]] and [[atlas-qcd-instanton-search]] for the QCD side, not as DM channels.
 
 **Intuition:** Even if the galactic axion field were a Schrödinger cat, the cavity still reports a classical noisy tone.
 
@@ -103,6 +107,8 @@ First confirmed extragalactic globular-cluster stellar stream (Oyashio in UGC 90
 
 **Limits:** Photometric stream detection ≫ significance of DM parameter posteriors; single galaxy / single modeling family.
 
+**Dwarf neighbor:** [[leda-4014647-rogue-one]] weighs LEDA 4014647 on the NGC 1052 trail by stellar dispersion. About 70% of the half-light mass is dark matter, so the galaxy is not trail-born like DF2/DF4/DF9. Interloper versus collision progenitor stays open. Same method, same group: a normal dwarf returns a normal halo, which is the control the deficient dwarfs needed.
+
 **Optional cousins (not core):** [[pulsars-satellite-masses]] for dynamical mass language.
 
 ---
@@ -130,16 +136,18 @@ Alena (vorticity energy as halo) and MOND EFE target rotation curves without new
 ### Strong in this wiki
 
 - Haloscope quantum-erasure theorem with clear practical upshot ([[axion-detector-quantum-erasure]]).
+- QCD axion teaching map from strong CP to the three photon-conversion searches ([[qcd-axion-strong-cp-tutorial]]). Tutorial, not a bound.
 - Dark-photon bound reinterpretation via PIC-backed saturation ([[dark-photon-plasma-saturation]]).
 - PBH γ-glow bound narrative ([[gamma-glow-pbh-detector]]).
 - First extragalactic GC-stream DM probe ([[oyashio-extragalactic-gc-stream]]).
+- LEDA 4014647 as a dark-matter-rich control on the NGC 1052 trail ([[leda-4014647-rogue-one]]).
 - Contested cluster γ-line claim with explicit GC tension and VLAST falsifier ([[43gev-gamma-ray-line-clusters]]).
 
 ### Still thin (honest gaps)
 
 - Classical direct detection (xenon TPCs, etc.) — not in corpus.
 - WIMP / LHC missing-energy pages (collider + underground); the 43 GeV page is an **indirect** spectral-line claim, not that gap.
-- Axion helioscopes / dielectric haloscopes as separate papers.
+- Axion helioscopes / dielectric haloscopes as separate experimental papers. The tutorial now maps CAST / IAXO / ALPS II; it does not replace a paper ingest.
 - Unified likelihood combining γ-glow + streams + cavity nulls + line searches.
 - Independent re-analysis of the public Fermi-LAT cluster-line pipeline.
 

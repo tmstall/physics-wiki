@@ -2,7 +2,7 @@
 tags: [papers, complex-systems, multiagent-ai, collective-bias, naming-game]
 last_updated: 2026-08-29
 status: analysis-ingest
-related_papers: [ai-agents-majority-following, oasis-million-agent-social-simulator]
+related_papers: [ai-agents-majority-following, oasis-million-agent-social-simulator, kokotajlo-superintelligent-ai-podcast]
 source_analysis: "raw/analyses/2026-08-26_doi-10.1126-sciadv.adu9368_emergent-social-conventions-collective-bias-llm-populations.md"
 ---
 
@@ -37,6 +37,7 @@ This is a leaderless gossip protocol with a hijackable tiebreaker. Each agent on
 
 - Closest wiki cousin — different game, same population-safety worry: [[ai-agents-majority-following]] (Curie–Weiss majority force / $N_c$; asks *whether* consensus locks; this paper assumes consensus and asks *what* it lands on and *how fragile* it is).
 - Platform-scale infrastructure / herd & polarization at large $N$: [[oasis-million-agent-social-simulator]].
+- Podcast claim that a copy-swarm develops its own coordination, not a naming-game measurement: [[kokotajlo-superintelligent-ai-podcast]]
 - Synthesis: [[multi-agent-collective-ai]] (Thread B — conventions / bias / tipping).
 - Index: **Multi-agent systems & collective AI**.
 

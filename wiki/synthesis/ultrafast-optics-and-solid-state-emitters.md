@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, ultrafast-optics, nanophotonics, solid-state, quantum-emitters, fieldoscopy]
-last_updated: 2026-11-28
+last_updated: 2026-12-22
 status: synthesis
-related_papers: [ito-nanocrystal-fieldoscopy, attosecond-stm-lightwave, hot-electron-coherent-phonons-ptcu, snv-super-coherent-excitation, siv-hydrostatic-strain-symmetry, tise2-core-level-cdw-excitons, photon-number-optical-analogy-control, evanescent-wave-transverse-spin, topo-chirality-structured-light, freeze-fiber-brillouin, bessy-tes-soft-xray-spectrometer, erte3-competing-cdw-time-domain, mmwave-optical-microcomb, correlated-electrons-xray-hhg, mirror-that-lies-diffractive-concealment, 25gpps-diffractive-microscope, recycling-idler-quantum-superresolution, desktop-ct-electron-clouds, woven-ferroelectric-domains-optical, narrowband-tunable-euv-soft-xray-harmonics, nonlinear-circular-dichroism-berry-curvature, xuv-stimulated-raman-phase-control-helium, nv-charge-equilibration-tunneling]
+related_papers: [ito-nanocrystal-fieldoscopy, optical-time-refraction-reflection, attosecond-stm-lightwave, hot-electron-coherent-phonons-ptcu, snv-super-coherent-excitation, siv-hydrostatic-strain-symmetry, tise2-core-level-cdw-excitons, photon-number-optical-analogy-control, evanescent-wave-transverse-spin, topo-chirality-structured-light, freeze-fiber-brillouin, bessy-tes-soft-xray-spectrometer, erte3-competing-cdw-time-domain, mmwave-optical-microcomb, correlated-electrons-xray-hhg, mirror-that-lies-diffractive-concealment, 25gpps-diffractive-microscope, recycling-idler-quantum-superresolution, desktop-ct-electron-clouds, woven-ferroelectric-domains-optical, narrowband-tunable-euv-soft-xray-harmonics, nonlinear-circular-dichroism-berry-curvature, xuv-stimulated-raman-phase-control-helium, nv-charge-equilibration-tunneling, euv-ldw-silicon-craters]
 ---
 
 # Ultrafast Optics and Solid-State Emitters
@@ -26,6 +26,7 @@ This synthesis is **probe/control hardware at light’s own timescale**. Enginee
 | Platform knob | What you control / read | Wiki anchors | Shared concepts |
 | --- | --- | --- | --- |
 | ENZ + LSPR nanocrystals | Sub-cycle SWIR transmission $E(t)$ | [[ito-nanocrystal-fieldoscopy]] | [[epsilon-near-zero]], [[fieldoscopy]] |
+| ENZ cadmium-oxide film | Optical time refraction / time reflection | [[optical-time-refraction-reflection]] | [[epsilon-near-zero]] |
 | Lightwave STM | Attosecond–angstrom electron dynamics | [[attosecond-stm-lightwave]] | — |
 | Metal interface hot electrons | Coherent phonon launch | [[hot-electron-coherent-phonons-ptcu]] | — |
 | SnV SUPER pulses | Coherent inversion without resonant dwell | [[snv-super-coherent-excitation]] | [[color-centers]] |
@@ -43,7 +44,7 @@ This synthesis is **probe/control hardware at light’s own timescale**. Enginee
 
 ## Thread A — Sub-cycle fields and ultrafast interfaces
 
-**Papers:** [[ito-nanocrystal-fieldoscopy]], [[attosecond-stm-lightwave]], [[hot-electron-coherent-phonons-ptcu]]  
+**Papers:** [[ito-nanocrystal-fieldoscopy]], [[optical-time-refraction-reflection]], [[attosecond-stm-lightwave]], [[hot-electron-coherent-phonons-ptcu]]  
 **Concepts:** [[fieldoscopy]], [[epsilon-near-zero]]
 
 ### A1 — Fieldoscopy of ITO ENZ switches
@@ -51,6 +52,12 @@ This synthesis is **probe/control hardware at light’s own timescale**. Enginee
 [[ito-nanocrystal-fieldoscopy]]: ~90-as fieldoscopy shows ~14 nm ITO nanocrystals modulate SWIR light within a two-cycle ~10 fs pulse — response builds from cycle 1 to a max in cycle 2; reversible ~10% below ~1.2 mJ/cm², irreversible above ~3.3 mJ/cm².
 
 **Intuition:** Intensity pump–probe sees brightness after the fact. Fieldoscopy draws the light’s $E(t)$ like an oscilloscope. ENZ + LSPR turn a gentle SWIR push into a transmission flip that *warms up* during the pulse itself.
+
+### A1b — Optical time refraction and time reflection
+
+[[optical-time-refraction-reflection]]: a cadmium-oxide ENZ film is switched from glass-like to metal-like in about 8 fs, faster than one cycle of a 4 µm probe. The forward wave changes color; a backward, blue-shifted wave of about $1.7\times 10^{-7}$ of the probe is reported only while the index is changing. Combined preprint analysis (arXiv:2601.05566 and arXiv:2605.15632). Paper A later appeared in *Science*; this ingest is of the preprints. Opposite-helicity control is missing in the preprint. Not a fieldoscopy measurement: the lever is the same ENZ cliff, the readout is a color and direction change.
+
+**Intuition:** A space boundary keeps color and changes wavelength. A time boundary keeps wavelength and changes color. ENZ is the cliff that lets a modest free-electron burst make that switch inside one cycle.
 
 ### A2 — Attosecond lightwave STM
 
@@ -80,6 +87,8 @@ This synthesis is **probe/control hardware at light’s own timescale**. Enginee
 **Intuition:** Color centers are atom-like qubits in a rock. Thread B asks how you **drive** them (SUPER) and **tune** them (strain), not how you prepare a lattice NOON cat ([[amo-quantum-state-control]]).
 
 **Bridge to CM:** [[tise2-core-level-cdw-excitons]] uses table-top attosecond XUV absorption to watch TiSe₂ CDW / exciton precursors — ultrafast *order-parameter* readout. Primary fractionalization/CDW map remains [[condensed-matter-topology-fractionalization]]; dual-link is intentional.
+
+**EUV neighbor, different job:** [[euv-ldw-silicon-craters]] uses a SACLA 13.5 nm FEL as a machining flash, not as a probe. Single 30 fs pulses drill micrometer silicon craters. Repeatability is the result. The molecular-dynamics model still misses depth by 2.5–3×, and the defocus claim sits awkwardly with the paper’s dose rule. Table-top source: [[narrowband-tunable-euv-soft-xray-harmonics]].
 
 ---
 

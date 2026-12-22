@@ -1,6 +1,6 @@
 ---
 tags: [papers, modified-gravity, verlinde, dark-matter, galaxies]
-last_updated: 2026-10-01
+last_updated: 2026-12-22
 status: analysis-ingest
 related_papers: [modified-speculative-gravity, mond-external-field-sparc, alena-tensor-rotation-dm]
 source_analysis: "raw/analyses/2026-09-24_ssrn-7180683_phantom-halo-surface-density-scale-verlinde-gravity.md"
@@ -34,6 +34,7 @@ Donato’s product of core density and core radius is a mass per area that barel
 
 - Synthesis: [[modified-speculative-gravity]]
 - Other modified-gravity / galaxy pages: [[mond-external-field-sparc]], [[alena-tensor-rotation-dm]]
+- Reverse-link: [[leda-4014647-rogue-one]] — dynamical dwarf mass; particle-halo reading, not a Verlinde surface-density test
 
 ## Source
 

@@ -1,8 +1,8 @@
 ---
 tags: [papers, condensed-matter, graphene, moire, superconductivity]
-last_updated: 2026-08-04
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [brown-zak-nonlinear-transport, bata2s5-field-induced-sc, quantum-metallurgy-cdw, anyon-trions-twisted-mote2]
+related_papers: [brown-zak-nonlinear-transport, bata2s5-field-induced-sc, quantum-metallurgy-cdw, anyon-trions-twisted-mote2, magic-angle-tbg-insulator-superconductivity]
 source_analysis: "spacex_export/extracted-analyses/2026-02-16_supermoir-trilayer-graphene-superconductivity_f38a787f.md"
 ---
 
@@ -33,6 +33,7 @@ One moiré is an L1 cache that slows electrons into flat bands. A supermoiré is
 
 ## Connections
 
+- Founding bilayer moiré SC platform (2018): [[magic-angle-tbg-insulator-superconductivity]]
 - Brown–Zak / moiré diagnostics: [[brown-zak-nonlinear-transport]]
 - Other tunable SC: [[bata2s5-field-induced-sc]], [[nickelate-nodeless-gap-arpes]]
 - Moiré fractional neighbors: [[anyon-trions-twisted-mote2]]

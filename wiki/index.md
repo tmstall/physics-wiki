@@ -1,8 +1,8 @@
 # Physics Wiki — Index
 
-Master catalog. Updated **2026-11-28** — ten new papers: lunar-tide degeneracy, 1D continuum Lieb–Robinson, water core-hole breakup, NV charge tunneling, spinless modular bootstrap, weak-coupling Hawking–Page, null-cone gravity (finiteness conditional), Euclid J1504, ATLAS instanton excess, Cas A clump dust. Updated **2026-11-22** — one Deep Truth memo (NVIDIA board; new Islands shelf).
+Master catalog. Updated **2026-12-22** — ingest batch 3: magic-angle TBG insulator and superconductivity; mechanistic indicators of LLM understanding. Catalog 308 → 310. Batch 2: EUV silicon craters, perfect-monitor sensing, bilayer MoS₂ 2p exciton, MG B2016+112 compact dual AGN, LEDA 4014647. Catalog 303 → 308. Batch 1: Swingle large-N MERA, QCD axion tutorial, Kokotajlo podcast, optical time refraction/reflection, HWO high-resolution imager. Catalog 298 → 303. Updated **2026-11-28** — ten new papers: lunar-tide degeneracy, 1D continuum Lieb–Robinson, water core-hole breakup, NV charge tunneling, spinless modular bootstrap, weak-coupling Hawking–Page, null-cone gravity (finiteness conditional), Euclid J1504, ATLAS instanton excess, Cas A clump dust.
 
-**Papers:** 298 · **Concepts:** 62 · **Synthesis:** 18 (+ companion [[measurement-threads-1-7-refresher]])  
+**Papers:** 310 · **Concepts:** 62 · **Synthesis:** 18 (+ companion [[measurement-threads-1-7-refresher]])  
 **Scope:** physics-first + **multi-agent / collective AI** (same vault; see `AGENTS.md`)
 
 ---
@@ -130,6 +130,7 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[topological-cosmological-constant]] | θ-vacua protect quantized Λ |
 | [[high-z-quasar-pair-merger]] | Dual quasars at z=5.7 |
 | [[dual-agn-green-pea]] | First confirmed dual AGN in a Green Pea galaxy |
+| [[mg-b2016-compact-dual-agn]] | Lensed $z=3.273$ pair, 175 pc; dual-engine reading at ~3σ; masses unsettled |
 | [[mrk501-double-jet-smbbh]] | VLBA double jet binary candidate |
 | [[ultramassive-bh-binary-cavity]] | Ultramassive binary scours kpc cavity |
 | [[gravastar-dust-collapse]] | Pure-GR dynamical gravastar birth |
@@ -170,6 +171,7 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[spinless-modular-bootstrap-large-c]] | Large-$c$ spinless gap $\le c/9.1266$; does not reach the BTZ line $c/12$ |
 | [[hawking-page-weak-coupling]] | $\mathcal{N}=4$ quartic coefficient negative; Hawking–Page starts first order at weak coupling |
 | [[algebraic-quantization-gravity-null-cone]] | Null-cone diamonds recover $A/4$ and $106/45$; finite states are conditional |
+| [[swingle-large-n-mera-holography]] | Large-N scrambled MERA: entropy bound becomes discrete Ryu–Takayanagi; MERA-as-AdS still contested |
 
 ### Concepts
 | Page | Summary |
@@ -260,6 +262,8 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[muse-desi-lens-confirmation]] | MUSE: 55 DESI lens candidates confirmed, 6 impostors; 47 robust for both $z$ |
 | [[radio-galaxy-z4946]] | $z=4.946$ radio galaxy confirmed; “most powerful” claim misses a $1+z$ factor |
 | [[lvk-o4a-cosmological-gwb]] | One O1–O4a null, eight early-universe templates; loud corners only |
+| [[qcd-axion-strong-cp-tutorial]] | Tutorial: strong CP → Peccei–Quinn → misalignment DM and the three photon searches; not a detection |
+| [[leda-4014647-rogue-one]] | NGC 1052 trail dwarf is dark-matter-rich; not trail-born; progenitor vs interloper open |
 
 ### Concepts
 | Page | Summary |
@@ -301,6 +305,7 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[bata2s5-field-induced-sc]] | Field-driven SC phases |
 | [[nickelate-nodeless-gap-arpes]] | ARPES: nodeless Ni-SC gap + 70 meV kink |
 | [[supermoire-trilayer-graphene-sc]] | Supermoiré mini-bands → SC–insulator cascade |
+| [[magic-angle-tbg-insulator-superconductivity]] | ~1.1° TBG: half-filling insulators and hole-side SC to ~1.7 K; Mott/pairing labels contested |
 | [[anyon-trions-twisted-mote2]] | Optical anyon–trions fingerprint e/3, e/5 |
 | [[quantum-metric-spin-momentum-locking]] | Rashba locking → quantum metric in LAO/STO |
 | [[magnetic-heliknoton-electric-write]] | Current-written 3D heliknotons in FeGe |
@@ -337,6 +342,9 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[25gpps-diffractive-microscope]] | Shared-objective compressive microscope ~25 Gpx/s |
 | [[desktop-ct-electron-clouds]] | Lab-table 3D orbital tomography ~8 h |
 | [[photonic-momentum-space-topology]] | Chip reads Zak/Chern of a lossy model one wavevector at a time |
+| [[optical-time-refraction-reflection]] | ~8 fs ENZ switch: time refraction plus a reported time-reflected wave; preprint ingest |
+| [[euv-ldw-silicon-craters]] | SACLA 13.5 nm single shots drill repeatable Si craters; MD depths miss by 2.5–3× |
+| [[bilayer-mos2-2p-interlayer-exciton]] | Gated bilayer MoS₂: interlayer 2p from g-factor sign flip; preprint; anticrossing weaker |
 
 ### Concepts
 | Page | Summary |
@@ -409,6 +417,7 @@ First-class cluster (charter 2026-08-29). Same ingest/lint rules as physics page
 | [[extracting-reasoning-traces-proprietary-llms]] | Encrypted LLM reasoning traces breakable via provider APIs |
 | [[deepmind-hurricane-forecasting]] | WN-C cyclone AI; beats track+intensity systems; NHC 2025 |
 | [[dynamics-informed-imputation]] | FPRM: delay-embed sensors to impute dynamical time series |
+| [[kokotajlo-superintelligent-ai-podcast]] | Podcast summary: copy-swarm risk and Plan A; credences, not measurements |
 
 ---
 
@@ -537,6 +546,7 @@ True one-offs that fail the graduation bar (≥2–3 related papers + clear sect
 | Page | Summary |
 | --- | --- |
 | [[life2-telescope-array-biosignatures]] | Life 2.0: ~900×1 m array for ppm transit biosignatures (concept) |
+| [[hwo-high-resolution-imager]] | HWO HRI: two mirrors then a split; 9.35 mas pixel and radiator story fail a number check |
 | [[tesla-thermoformed-tactile-sensor]] | Tesla US 2026/0310299 A1: two orders for curved robot-skin grids; no device data |
 
 ### Geodesy / solid Earth
@@ -556,12 +566,13 @@ One-paper shelf (2026-11-15). Ground cameras separating a static auroral voltage
 | [[alfvenic-modulation-auroral-potential]] | Two optical rulers on one 25 s arc; poleward ~1 Hz disagreement is the result |
 
 ### Machine learning / computation
-Two-paper shelf (2026-10-09 ingest). Architecture/scaling and a ReLU stat-mech identity. Not collective AI; stay Islands until a third paper shares the question.
+Three-paper shelf. Architecture/scaling, a ReLU stat-mech identity, and a philosophy-of-interpretability synthesis. Three different reader questions. Not collective AI. Graduation is not proposed.
 
 | Page | Summary |
 | --- | --- |
 | [[model-growth-looping-scaling-exponents]] | Growth + boundary operator steepen LM compute-optimal slope (~1.55× at ladder top) |
 | [[deep-relu-statmech-realization]] | Exact $T=0$ mask ensemble = deep ReLU; “phase transition” is a level crossing |
+| [[mechanistic-indicators-llm-understanding]] | Three tiers of LLM understanding; motley mix of mechanisms; not a proof that models understand |
 
 ### Formal mathematics
 
@@ -588,6 +599,14 @@ One-page shelf (2026-11-22). A Deep Truth memo on a public-company succession, n
 | --- | --- |
 | [[nvidia-board-jensen-huang-exit]] | Step-aside can be defended; the 17 Nov no-return call came before findings |
 
+### Statistical physics / biophysics sensing
+
+One-paper shelf (2026-12-22). Diffusion sensing theory: the optimal perfect monitor counts only the skin. Not AMO state control and not a detector paper. Stays here until a second paper shares the question.
+
+| Page | Summary |
+| --- | --- |
+| [[perfect-monitor-surface-sensing]] | Optimal monitor weights are conductor charge; sphere variance 5/6 (level) and 7/10 (slope); monitor is 2× an absorber |
+
 ---
 
 ## Inbox / provenance status
@@ -611,5 +630,9 @@ One-page shelf (2026-11-22). A Deep Truth memo on a public-company succession, n
 | Ingest 2026-11-15 batch 1 | 5 new; PBH DOI `g12h-93th` skipped_duplicate of [[primordial-black-holes-are-5d]]; auroral page stays Islands; catalog 275 |
 | Ingest 2026-11-15 remainder | 12 new; Yang–Mills deep dive and assessment folded into [[yang-mills-existence-mass-gap]]; Formal mathematics and RF-exposure Islands; catalog 287 |
 | Ingest 2026-11-22 | 1 new Deep Truth memo; tech-governance Island; catalog 288 |
+| Ingest 2026-12-22 batch 1 | 5 new (Swingle MERA, axion tutorial, Kokotajlo podcast, optical time reflection, HWO HRI); catalog 303; 7 pending |
+| Ingest 2026-12-22 batch 2 | 5 new (EUV Si craters, perfect-monitor sensing, MoS₂ 2p, MG B2016 dual AGN, LEDA 4014647); catalog 308; 2 pending |
+| Ingest 2026-12-22 batch 3 | 2 new (magic-angle TBG; mechanistic indicators of LLM understanding); catalog 310; queue empty |
+| Full lint 2026-12-22 | Catalog 310 / 62 / 18; MG B2016 one-liner keeps the dual-engine reading at about 3σ |
 
 Activity log: [[log]] (`wiki/log.md`).

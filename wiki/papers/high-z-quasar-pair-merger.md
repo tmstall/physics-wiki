@@ -1,8 +1,8 @@
 ---
 tags: [papers, cosmology, black-holes, galaxy-mergers]
-last_updated: 2026-08-16
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [smbh-inclination-angle, mrk501-double-jet-smbbh, ultramassive-bh-binary-cavity, cosmos-web-cosmic-web, category-79-quasar-wind, early-universe-popiii-flash-ionization, entropy-maximization-bh-mergers, euclid-high-z-quasar-census, glimpse-17775-cocoon, jwst-filament-cnd-ngc4696]
+related_papers: [smbh-inclination-angle, mrk501-double-jet-smbbh, ultramassive-bh-binary-cavity, cosmos-web-cosmic-web, category-79-quasar-wind, early-universe-popiii-flash-ionization, entropy-maximization-bh-mergers, euclid-high-z-quasar-census, glimpse-17775-cocoon, jwst-filament-cnd-ngc4696, mg-b2016-compact-dual-agn]
 source_analysis: "raw/analyses/List2_Combined_Clean.md (Two Cosmic Dragons Fighting at the Dawn of Time)"
 ---
 
@@ -49,6 +49,7 @@ Two campfires with a stream of gas between them are not one fire in a funhouse m
 - Reverse-link: [[horizon-direct-wave-gw250114]]
 - Synthesis: [[high-energy-astrophysics-multimessenger]]
 - Reverse-link: [[dual-agn-green-pea]]
+- Reverse-link: [[mg-b2016-compact-dual-agn]] — tighter pair, lensed, 175 pc at $z=3.273$
 
 - Related (SpaceX set): [[muse-quasar-filament-z3]] — MUSE LyA filament at z~3
 

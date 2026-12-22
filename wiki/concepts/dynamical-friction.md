@@ -1,6 +1,6 @@
 ---
 tags: [concepts, galactic-dynamics, black-holes]
-last_updated: 2026-10-05
+last_updated: 2026-12-22
 status: draft
 related_papers: [smbh-inclination-angle, high-z-quasar-pair-merger, jwst-filament-cnd-ngc4696, mrk501-double-jet-smbbh, pulsars-satellite-masses, ultramassive-bh-binary-cavity, astrid-z0-mbh-lss, astrid-bh-occupation-fraction]
 ---
@@ -20,6 +20,7 @@ A SMBH moving through a galactic disk raises a trailing overdensity; that overde
 - Reverse-link: [[mrk501-double-jet-smbbh]]
 - Reverse-link: [[pulsars-satellite-masses]]
 - Reverse-link: [[ultramassive-bh-binary-cavity]]
+- Reverse-link: [[mg-b2016-compact-dual-agn]] — 175 pc pair; drag has not yet finished, and the masses are unsettled
 
 - [[supermassive-black-hole-binaries]], [[smbh-inclination-angle]]
 - Simulation infrastructure: [[astrid-z0-mbh-lss]] (DF subgrid vs repositioning at cosmological volume)

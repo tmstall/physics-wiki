@@ -1,8 +1,8 @@
 ---
 tags: [papers, condensed-matter, cdw, ultrafast, excitons]
-last_updated: 2026-08-16
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [quantum-metallurgy-cdw, snte-light-topological-inversion, attosecond-stm-lightwave, hot-electron-coherent-phonons-ptcu]
+related_papers: [quantum-metallurgy-cdw, snte-light-topological-inversion, attosecond-stm-lightwave, hot-electron-coherent-phonons-ptcu, bilayer-mos2-2p-interlayer-exciton]
 source_analysis: "raw/analyses/2026-08-16_arxiv-2407.00772_core-level-signature-density-wave-tise2.md"
 ---
 
@@ -39,6 +39,7 @@ Core levels are private per-atom registers; the CDW rewires the valence intercon
 - Synthesis: [[condensed-matter-topology-fractionalization]] (correlated order / ultrafast probe neighbor — light)
 - Synthesis: [[ultrafast-optics-and-solid-state-emitters]]
 - Reverse-link: [[erte3-competing-cdw-time-domain]]
+- Reverse-link: [[bilayer-mos2-2p-interlayer-exciton]] — exciton spectroscopy neighbor; gated bilayer MoS₂, not a CDW probe
 
 ## Source
 

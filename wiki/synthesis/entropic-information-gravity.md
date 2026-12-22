@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, quantum-gravity, thermodynamics, quantum-information, foundations]
-last_updated: 2026-11-28
+last_updated: 2026-12-22
 status: synthesis
-related_papers: [quantum-relative-entropy-einstein-equations, gravity-from-entropy, hawking-radiation-charge-shell, evaporating-charged-black-holes, topological-cosmological-constant, temporal-imbalance-gravity, entanglement-islands-page-curves-kerr-ads, geodesic-tessellation-schwarzschild-holography, algebraic-quantization-gravity-null-cone]
+related_papers: [quantum-relative-entropy-einstein-equations, gravity-from-entropy, hawking-radiation-charge-shell, evaporating-charged-black-holes, topological-cosmological-constant, temporal-imbalance-gravity, entanglement-islands-page-curves-kerr-ads, geodesic-tessellation-schwarzschild-holography, algebraic-quantization-gravity-null-cone, swingle-large-n-mera-holography]
 ---
 
 # Entropic and Information-Theoretic Routes to Gravity
@@ -94,3 +94,4 @@ Analysis-level development of gravity-from-entropy ideas: spacetime entropy as i
 ## Lint addendum (2026-08-31)
 
 - Series neighbor: [[qg-deep-dive-4-de-sitter]] (de Sitter holography deep dive).
+- Tensor-network neighbor, not an entropy-to-Einstein derivation: [[swingle-large-n-mera-holography]] (large-N MERA as a discrete Ryu–Takayanagi skeleton).

@@ -2,7 +2,7 @@
 tags: [papers, quantum-gravity, quantum-error-correction, holography]
 last_updated: 2026-08-02
 status: analysis-ingest
-related_papers: [qg-deep-dive-2-info-holography, qg-deep-dive-4-de-sitter, shor-algorithm-budget]
+related_papers: [qg-deep-dive-2-info-holography, qg-deep-dive-4-de-sitter, shor-algorithm-budget, swingle-large-n-mera-holography]
 source_analysis: "claude_export/extracted-analyses/2026-06-28_quantum-gravity-deep-dive-3-holographic-codes-and-bulk-recon_447ad3f1.md"
 ---
 
@@ -33,6 +33,7 @@ Store one logical bit in many noisy physical bits; any small erasure is correcta
 - Info paradox setup: [[qg-deep-dive-2-info-holography]]
 - Cosmology: [[qg-deep-dive-4-de-sitter]]
 - QI resources: [[shor-algorithm-budget]]
+- Tensor-network skeleton that later codes made exact: [[swingle-large-n-mera-holography]]
 
 ## Source
 

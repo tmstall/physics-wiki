@@ -35,6 +35,7 @@ Standard WIMP searches stare at soft kicks. Some more general interaction “opc
 
 - Synthesis: [[dark-matter-detection-channels]]
 - Other DM / exotic channels in-wiki: [[43gev-gamma-ray-line-clusters]], [[gamma-glow-pbh-detector]]
+- Axion teaching map, not this recoil search: [[qcd-axion-strong-cp-tutorial]]
 
 ## Source
 

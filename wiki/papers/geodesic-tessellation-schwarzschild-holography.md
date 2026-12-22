@@ -38,6 +38,7 @@ Think of a white-furnace test: a matte glowing enclosure should look equally bri
 - From the information paradox to holography: [[qg-deep-dive-2-info-holography]]
 - Holographic codes and bulk reconstruction: [[qg-deep-dive-3-holographic-codes]]
 - Area-law thermodynamics the calibration targets: [[black-hole-thermodynamics]]
+- Tensor-network min-cut cousin, a different area-law construction: [[swingle-large-n-mera-holography]]
 
 ## Source
 

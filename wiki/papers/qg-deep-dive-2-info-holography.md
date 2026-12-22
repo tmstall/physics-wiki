@@ -2,7 +2,7 @@
 tags: [papers, quantum-gravity, information-paradox, holography]
 last_updated: 2026-08-16
 status: analysis-ingest
-related_papers: [qg-deep-dive-1-mergers-emission, qg-deep-dive-3-holographic-codes, black-hole-evaporation-energy-conditions, evaporating-charged-black-holes, five-dimensional-classical-gravity]
+related_papers: [qg-deep-dive-1-mergers-emission, qg-deep-dive-3-holographic-codes, black-hole-evaporation-energy-conditions, evaporating-charged-black-holes, five-dimensional-classical-gravity, swingle-large-n-mera-holography]
 source_analysis: "claude_export/extracted-analyses/2026-06-27_quantum-gravity-deep-dive-2-outside-project-from-information_5c0fdae0.md"
 ---
 
@@ -36,6 +36,7 @@ Gravity’s quantum loops need infinitely many new knobs as energy rises — unl
 - Evaporation synthesis: [[black-hole-evaporation-energy-conditions]], [[evaporating-charged-black-holes]]
 - Codes: [[qg-deep-dive-3-holographic-codes]]
 - Prior: [[qg-deep-dive-1-mergers-emission]]
+- MERA / large-N tensor-network geometry: [[swingle-large-n-mera-holography]]
 
 ## Source
 

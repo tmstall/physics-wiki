@@ -1,8 +1,8 @@
 ---
 tags: [papers, astrophysics, dark-matter, galaxies, stellar-streams]
-last_updated: 2026-08-14
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [not-a-globular-cluster, pulsars-satellite-masses, cosmos-web-cosmic-web, loki-early-accreted-vmp]
+related_papers: [not-a-globular-cluster, pulsars-satellite-masses, cosmos-web-cosmic-web, loki-early-accreted-vmp, leda-4014647-rogue-one]
 source_analysis: "raw/analyses/2026-08-13_doi-10.1038-s41586-026-10878-w_globular-cluster-stellar-stream.md"
 ---
 
@@ -34,6 +34,7 @@ Milky Way streams are system traces of the halo potential. Until now, GC streams
 ## Connections
 
 - Synthesis: [[dark-matter-detection-channels]]
+- Reverse-link: [[leda-4014647-rogue-one]] — dynamical dwarf mass on the NGC 1052 trail; different tracer, same channel class
 
 - GC / cluster classification neighbors: [[not-a-globular-cluster]]
 - Satellite / dynamical mass context: [[pulsars-satellite-masses]]

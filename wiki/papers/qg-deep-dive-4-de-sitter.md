@@ -2,7 +2,7 @@
 tags: [papers, quantum-gravity, de-sitter, cosmology]
 last_updated: 2026-08-16
 status: analysis-ingest
-related_papers: [qg-deep-dive-3-holographic-codes, topological-cosmological-constant, universe-gas-pedal-leaky, desi-evolving-dark-energy, five-dimensional-classical-gravity]
+related_papers: [qg-deep-dive-3-holographic-codes, topological-cosmological-constant, universe-gas-pedal-leaky, desi-evolving-dark-energy, five-dimensional-classical-gravity, swingle-large-n-mera-holography]
 source_analysis: "claude_export/extracted-analyses/2026-06-29_quantum-gravity-deep-dive-4-de-sitter-holography-and-quantum_cea522d1.md"
 ---
 
@@ -34,6 +34,7 @@ AdS is a box with walls you can put a dual theory on. de Sitter is an expanding 
 - Reverse-link: [[five-dimensional-classical-gravity]]
 
 - Codes: [[qg-deep-dive-3-holographic-codes]]
+- MERA geometry, including the competing de Sitter reading: [[swingle-large-n-mera-holography]]
 - Λ structure: [[topological-cosmological-constant]]
 - Emergent gravity / DE: [[universe-gas-pedal-leaky]], [[desi-evolving-dark-energy]]
 

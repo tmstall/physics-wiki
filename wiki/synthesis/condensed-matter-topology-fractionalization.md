@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, condensed-matter, topology, fractionalization, moire, quantum-geometry]
-last_updated: 2026-11-15
+last_updated: 2026-12-22
 status: synthesis
-related_papers: [anyon-trions-twisted-mote2, 1d-anyons-momentum-tails, fractional-fermi-sea-1d-bosons, supermoire-trilayer-graphene-sc, quantum-metric-spin-momentum-locking, brown-zak-nonlinear-transport, magnetic-heliknoton-electric-write, nonabelian-photonic-braiding, nickelate-nodeless-gap-arpes, three-body-quantum-company, snte-light-topological-inversion, photonic-supersolid, spin-flip-flop-saf, bata2s5-field-induced-sc, quantum-metallurgy-cdw, tise2-core-level-cdw-excitons, erte3-competing-cdw-time-domain, woven-ferroelectric-domains-optical, coexisting-spin-vibrational-orbital-excitations, nonlinear-circular-dichroism-berry-curvature, particle-anti-spin-ice]
+related_papers: [anyon-trions-twisted-mote2, 1d-anyons-momentum-tails, fractional-fermi-sea-1d-bosons, supermoire-trilayer-graphene-sc, quantum-metric-spin-momentum-locking, brown-zak-nonlinear-transport, magnetic-heliknoton-electric-write, nonabelian-photonic-braiding, nickelate-nodeless-gap-arpes, three-body-quantum-company, snte-light-topological-inversion, photonic-supersolid, spin-flip-flop-saf, bata2s5-field-induced-sc, quantum-metallurgy-cdw, tise2-core-level-cdw-excitons, erte3-competing-cdw-time-domain, woven-ferroelectric-domains-optical, coexisting-spin-vibrational-orbital-excitations, nonlinear-circular-dichroism-berry-curvature, particle-anti-spin-ice, bilayer-mos2-2p-interlayer-exciton, magic-angle-tbg-insulator-superconductivity]
 ---
 
 
@@ -28,6 +28,7 @@ This synthesis is **condensed-matter / AMO topology**. Quantum-time metrology li
 | --- | --- | --- | --- | --- |
 | Twisted TMD moiré (MoTe₂) | Fractional Chern insulator anyons ($e/3$, $e/5$) | Twist + displacement field; zero large $B$ | Anyon–trion PL binding ~ charge² | [[anyon-trions-twisted-mote2]] |
 | 1D Bose / anyon gas | Fractional exclusion / statistical angle $\alpha$ | Holonomy in $g_{\rm 1D}$; zero-range $a_+=a_-$ | Momentum tails, Friedel / correlation structure | [[fractional-fermi-sea-1d-bosons]], [[1d-anyons-momentum-tails]] |
+| Magic-angle bilayer graphene | Flat-band correlated insulator + SC | Twist near 1.1°; gate filling | Transport, Hall reset, oscillation fans | [[magic-angle-tbg-insulator-superconductivity]] |
 | Asymmetric trilayer graphene | Mini-flat bands → SC domes + isospin insulators | Supermoiré from unequal twists | Transport, Brown–Zak / Hofstadter fans | [[supermoire-trilayer-graphene-sc]], [[brown-zak-nonlinear-transport]] |
 | Oxide 2DEG (LAO/STO) | Quantum metric from Rashba locking | Gate density → SOC strength | $B$-odd nonlinear magnetoresistance | [[quantum-metric-spin-momentum-locking]] |
 | Chiral magnet FeGe | 3D heliknoton (Hopf texture) | ns current pulses (STT), $B=0$ | Electron holography + micromagnetic fit | [[magnetic-heliknoton-electric-write]] |
@@ -73,7 +74,11 @@ This synthesis is **condensed-matter / AMO topology**. Quantum-time metrology li
 
 ## Thread B — Band geometry, folding, and correlated mini-bands
 
-**Papers:** [[supermoire-trilayer-graphene-sc]], [[brown-zak-nonlinear-transport]], [[quantum-metric-spin-momentum-locking]], [[snte-light-topological-inversion]], [[nickelate-nodeless-gap-arpes]], [[quantum-metallurgy-cdw]]
+**Papers:** [[magic-angle-tbg-insulator-superconductivity]], [[supermoire-trilayer-graphene-sc]], [[brown-zak-nonlinear-transport]], [[quantum-metric-spin-momentum-locking]], [[snte-light-topological-inversion]], [[nickelate-nodeless-gap-arpes]], [[quantum-metallurgy-cdw]]
+
+### B0 — Magic-angle bilayer as the founding flat-band platform
+
+[[magic-angle-tbg-insulator-superconductivity]]: two graphene sheets twisted near 1.1° flatten the lowest bands. Half filling produces interaction-driven insulators; hole-side doping produces superconductivity up to about 1.7 K. The phenomena are widely reproduced. The Mott label and the pairing mechanism remain contested. This is the 2018 platform that later supermoiré and TMD moiré pages assume.
 
 ### B1 — Supermoiré as hierarchical cache
 
@@ -133,12 +138,13 @@ This synthesis is **condensed-matter / AMO topology**. Quantum-time metrology li
 
 ### Strong in this wiki
 
-- **Moiré experimental stack:** FCI optical fingerprints ([[anyon-trions-twisted-mote2]]), supermoiré SC cascade ([[supermoire-trilayer-graphene-sc]]), Brown–Zak nonlinear probe ([[brown-zak-nonlinear-transport]]).
+- **Moiré experimental stack:** magic-angle bilayer insulator and SC ([[magic-angle-tbg-insulator-superconductivity]]), FCI optical fingerprints ([[anyon-trions-twisted-mote2]]), supermoiré SC cascade ([[supermoire-trilayer-graphene-sc]]), Brown–Zak nonlinear probe ([[brown-zak-nonlinear-transport]]).
 - **1D fractionalization theory + holonomy experiment narrative:** [[1d-anyons-momentum-tails]], [[fractional-fermi-sea-1d-bosons]].
 - **Quantum metric as measurable geometry:** [[quantum-metric-spin-momentum-locking]] tied to nonlinear transport culture.
 - **Writable spin topology + magnon hub:** [[magnetic-heliknoton-electric-write]], [[magnons]], [[spin-flip-flop-saf]].
 - **Photonic non-Abelian control:** [[nonabelian-photonic-braiding]] as emulator anchor.
 - **CDW / ultrafast local probe:** [[quantum-metallurgy-cdw]], [[tise2-core-level-cdw-excitons]] (transient cores vs static blindness).
+- **TMD exciton neighbor (not fractionalization):** [[bilayer-mos2-2p-interlayer-exciton]] reports a gate-brightened interlayer 2p in 2H bilayer MoS₂. The g-factor sign flip is the strong identification. The anticrossing is weaker. Unreviewed preprint.
 
 ### Still thin (honest gaps)
 

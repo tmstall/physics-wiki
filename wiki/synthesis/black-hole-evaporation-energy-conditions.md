@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, black-holes, semiclassical-gravity, general-relativity]
-last_updated: 2026-11-28
+last_updated: 2026-12-22
 status: synthesis
-related_papers: [evaporating-charged-black-holes, hawking-radiation-charge-shell, frozen-in-gravitational-fields, quantum-jamming, pre-bang-leftovers, black-hole-third-law-violation, qg-deep-dive-2-info-holography, qg-deep-dive-3-holographic-codes, warp-drive-positive-energy, quantum-relative-entropy-einstein-equations, bh-thermo-far-from-equilibrium, entanglement-islands-page-curves-kerr-ads, looking-inside-a-quantum-black-hole, hawking-page-weak-coupling]
+related_papers: [evaporating-charged-black-holes, hawking-radiation-charge-shell, frozen-in-gravitational-fields, quantum-jamming, pre-bang-leftovers, black-hole-third-law-violation, qg-deep-dive-2-info-holography, qg-deep-dive-3-holographic-codes, swingle-large-n-mera-holography, warp-drive-positive-energy, quantum-relative-entropy-einstein-equations, bh-thermo-far-from-equilibrium, entanglement-islands-page-curves-kerr-ads, looking-inside-a-quantum-black-hole, hawking-page-weak-coupling]
 ---
 
 # Black Hole Evaporation, Energy Conditions, and Regular Endpoints
@@ -122,7 +122,7 @@ These appear in `related_papers` and matter for the stack, but they are **not** 
 | Neighbor | Role here | Prefer instead when… |
 | --- | --- | --- |
 | [[black-hole-third-law-violation]] | Extremal / third-law status affects how seriously “eternal remnant” endpoints are taken | Discussing third-law theorems vs finite-time extremality |
-| [[qg-deep-dive-2-info-holography]], [[qg-deep-dive-3-holographic-codes]] | Information / holography / QEC language for horizons | Page-curve / island questions (not computed on Routes 1–3) |
+| [[qg-deep-dive-2-info-holography]], [[qg-deep-dive-3-holographic-codes]], [[swingle-large-n-mera-holography]] | Information / holography / QEC / MERA min-cut language for horizons | Page-curve / island questions (not computed on Routes 1–3) |
 | [[pre-bang-leftovers]] | PBH / bounce *origin* | Asking where horizons come from cosmologically |
 | [[warp-drive-positive-energy]] | NEC bookkeeping contrast (metric engineering) | Comparing NEC use in evaporation vs warp cruise — home on [[modified-speculative-gravity]] |
 | [[quantum-jamming]] | Operational horizon / causality side door (already Route side note) | DI / multiparty foundations |
@@ -137,7 +137,7 @@ These appear in `related_papers` and matter for the stack, but they are **not** 
 | --- | --- |
 | Core papers | [[evaporating-charged-black-holes]], [[hawking-radiation-charge-shell]], [[frozen-in-gravitational-fields]] |
 | Side paper | [[quantum-jamming]] |
-| Extended neighbors | [[black-hole-third-law-violation]], [[qg-deep-dive-2-info-holography]], [[qg-deep-dive-3-holographic-codes]], [[pre-bang-leftovers]] |
+| Extended neighbors | [[black-hole-third-law-violation]], [[qg-deep-dive-2-info-holography]], [[qg-deep-dive-3-holographic-codes]], [[swingle-large-n-mera-holography]], [[pre-bang-leftovers]] |
 | Concepts | [[hawking-radiation]], [[null-energy-condition]], [[reissner-nordstrom]], [[black-hole-interiors]], [[double-copy]], [[frozen-in-gravity]], [[primordial-black-holes]] |
 
 ## Related synthesis

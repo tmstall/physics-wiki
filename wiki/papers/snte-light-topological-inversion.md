@@ -30,6 +30,7 @@ SnTe is a semiconductor that sits right on the boundary between an ordinary insu
 - Reverse-link: [[topo-chirality-structured-light]]
 - Synthesis: [[condensed-matter-topology-fractionalization]]
 - Reverse-link: [[erte3-competing-cdw-time-domain]]
+- Reverse-link: [[bilayer-mos2-2p-interlayer-exciton]]
 
 - [[brown-zak-nonlinear-transport]], [[photonic-supersolid]], [[quantum-metric-spin-momentum-locking]]
 

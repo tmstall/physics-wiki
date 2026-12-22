@@ -1,8 +1,8 @@
 ---
 tags: [papers, strong-lensing, muse, desi, cosmography, spectroscopy]
-last_updated: 2026-10-09
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [holismokes-sn-winny, fdm-wave-lensing-hs0810, desi-evolving-dark-energy, radio-galaxy-z4946]
+related_papers: [holismokes-sn-winny, fdm-wave-lensing-hs0810, desi-evolving-dark-energy, radio-galaxy-z4946, mg-b2016-compact-dual-agn]
 source_analysis: "raw/analyses/2026-10-09_lin-2026-apjs-286-9_muse-confirmation-desi-lens-candidates.md"
 ---
 
@@ -42,6 +42,7 @@ Double-source-plane systems are the cosmology prize. Two rings behind one lens g
 - DESI as an expansion-history probe (different DESI product): [[desi-evolving-dark-energy]]
 - Other VLT spectroscopic confirmation of rare high-$z$ objects: [[radio-galaxy-z4946]]
 - Concepts: [[strong-gravitational-lensing]]
+- Reverse-link: [[mg-b2016-compact-dual-agn]] — known lens used as a dual-AGN zoom, not a confirmation catalog
 - Synthesis: [[cosmology-expansion-history-and-structure]] (Thread A, geometric $H_0$ / distance-ratio path)
 
 ## Open questions

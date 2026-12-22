@@ -2,7 +2,7 @@
 tags: [papers, ultrafast-optics, nanophotonics, materials]
 last_updated: 2026-08-16
 status: analysis-ingest
-related_papers: [photonic-supersolid, 3d-electron-diffraction-osc, plasma-relativistic-amplifier, beam-driven-plasma-mirror, attosecond-stm-lightwave, evanescent-wave-transverse-spin, freeze-fiber-brillouin, hot-electron-coherent-phonons-ptcu, light-as-friction-brake, sunlight-spdc-ghost-imaging]
+related_papers: [photonic-supersolid, 3d-electron-diffraction-osc, plasma-relativistic-amplifier, beam-driven-plasma-mirror, attosecond-stm-lightwave, evanescent-wave-transverse-spin, freeze-fiber-brillouin, hot-electron-coherent-phonons-ptcu, light-as-friction-brake, sunlight-spdc-ghost-imaging, optical-time-refraction-reflection]
 source_analysis: "raw/analyses/Watching a Nanocrystal Flip a Light Switch.md"
 ---
 
@@ -46,6 +46,7 @@ ITO is the transparent conductor on a phone screen. Shrink it to a 14-nm crystal
 - Reverse-link: [[mmwave-optical-microcomb]]
 
 - Chip-scale light–matter nonlinear order (different quasiparticles): [[photonic-supersolid]]
+- ENZ film switched hard enough for optical time reflection: [[optical-time-refraction-reflection]]
 - Nanoscale materials metrology culture: [[3d-electron-diffraction-osc]]
 - Extreme ultrafast light control (different regime—plasma mirrors vs solid ENZ switch): [[plasma-relativistic-amplifier]], [[beam-driven-plasma-mirror]]
 - Molecular electronics operating-point neighbor: [[molecular-bias-point]]

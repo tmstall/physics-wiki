@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, cosmology, dark-energy, large-scale-structure, hubble-tension]
-last_updated: 2026-11-15
+last_updated: 2026-12-22
 status: synthesis
-related_papers: [desi-evolving-dark-energy, cigars-i-supernova-cosmology, holismokes-sn-winny, gw170817-jet-hubble, big-ring-ultra-large-structure, gigaparsec-anisotropic-structures, newton-ksz-force-law, quantum-damping-cosmological-shear, cosmos-web-cosmic-web, universe-gas-pedal-leaky, early-universe-popiii-flash-ionization, imf-variation-milky-way, primordial-tidal-torque-galaxy-spin, bottom-heavy-imf-early-galaxies, astrid-z0-mbh-lss, hi-intensity-mapping-meerkat, lbt-yp-primordial-helium, topology-of-the-universe, cosmic-lockdown-vacuum-tunneling, tempos-metal-poor-o-stars, muse-desi-lens-confirmation, sign-changing-dark-energy-teleparallel, direct-collapse-black-holes-local-lw, lvk-o4a-cosmological-gwb, rotational-ksz-cluster-motions]
+related_papers: [desi-evolving-dark-energy, cigars-i-supernova-cosmology, holismokes-sn-winny, gw170817-jet-hubble, big-ring-ultra-large-structure, gigaparsec-anisotropic-structures, newton-ksz-force-law, quantum-damping-cosmological-shear, cosmos-web-cosmic-web, universe-gas-pedal-leaky, early-universe-popiii-flash-ionization, imf-variation-milky-way, primordial-tidal-torque-galaxy-spin, bottom-heavy-imf-early-galaxies, astrid-z0-mbh-lss, hi-intensity-mapping-meerkat, lbt-yp-primordial-helium, topology-of-the-universe, cosmic-lockdown-vacuum-tunneling, tempos-metal-poor-o-stars, muse-desi-lens-confirmation, sign-changing-dark-energy-teleparallel, direct-collapse-black-holes-local-lw, lvk-o4a-cosmological-gwb, rotational-ksz-cluster-motions, leda-4014647-rogue-one]
 ---
 
 # Cosmology: Expansion History and Large-Scale Structure
@@ -162,6 +162,10 @@ This synthesis is **data-driven expansion history and structure**. Speculative /
 - [[direct-collapse-black-holes-local-lw]] — local Lyman–Werner weather in one quasar halo moves heavy-seed formation to $z \approx 22$ without much changing the count. Assembly channel, not an expansion ruler. Census discussion: [[black-hole-feedback-and-changing-look-agn]].
 - [[lvk-o4a-cosmological-gwb]] — O1–O4a null on a cosmological gravitational-wave background, as eight templates. Early-universe exclusion table. It does not move $H_0$ or $w(z)$. Primary home: [[gravitational-wave-strong-field-probes]].
 - [[rotational-ksz-cluster-motions]] — oriented stack of 25 clusters. The dipole is internal gas motion (mergers included in the journal title), about four times galaxy speeds, and it drops when Coma is removed or weights are equalized. Not an $H_0$ result and not the pairwise force law on [[newton-ksz-force-law]]. Giant-impact atmospheres stay off this hub.
+
+## Addendum (2026-12-22)
+
+- [[leda-4014647-rogue-one]] — LEDA 4014647 is a dark-matter-rich, ~13 Gyr dwarf on the NGC 1052 trail. That removes it from the trail-born DF2/DF4/DF9 population. Interloper versus collision progenitor stays open. Galaxy-structure neighbor, not an expansion ruler. Dynamical-channel discussion: [[dark-matter-detection-channels]].
 
 ## Lint addendum (2026-08-31)
 

@@ -2,7 +2,7 @@
 tags: [papers, dark-matter, axions, quantum-optics, detectors]
 last_updated: 2026-08-04
 status: analysis-ingest
-related_papers: [gw-induced-fermion-freeze-in, gamma-glow-pbh-detector, noise-driven-qubit-entanglement, dark-photon-plasma-saturation]
+related_papers: [gw-induced-fermion-freeze-in, gamma-glow-pbh-detector, noise-driven-qubit-entanglement, dark-photon-plasma-saturation, qcd-axion-strong-cp-tutorial]
 source_analysis: "spacex_export/extracted-analyses/2026-05-25_axion-quantum-signatures-erased-in-detectors_6487c8e0.md"
 ---
 
@@ -34,6 +34,7 @@ A cavity does not listen to one pure axion tone. It averages thousands of indepe
 ## Connections
 
 - Synthesis: [[dark-matter-detection-channels]]
+- Strong CP / misalignment / search map (tutorial, not a paper): [[qcd-axion-strong-cp-tutorial]]
 
 - DM detection / bounds: [[gamma-glow-pbh-detector]], [[dark-photon-plasma-saturation]]
 - Cosmological DM production context: [[gw-induced-fermion-freeze-in]], [[primordial-black-holes]]

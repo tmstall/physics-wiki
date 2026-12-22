@@ -1,8 +1,8 @@
 ---
 tags: [papers, hhg, euv, xray, light-sources]
-last_updated: 2026-10-01
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [ultrafast-optics-and-solid-state-emitters, correlated-electrons-xray-hhg, bessy-tes-soft-xray-spectrometer]
+related_papers: [ultrafast-optics-and-solid-state-emitters, correlated-electrons-xray-hhg, bessy-tes-soft-xray-spectrometer, euv-ldw-silicon-craters]
 source_analysis: "raw/analyses/2026-09-21_doi-10.1038-s42005-026-02791-5_narrowband-tunable-euv-soft-xray-harmonics.md"
 ---
 
@@ -35,6 +35,7 @@ A high-harmonic source is a clock multiplier locked to one reference laser. The 
 - Ultrafast source and probe shelf (this page is a tunable HHG driver, not a solid-state emitter result): [[ultrafast-optics-and-solid-state-emitters]]
 - A different HHG question — correlated two-electron recombination past the single-electron cutoff, not a tunable comb: [[correlated-electrons-xray-hhg]]
 - Soft X-ray spectrometry on a synchrotron (TES at BESSY II), not a tabletop harmonic source: [[bessy-tes-soft-xray-spectrometer]]
+- Reverse-link: [[euv-ldw-silicon-craters]] — 13.5 nm FEL used as a machining flash, not a tunable spectroscopy comb
 
 ## Source
 

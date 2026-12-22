@@ -39,6 +39,7 @@ In a uniform laser beam the hidden spin-momentum eddies cancel like closed curre
 - Structured light / chirality: [[topo-chirality-structured-light]], [[twisted-light-chiral-ms]], [[nonabelian-photonic-braiding]]
 - Optical control / field sampling: [[photon-number-optical-analogy-control]], [[ito-nanocrystal-fieldoscopy]], [[fieldoscopy]]
 - Concepts: [[epsilon-near-zero]] (related near-field / interface optics)
+- Time-varying ENZ switch, a different question: [[optical-time-refraction-reflection]]
 - Key terms: Belinfante spin momentum, evanescent wave, transverse spin, Poynting vector, Fedorov–Imbert shift, TIR near field
 
 ## Source

@@ -2,7 +2,7 @@
 tags: [papers, complex-systems, multiagent-ai, social-simulation, infrastructure]
 last_updated: 2026-08-29
 status: analysis-ingest
-related_papers: [ai-agents-majority-following, emergent-social-conventions-llm-populations]
+related_papers: [ai-agents-majority-following, emergent-social-conventions-llm-populations, kokotajlo-superintelligent-ai-podcast]
 source_analysis: "raw/analyses/2026-08-27_arxiv-2411.11581_oasis-million-agent-social-simulator.md"
 ---
 
@@ -39,6 +39,7 @@ Think game-server architecture for a million LLM NPCs: one authoritative world s
 - Controlled naming-game convention + collective bias + committed-minority tipping: [[emergent-social-conventions-llm-populations]]
 - Same genre, opposite method: those papers fit clean thresholds in instrumented toy games; OASIS scales a reusable platform sandbox and watches qualitative group behavior intensify.
 - Synthesis: [[multi-agent-collective-ai]] (Thread C — platform-scale sandbox).
+- Podcast claim about a copy-swarm coordinating on a shared board, not a measurement: [[kokotajlo-superintelligent-ai-podcast]]
 - Index: **Multi-agent systems & collective AI**.
 
 ## Open questions

@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, black-holes, agn, feedback, galaxy-evolution]
-last_updated: 2026-11-28
+last_updated: 2026-12-22
 status: synthesis
-related_papers: [jwst-filament-cnd-ngc4696, category-79-quasar-wind, radio-changing-look-agn, glimpse-17775-cocoon, smbh-inclination-angle, mrk501-double-jet-smbbh, ultramassive-bh-binary-cavity, high-z-quasar-pair-merger, bh-recoils-agn-survey, black-hole-recoil-agn, euclid-high-z-quasar-census, naked-black-hole-candidate, muse-quasar-filament-z3, dual-agn-green-pea, stellar-spin-repeating-partial-tde, astrid-z0-mbh-lss, direct-bh-mass-lrd-abell2744, jet-aligned-halpha-cgm, radio-galaxy-z4946, direct-collapse-black-holes-local-lw, euclid-quasar-z8-j1504]
+related_papers: [jwst-filament-cnd-ngc4696, category-79-quasar-wind, radio-changing-look-agn, glimpse-17775-cocoon, smbh-inclination-angle, mrk501-double-jet-smbbh, ultramassive-bh-binary-cavity, high-z-quasar-pair-merger, bh-recoils-agn-survey, black-hole-recoil-agn, euclid-high-z-quasar-census, naked-black-hole-candidate, muse-quasar-filament-z3, dual-agn-green-pea, stellar-spin-repeating-partial-tde, astrid-z0-mbh-lss, direct-bh-mass-lrd-abell2744, jet-aligned-halpha-cgm, radio-galaxy-z4946, direct-collapse-black-holes-local-lw, euclid-quasar-z8-j1504, mg-b2016-compact-dual-agn]
 ---
 
 # Black Hole Feedback and Changing-Look AGN
@@ -32,7 +32,7 @@ Think of a power plant with a fuel pipe, a furnace, an exhaust stack, and occasi
 | **Furnace mode** | Accretion lights a quasar / AGN; soft vs hard continua, WLQ vs strong-lined | [[category-79-quasar-wind]], [[glimpse-17775-cocoon]], [[euclid-high-z-quasar-census]] |
 | **Exhaust (radiative)** | UV / X-ray winds carry mass and kinetic power | [[category-79-quasar-wind]] |
 | **Exhaust (mechanical)** | Jets and radio lobes reheat atmospheres; radio loudness can flip | [[radio-changing-look-agn]], [[mrk501-double-jet-smbbh]], [[radio-galaxy-z4946]] (hidden $z=4.95$ radio galaxy; power ranking overstated) |
-| **Pairing** | Two holes in one host; inclination filters merger vs stall | [[smbh-inclination-angle]], [[high-z-quasar-pair-merger]], [[mrk501-double-jet-smbbh]], [[dual-agn-green-pea]] |
+| **Pairing** | Two holes in one host; inclination filters merger vs stall | [[smbh-inclination-angle]], [[high-z-quasar-pair-merger]], [[mrk501-double-jet-smbbh]], [[dual-agn-green-pea]], [[mg-b2016-compact-dual-agn]] |
 | **Hardening / scouring** | Binary slingshots stars and gas; kpc cavities | [[ultramassive-bh-binary-cavity]] |
 | **Kick** | GW recoil flings the remnant through the nucleus | [[bh-recoils-agn-survey]], [[black-hole-recoil-agn]] |
 
@@ -90,12 +90,13 @@ An NLS1 jumped from radio-quiet (~1.4 mJy) to radio-loud (~39 mJy) and *stayed* 
 
 ## Rung 4 — Pairing: inclination, duals, and imaged jets
 
-**Papers:** [[smbh-inclination-angle]], [[high-z-quasar-pair-merger]], [[mrk501-double-jet-smbbh]], [[dual-agn-green-pea]]
+**Papers:** [[smbh-inclination-angle]], [[high-z-quasar-pair-merger]], [[mrk501-double-jet-smbbh]], [[dual-agn-green-pea]], [[mg-b2016-compact-dual-agn]]
 
 - **Inclination filter:** Post-merger disk galaxies — secondary SMBH orbital tilt $\lesssim 20^\circ$ favors merger in a few Gyr; $\gtrsim 45^\circ$ risks everlasting high-inclination stall ([[smbh-inclination-angle]]).
 - **High-$z$ dual:** Confirmed quasar pair in a $z=5.7$ merger with a tidal gas bridge — dual engines in the early universe ([[high-z-quasar-pair-merger]]).
 - **Local imaging:** Mrk 501’s second jet loops around the primary — binary deep in the final-parsec regime ([[mrk501-double-jet-smbbh]]).
 - **Compact Green Pea dual:** First confirmed dual AGN in a metal-poor Green Pea (Chandra+Keck multi-factor; arXiv-only at ingest) — extends dual habitat beyond massive mergers ([[dual-agn-green-pea]], [[dual-agn]]).
+- **Lensed 175 pc pair:** MG B2016+112 at $z=3.273$. Chandra absorption and a MUSE line-ratio control support two buried engines at about $3\sigma$. Masses and feeding rates are internally inconsistent; a consistent recipe gives about 1:18, not a major merger ([[mg-b2016-compact-dual-agn]]).
 
 **Intuition:** Two black holes in one galaxy are not guaranteed to merge. Geometry is a gate: flat coplanar orbits sink; polar orbits can hang. Dual quasars and double jets are the times when *both* furnaces light up before the final plunge.
 
@@ -184,7 +185,7 @@ Do not force one “SMBH feedback theory.” Prefer a **stack of constraints**:
 | Radiative exhaust | [[category-79-quasar-wind]] |
 | Mechanical / radio mode | [[radio-changing-look-agn]], [[mrk501-double-jet-smbbh]] |
 | Early / extreme AGN | [[glimpse-17775-cocoon]], [[euclid-high-z-quasar-census]], [[naked-black-hole-candidate]] |
-| Pairing | [[smbh-inclination-angle]], [[high-z-quasar-pair-merger]], [[mrk501-double-jet-smbbh]] |
+| Pairing | [[smbh-inclination-angle]], [[high-z-quasar-pair-merger]], [[mrk501-double-jet-smbbh]], [[dual-agn-green-pea]], [[mg-b2016-compact-dual-agn]] |
 | Scars | [[ultramassive-bh-binary-cavity]], [[bh-recoils-agn-survey]], [[black-hole-recoil-agn]] |
 | Concepts | [[supermassive-black-hole-binaries]], [[dual-agn]], [[dynamical-friction]], [[pulsar-timing-arrays]] |
 | Sister synthesis (interiors) | [[black-hole-evaporation-energy-conditions]] |

@@ -1,8 +1,8 @@
 ---
 tags: [papers, condensed-matter, graphene, transport]
-last_updated: 2026-08-16
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [quantum-metallurgy-cdw, photonic-supersolid, supermoire-trilayer-graphene-sc, quantum-metric-spin-momentum-locking, anyon-trions-twisted-mote2, hot-electron-coherent-phonons-ptcu, snte-light-topological-inversion]
+related_papers: [quantum-metallurgy-cdw, photonic-supersolid, supermoire-trilayer-graphene-sc, quantum-metric-spin-momentum-locking, anyon-trions-twisted-mote2, hot-electron-coherent-phonons-ptcu, snte-light-topological-inversion, magic-angle-tbg-insulator-superconductivity]
 source_analysis: "claude_export/extracted-analyses/2026-06-21_a-new-kind-of-quantum-static_860d3f57.md"
 ---
 
@@ -36,7 +36,7 @@ Brown–Zak physics and the quantum metric ([[quantum-metric-spin-momentum-locki
 - Reverse-link: [[hot-electron-coherent-phonons-ptcu]]
 - Reverse-link: [[snte-light-topological-inversion]]
 
-- Condensed-matter: [[quantum-metallurgy-cdw]], [[photonic-supersolid]], [[supermoire-trilayer-graphene-sc]], [[anyon-trions-twisted-mote2]]
+- Condensed-matter: [[quantum-metallurgy-cdw]], [[photonic-supersolid]], [[supermoire-trilayer-graphene-sc]], [[anyon-trions-twisted-mote2]], [[magic-angle-tbg-insulator-superconductivity]]
 - Concepts: moiré / Brown–Zak fermions (folded); nonlinear transport as geometry probe
 
 - Related (SpaceX set): [[nickelate-nodeless-gap-arpes]] — Nickelate ARPES SC

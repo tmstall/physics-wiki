@@ -40,6 +40,7 @@ A harder China-sales line (no licensed Hopper shipments; a quarter that assumes 
 ## Connections
 
 - Not the agent-population cluster. A CEO transition is not a group of agents: [[multi-agent-collective-ai]].
+- Not the Kokotajlo podcast summary, which sits in that cluster: [[kokotajlo-superintelligent-ai-podcast]]
 - Not the machine-learning Islands shelf (scaling exponents and a ReLU identity answer different questions).
 - Islands, one-page tech-governance shelf. No concept page.
 

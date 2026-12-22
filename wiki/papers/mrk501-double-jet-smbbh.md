@@ -1,8 +1,8 @@
 ---
 tags: [papers, black-holes, radio-astronomy, gravitational-waves]
-last_updated: 2026-08-16
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [smbh-inclination-angle, high-z-quasar-pair-merger, ultramassive-bh-binary-cavity, pulsars-satellite-masses, entropy-maximization-bh-mergers, jwst-filament-cnd-ngc4696, radio-changing-look-agn]
+related_papers: [smbh-inclination-angle, high-z-quasar-pair-merger, ultramassive-bh-binary-cavity, pulsars-satellite-masses, entropy-maximization-bh-mergers, jwst-filament-cnd-ngc4696, radio-changing-look-agn, mg-b2016-compact-dual-agn]
 source_analysis: "raw/analyses/List2_Combined_Clean.md (Two Jets, One Core, Zero Wiggle Room)"
 ---
 
@@ -46,6 +46,7 @@ One black hole, one jet. Two holes, two jets—and if they orbit, one jet’s pa
 - Synthesis: [[black-hole-feedback-and-changing-look-agn]] (feedback / changing-look ladder)
 - Reverse-link: [[horizon-direct-wave-gw250114]]
 - Reverse-link: [[dual-agn-green-pea]]
+- Reverse-link: [[mg-b2016-compact-dual-agn]]
 - Reverse-link: [[pks2233-neutrino-lensing]]
 
 ## Source

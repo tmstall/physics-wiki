@@ -1,8 +1,8 @@
 ---
 tags: [papers, condensed-matter, moire, fractional-chern, optics]
-last_updated: 2026-08-04
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [fractional-fermi-sea-1d-bosons, three-body-quantum-company, brown-zak-nonlinear-transport, photonic-supersolid]
+related_papers: [fractional-fermi-sea-1d-bosons, three-body-quantum-company, brown-zak-nonlinear-transport, photonic-supersolid, bilayer-mos2-2p-interlayer-exciton, magic-angle-tbg-insulator-superconductivity]
 source_analysis: "spacex_export/extracted-analyses/2026-02-16_anyon-trions-reveal-fractional-charges-in-twisted-mote_7e86dd11.md"
 ---
 
@@ -40,6 +40,8 @@ Fractional quantum Hall anyons used to need monster magnets and pristine 2DEG. M
 
 - Related (SpaceX set): [[supermoire-trilayer-graphene-sc]] — Supermoiré trilayer graphene SC
 - Synthesis: [[condensed-matter-topology-fractionalization]] (fractionalization & topology map)
+- Reverse-link: [[bilayer-mos2-2p-interlayer-exciton]] — TMD optical spectroscopy neighbor; interlayer p exciton, not fractional charge
+- Reverse-link: [[magic-angle-tbg-insulator-superconductivity]] — graphene moiré SC neighbor; not fractional charge
 
 ## Source
 

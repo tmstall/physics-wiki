@@ -1,8 +1,8 @@
 ---
 tags: [papers, agn, dual-agn, green-pea, galaxy-mergers, x-ray]
-last_updated: 2026-08-19
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [high-z-quasar-pair-merger, mrk501-double-jet-smbbh, glimpse-17775-cocoon, euclid-high-z-quasar-census, smbh-inclination-angle, bh-recoils-agn-survey, astrid-z0-mbh-lss]
+related_papers: [high-z-quasar-pair-merger, mrk501-double-jet-smbbh, glimpse-17775-cocoon, euclid-high-z-quasar-census, smbh-inclination-angle, bh-recoils-agn-survey, astrid-z0-mbh-lss, mg-b2016-compact-dual-agn]
 source_analysis: "raw/analyses/2026-08-17_arxiv-2607.17729_dual-agn-green-pea-galaxy.md"
 ---
 
@@ -39,6 +39,7 @@ Green Peas are nearby staging grounds for “early-universe-like” compact, met
 - Local dual / jet binary: [[mrk501-double-jet-smbbh]]
 - Pairing geometry: [[smbh-inclination-angle]]
 - Synthesis: [[black-hole-feedback-and-changing-look-agn]]
+- Reverse-link: [[mg-b2016-compact-dual-agn]] — lensed 175 pc pair at $z=3.273$; dual-engine reading at about $3\sigma$; masses unsettled
 
 ## Open questions
 

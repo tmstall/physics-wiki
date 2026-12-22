@@ -39,6 +39,7 @@ Galaxy “missing mass” can be an accounting error: spin energy is real energy
 - Alternatives to particle DM / MOND: [[modified-newtonian-dynamics]], [[newton-ksz-force-law]] (large-scale force law prefers \(n\approx 2\)).
 - Other DM production ideas in the wiki: [[gw-induced-fermion-freeze-in]], [[pre-bang-leftovers]], [[primordial-black-holes]].
 - Concepts: [[alena-tensor]]
+- Reverse-link: [[leda-4014647-rogue-one]]
 
 ## Source
 

@@ -2,7 +2,7 @@
 tags: [papers, qcd, instantons, atlas, lhc, soft-qcd]
 last_updated: 2026-11-28
 status: analysis-ingest
-related_papers: [eta-prime-mesic-nucleus, x2370-pseudoscalar-glueball, yang-mills-existence-mass-gap, gluon-production-cgc-bcfw]
+related_papers: [eta-prime-mesic-nucleus, x2370-pseudoscalar-glueball, yang-mills-existence-mass-gap, gluon-production-cgc-bcfw, qcd-axion-strong-cp-tutorial]
 source_analysis: "raw/analyses/2026-11-27_arxiv-2611.22092_atlas-qcd-instanton-search-low-mass-isotropic.md"
 ---
 
@@ -51,6 +51,7 @@ The DD-1 appendix (2026-11-28) explains the design. It does not add a measuremen
 - The mass gap is a different nonperturbative question: [[yang-mills-existence-mass-gap]]
 - A known dilute–dense amplitude, not a vacuum-tunneling search: [[gluon-production-cgc-bcfw]]
 - Synthesis: [[nuclear-dense-matter-precision]]
+- Strong CP problem and the axion as the proposed dynamical fix (tutorial): [[qcd-axion-strong-cp-tutorial]]
 
 ## Open questions
 

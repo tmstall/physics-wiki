@@ -1,6 +1,6 @@
 ---
 tags: [synthesis, nuclear-physics, qcd, dense-matter, heavy-ion, precision]
-last_updated: 2026-11-28
+last_updated: 2026-12-22
 status: synthesis
 related_papers: [rhic-net-proton-fluctuations, na61-isospin-kaon-asymmetry, emc-effect-marathon-a3, color-superconductivity-qcd, nucleus-shell-src-memory, star-jpsi-spin-interference, alice-jpsi-gluon-saturation, high-pt-physics-cern-isr, eta-prime-mesic-nucleus, b-meson-fcnc-anomaly, levinthal-high-pt-isr, nucleus-tells-on-itself, intrinsic-charm-proton-nnpdf, x2370-pseudoscalar-glueball, alice-oo-nene-nuclear-geometry-flow, tracking-baryon-number-nuclear-collisions, equilibrated-fraction-oo-qcd, baryon-semileptonic-polarization-entanglement, zz-entanglement-higgs-decays, star-pt-correlations-qcd-critical, cms-black-holes-sphalerons-svm, star-oxygen-jet-quenching, heavy-quark-non-gaussian-transport, gluon-production-cgc-bcfw, lhcb-b0-mumu-run3, yang-mills-existence-mass-gap, atlas-qcd-instanton-search]
 ---
@@ -133,6 +133,8 @@ This synthesis is **nuclear / dense-matter precision**. Multi-messenger HEA and 
 [[eta-prime-mesic-nucleus]]: semi-exclusive search for η′ bound in a carbon remnant tightens the optical potential without a discovery claim — a density probe of U(1)$_A$ / topological mass.
 
 **Addendum (2026-11-28).** [[atlas-qcd-instanton-search]] is the first LHC look for the same tunneling events that give the η′ most of its mass. Low-pileup 2015 data show a 3.5σ excess of soft, round events in a window the generator barely trusts. The excess is systematic-limited: a 13.5% background shift removes it, and the flavor fingerprint (extra strangeness and charm) was not measured. A factor 2.3 above the nominal rate sits inside a theory band of about twenty either way. File it next to [[eta-prime-mesic-nucleus]] as an unconfirmed shape hint, not as a discovery of instantons and not as a mass measurement.
+
+**Addendum (2026-12-22).** [[qcd-axion-strong-cp-tutorial]] is a teaching dive, not a nuclear-density measurement. It belongs on [[dark-matter-detection-channels]]. The QCD reminder that matters here: the $\eta'$ mass tracks the pure-glue topological susceptibility; the axion mass tracks the full-QCD susceptibility, which light quarks suppress. Same anomaly, weaker grip on the axion.
 
 **Intuition:** Trap a fat topological meson in a nucleus and ask whether the vacuum softens. Coincidence protons kill the quasi-free noise that buried earlier inclusive tries.
 

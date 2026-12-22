@@ -37,6 +37,7 @@ Hawking’s bookkeeping lets radiation entropy grow without bound; unitarity dem
 - QG info / holography deep dive: [[qg-deep-dive-2-info-holography]]
 - Concept: [[hawking-radiation]]
 - Dynamical first-law / far-from-equilibrium thermo: [[bh-thermo-far-from-equilibrium]]
+- Tensor-network geometry cousin, not this Page-curve claim: [[swingle-large-n-mera-holography]]
 
 ## Source
 

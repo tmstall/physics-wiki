@@ -1,8 +1,8 @@
 ---
 tags: [papers, machine-learning, scaling-laws, transformers, architecture]
-last_updated: 2026-10-09
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [extracting-reasoning-traces-proprietary-llms, deep-relu-statmech-realization, oasis-million-agent-social-simulator]
+related_papers: [extracting-reasoning-traces-proprietary-llms, deep-relu-statmech-realization, oasis-million-agent-social-simulator, mechanistic-indicators-llm-understanding]
 source_analysis: "raw/analyses/2026-10-09_arxiv-2609.19107_model-growth-looping-scaling-exponents.md"
 ---
 
@@ -42,6 +42,7 @@ A rising compute multiplier is the plot that makes a 5% exponent gap look like r
 - Stat-mech exact ReLU mapping (theory cousin, not a scaling law): [[deep-relu-statmech-realization]]
 - Population-scale LLM deployment (different question): [[oasis-million-agent-social-simulator]]
 - Islands ML/computation shelf; no synthesis hub yet
+- Interpretability / understanding neighbor, a different question: [[mechanistic-indicators-llm-understanding]]
 
 ## Open questions
 

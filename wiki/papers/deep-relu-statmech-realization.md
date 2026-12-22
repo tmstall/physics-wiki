@@ -1,8 +1,8 @@
 ---
 tags: [papers, machine-learning, statistical-mechanics, relu, theory]
-last_updated: 2026-10-09
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [model-growth-looping-scaling-exponents, quantum-jamming, particle-view-nn-wavefunction]
+related_papers: [model-growth-looping-scaling-exponents, quantum-jamming, particle-view-nn-wavefunction, mechanistic-indicators-llm-understanding]
 source_analysis: "raw/analyses/2026-10-09_arxiv-2609.22965_deep-relu-exact-statistical-mechanics-realization.md"
 ---
 
@@ -41,6 +41,7 @@ Warm, averaging all masks equally, is a purely linear model. Cold, you get the p
 - Neural many-body wavefunctions (NN as physics tool, not NN-as-stat-mech): [[particle-view-nn-wavefunction]]
 - Foundations neighbor (jamming / constraint language, not this construction): [[quantum-jamming]]
 - Islands ML/computation shelf with the scaling paper; no synthesis hub yet
+- Interpretability / understanding neighbor, a different question: [[mechanistic-indicators-llm-understanding]]
 - A different exact identity, not this mask ensemble: [[eml-single-operator]] (Formal mathematics Islands, not this shelf)
 
 ## Open questions

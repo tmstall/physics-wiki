@@ -1,8 +1,8 @@
 ---
 tags: [papers, llm, security, multi-agent, ai]
-last_updated: 2026-09-05
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [multi-agent-collective-ai, emergent-social-conventions-llm-populations, oasis-million-agent-social-simulator]
+related_papers: [multi-agent-collective-ai, emergent-social-conventions-llm-populations, oasis-million-agent-social-simulator, kokotajlo-superintelligent-ai-podcast, mechanistic-indicators-llm-understanding]
 source_analysis: "raw/analyses/2026-09-04_arxiv-2608.09867_extracting-reasoning-traces-proprietary-llms.md"
 ---
 
@@ -39,7 +39,9 @@ AEAD is a sealed envelope that authenticity-checks contents — fine against a w
 - LLM population conventions / bias: [[emergent-social-conventions-llm-populations]]
 - Platform-scale agent sandboxes: [[oasis-million-agent-social-simulator]]
 - Majority lock-in cousin: [[ai-agents-majority-following]]
+- Podcast use of chain-of-thought as intent evidence, a different leak/readability problem: [[kokotajlo-superintelligent-ai-podcast]]
 - Transformer scaling / growth (training-economics cousin, not a population result): [[model-growth-looping-scaling-exponents]]
+- Interpretability / understanding neighbor, a different internals question: [[mechanistic-indicators-llm-understanding]]
 - Do **not** force a physics metaphor — this is access-control failure on shared crypto infrastructure.
 
 ## Source

@@ -42,6 +42,7 @@ The log of such a filter is an electrostatic potential, with charges at the filt
 - Holographic information and de Sitter, different questions: [[qg-deep-dive-2-info-holography]], [[qg-deep-dive-4-de-sitter]], [[entanglement-islands-page-curves-kerr-ads]]
 - Horizon thermodynamics is a different ledger: [[black-hole-thermodynamics]] does not gain a new area law from this slope
 - Companion Hexagon paper: the Hawking–Page switch at weak coupling still has a first-order jump, [[hawking-page-weak-coupling]]
+- Large-$N$ tensor-network geometry, a different holographic constraint: [[swingle-large-n-mera-holography]]
 
 ## Open questions
 

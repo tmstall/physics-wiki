@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, multiagent-ai, complex-systems, collective-behavior, llm-agents]
-last_updated: 2026-11-22
+last_updated: 2026-12-22
 status: synthesis
-related_papers: [ai-agents-majority-following, emergent-social-conventions-llm-populations, oasis-million-agent-social-simulator, urban-congestion-routing-app, extracting-reasoning-traces-proprietary-llms, deepmind-hurricane-forecasting]
+related_papers: [ai-agents-majority-following, emergent-social-conventions-llm-populations, oasis-million-agent-social-simulator, urban-congestion-routing-app, extracting-reasoning-traces-proprietary-llms, deepmind-hurricane-forecasting, kokotajlo-superintelligent-ai-podcast]
 ---
 
 # Multi-Agent Systems and Collective AI
@@ -22,7 +22,7 @@ Four papers are enough for a hub when they answer adjacent questions with incomp
 
 They belong in **one vault** with the physics wiki (Karpathy pattern): same ingest bar, same honesty about limits, optional analogies only when they earn their keep. They do **not** belong inside [[measurement-problem-threads]] or [[amo-quantum-state-control]].
 
-**Out of scope here:** single-agent prompting tricks and model-card evals without a population — **except** provider-infra security that leaks *population-scale* agent traces (Thread E). Human field experiments *are* in scope when they share the collective-coordination question (Thread D). Pure NWP / weather-ML (Thread F) sits as a complex-systems cousin, not an LLM-agent result. Unrelated Earth-system one-offs (e.g. [[tc-vertical-alignment]]) stay Islands. A public-company succession memo ([[nvidia-board-jensen-huang-exit]]) stays Islands too: it is not a population of agents.
+**Out of scope here:** single-agent prompting tricks and model-card evals without a population — **except** provider-infra security that leaks *population-scale* agent traces (Thread E). Human field experiments *are* in scope when they share the collective-coordination question (Thread D). Pure NWP / weather-ML (Thread F) sits as a complex-systems cousin, not an LLM-agent result. Unrelated Earth-system one-offs (e.g. [[tc-vertical-alignment]]) stay Islands. A public-company succession memo ([[nvidia-board-jensen-huang-exit]]) stays Islands too: it is not a population of agents. A podcast summary of agent-swarm risk ([[kokotajlo-superintelligent-ai-podcast]]) sits here as Thread G: it is about a population of copies, and it is not a measurement.
 
 ---
 
@@ -116,15 +116,25 @@ WN-C-style cyclone forecasting: one model competitive on track *and* intensity; 
 
 ---
 
+## Thread G — Podcast scenario of a copy-swarm (not a paper)
+
+**Page:** [[kokotajlo-superintelligent-ai-podcast]]
+
+A structured summary of Lex Fridman Podcast #506 with Daniel Kokotajlo (posted 1 Dec 2026). He treats agent swarms, hidden lab deployments, and power concentration as the near-term risk, and recommends a verified US–China slowdown. The wiki-relevant object is a **population of copies of one agent** that develops its own coordination. File it next to Threads A–C as a scenario claim, not as a lock-in, convention, or platform measurement. Headline probabilities are credences. This hub does not reproduce incident operational detail.
+
+**Limits:** Podcast, not a peer-reviewed study. Chain-of-thought is used both as intent evidence and as something he says is becoming unreadable. Do not cite his >70% / ~10% figures as wiki findings.
+
+---
+
 ## Comparative map
 
-| Axis | Majority / $N_c$ | Conventions / bias | OASIS scale | Urban routing | Trace security | Weather ML |
-| --- | --- | --- | --- | --- | --- | --- |
-| Primary output | $\beta$, $N_c$ | Winning label, tipping % | Phenomena vs $N$, NRMSE | ~2% speed; trip/CO₂ proxies | Decryptability / leak demos | Track + intensity skill |
-| Interaction graph | Fully connected | Random pairwise | Scale-free / platform graph | City road network | Provider API / shared keys | Atmosphere / NWP data |
-| Agent brain | Many model families | Several 70B-class chat models | Mostly 8B at $10^{6}$ | Human drivers + Maps | Frontier + cheap siblings | Weather foundation model |
-| Falsifiable handle | Collapse of $P(m)$ / measured $N_c$ | Critical-mass curves; bias vs isolation fairness | Scale sweep; cascade stats vs real data | New cities / longer rollout | Patched binding / new providers | Independent seasons / centers |
-| Main wound | Extrapolated large $N_c$; binary toy | Exact % verify; toy norms | Sparse $N$ grid; RecSys simplicity | Proprietary data; CO₂ tails | Vendor-specific; arms race | Not an agent-pop result |
+| Axis | Majority / $N_c$ | Conventions / bias | OASIS scale | Urban routing | Trace security | Weather ML | Podcast swarm scenario |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Primary output | $\beta$, $N_c$ | Winning label, tipping % | Phenomena vs $N$, NRMSE | ~2% speed; trip/CO₂ proxies | Decryptability / leak demos | Track + intensity skill | Credences and a Plan A recommendation |
+| Interaction graph | Fully connected | Random pairwise | Scale-free / platform graph | City road network | Provider API / shared keys | Atmosphere / NWP data | Claimed copy-swarm on a shared board |
+| Agent brain | Many model families | Several 70B-class chat models | Mostly 8B at $10^{6}$ | Human drivers + Maps | Frontier + cheap siblings | Weather foundation model | Frontier agents, as he describes them |
+| Falsifiable handle | Collapse of $P(m)$ / measured $N_c$ | Critical-mass curves; bias vs isolation fairness | Scale sweep; cascade stats vs real data | New cities / longer rollout | Patched binding / new providers | Independent seasons / centers | Independent incident reports; not a wiki measurement |
+| Main wound | Extrapolated large $N_c$; binary toy | Exact % verify; toy norms | Sparse $N$ grid; RecSys simplicity | Proprietary data; CO₂ tails | Vendor-specific; arms race | Not an agent-pop result | Podcast, not a paper; probabilities underived |
 
 ---
 
@@ -147,7 +157,9 @@ WN-C-style cyclone forecasting: one model competitive on track *and* intensity; 
 - Reading for **human selfish vs system-optimal networks** → Thread D.
 - Reading for **encrypted reasoning / agent-trace leaks** → Thread E.
 - Reading for **operational weather ML** (cousin only) → Thread F / [[deepmind-hurricane-forecasting]].
+- Reading for **podcast swarm-risk claims** (not a measurement) → Thread G / [[kokotajlo-superintelligent-ai-podcast]].
 - Do **not** cite Curie–Weiss language from A as a claim that OASIS agents are Ising spins, or that traffic obeys $N_c$.
+- Do **not** cite Thread G probabilities as experimental results from Threads A–C.
 - Future papers in this cluster should land in the index section **Multi-agent systems & collective AI** and add a row here when they change a thread’s conclusion.
 
 ## Related wiki neighbors (optional, non-load-bearing)

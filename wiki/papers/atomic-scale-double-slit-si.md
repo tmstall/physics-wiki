@@ -1,8 +1,8 @@
 ---
 tags: [papers, electron-microscopy, condensed-matter, interferometry, phonons]
-last_updated: 2026-08-29
+last_updated: 2026-12-22
 status: analysis-ingest
-related_papers: [3d-electron-diffraction-osc, positronium-diffraction-graphene, hot-electron-coherent-phonons-ptcu, attosecond-stm-lightwave]
+related_papers: [3d-electron-diffraction-osc, positronium-diffraction-graphene, hot-electron-coherent-phonons-ptcu, attosecond-stm-lightwave, euv-ldw-silicon-craters]
 source_analysis: "raw/analyses/2026-08-27_doi-10.1038-s41586-026-10914-9_atomic-scale-double-slit-interferometry-si.md"
 ---
 
@@ -40,6 +40,7 @@ Young’s slits usually live in a lab you build. Here the lab is the lattice: ai
 - Matter-wave diffraction cousin (different probe, same “wave through a lattice” language): [[positronium-diffraction-graphene]]
 - Phonon / lattice-dynamics cousin (coherent phonons driven optically, not fringe-visibility stiffness): [[hot-electron-coherent-phonons-ptcu]]
 - Atomic-scale electron probe neighbor (STM lightwave, different observable): [[attosecond-stm-lightwave]]
+- Reverse-link: [[euv-ldw-silicon-craters]] — silicon as an ablation target, not an interferometer
 
 ## Open questions
 

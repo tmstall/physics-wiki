@@ -1710,3 +1710,67 @@ One-time exception to “raw/ is immutable,” this file only. The 2026-11-15 in
 
 [[gluon-production-cgc-bcfw]] keeps the existing claims and adds **Deep-dive clarifications**: BCFW is a complex dial on two momenta, rebuilt from the blowups, and valid only if the amplitude dies at large dial (Appendix C falloff); each blowup is two smaller physical amplitudes; the §4.2 transverse coordinates keep a nucleus gluon attached to the source; the two new poles are an on-shell nucleus gluon (§5 bootstrap) and an eikonal split of the fast source line (§7), and the shifted legs choose which poles appear. No new result. The index row, [[parton-jets]], [[alice-jpsi-gluon-saturation]], [[cms-jet-diffusion-wake]], [[yang-mills-existence-mass-gap]], and [[atlas-qcd-instanton-search]] were left unchanged.
 
+## [2026-12-22] ingest | Batch 1 — Swingle MERA, axion tutorial, Kokotajlo podcast, optical time reflection, HWO imager
+
+`ingest all`. No matching ingest-directive card. No `g_` twins. No existing DOI or title page for any of the five. The Swingle source includes a 2026-12-05 deep-dive appendix; those clarifications are folded into the paper page.
+
+### Pages created
+- [[swingle-large-n-mera-holography]] — from `2026-11-30_arxiv-1209.3304_swingle-large-n-mera-holographic-spacetimes.md`. Large-N scrambled MERA turns the 2009 entropy bound into a discrete Ryu–Takayanagi equality. MERA-as-AdS stays contested. DD-1 appendix folded.
+- [[qcd-axion-strong-cp-tutorial]] — from `2026-12-02_deep-dive_dark-matter-axions.md`. Tutorial through Baudis, not a paper and not a detection. Suggested concept stubs were not created.
+- [[kokotajlo-superintelligent-ai-podcast]] — from `2026-12-05_podcast_lex-fridman-506-kokotajlo-superintelligent-ai.md`. Podcast summary in the multi-agent cluster. Credences, not measurements. No operational incident detail.
+- [[optical-time-refraction-reflection]] — from `2026-12-06_arxiv-2601.05566-2605.15632_part1of1_optical-time-refraction-and-reflection.md`. Combined preprint analysis of an ~8 fs ENZ switch. Opposite-helicity control missing in the preprint.
+- [[hwo-high-resolution-imager]] — from `2026-12-06_arxiv-2610.29957_hwo-high-resolution-imager-design.md`. Islands instrumentation next to Life 2.0. Quoted 9.35 mas pixel and radiator story fail a check of the paper’s own numbers.
+
+### Hubs touched
+- Concepts: [[epsilon-near-zero]], [[fieldoscopy]]
+- Synthesis: [[dark-matter-detection-channels]], [[ultrafast-optics-and-solid-state-emitters]], [[multi-agent-collective-ai]], [[black-hole-evaporation-energy-conditions]], [[entropic-information-gravity]], [[nuclear-dense-matter-precision]]
+- No new concept stub. No new synthesis hub.
+
+### Catalog
+- Papers **298 → 303** · Concepts 62 · Synthesis 18
+- Successes this run: 5. Queue remaining: 7 pending.
+
+## [2026-12-22] ingest | Batch 2 — EUV silicon craters, perfect monitor, MoS₂ 2p, MG B2016 dual AGN, LEDA 4014647
+
+`continue` after batch 1. No matching ingest-directive card. No `g_` twins. No existing DOI or title page for any of the five. No deep-dive companions in `raw/analyses/` for this batch.
+
+### Pages created
+- [[euv-ldw-silicon-craters]] — from `2026-12-06_doi-10.1038-s41598-026-74550-z_euv-ldw-silicon-craters.md`. SACLA 13.5 nm single shots drill repeatable silicon craters. MD depths miss by 2.5–3×. Lite analysis; supplement unread. Defocus claim sits awkwardly with the dose rule.
+- [[perfect-monitor-surface-sensing]] — from `2026-12-06_doi-10.1103-3f8l-5ykv_perfect-monitor-surface-sensing.md`. Islands sensing theory. Optimal monitor counts only the skin. Sphere variance 5/6 for concentration and 7/10 for gradients. Monitor is exactly twice as noisy as an absorber.
+- [[bilayer-mos2-2p-interlayer-exciton]] — from `2026-12-09_doi-10.21203-rs.3.rs-6734783-v1_2p-interlayer-exciton-bilayer-mos2.md`. Unreviewed preprint. Interlayer 2p identified most strongly by a g-factor sign flip. Anticrossing evidence is weaker.
+- [[mg-b2016-compact-dual-agn]] — from `2026-12-10_doi-10.3847-1538-4357-aeaed4-2041-8213-aec41d_part1of1_mg-b2016-112-compact-dual-agn.md`. Two papers, one wiki page. Dual-engine reading at about 3σ. Masses unsettled; consistent recipe gives about 1:18.
+- [[leda-4014647-rogue-one]] — from `2026-12-11_doi-10.1093-mnras-stag1895_leda-4014647-rogue-one.md`. Dark-matter-rich dwarf on the NGC 1052 trail. Not trail-born. Interloper versus progenitor stays open.
+
+### Hubs touched
+- Concepts: [[dual-agn]], [[supermassive-black-hole-binaries]], [[strong-gravitational-lensing]]
+- Synthesis: [[black-hole-feedback-and-changing-look-agn]], [[dark-matter-detection-channels]], [[cosmology-expansion-history-and-structure]], [[ultrafast-optics-and-solid-state-emitters]], [[condensed-matter-topology-fractionalization]]
+- No new concept stub. No new synthesis hub. Perfect-monitor page stays Islands.
+
+### Catalog
+- Papers **303 → 308** · Concepts 62 · Synthesis 18
+- Successes this run: 10. Queue remaining: 2 pending. Next `continue` triggers light lint.
+
+## [2026-12-22] lint | Light lint after 10 successes
+
+Catalog matched disk: 308 papers, 62 concepts, 19 synthesis files (18 hubs + companion). No true orphans. No broken wikilinks on the ten pages ingested this run. Reverse-links added for cousins of the new pages, including [[dynamical-friction]] → [[mg-b2016-compact-dual-agn]]. [[perfect-monitor-surface-sensing]] gained an outbound link to [[index]]. Pre-existing `quantum-jamming` paper/concept slug pair left as-is.
+
+## [2026-12-22] ingest | Batch 3 — magic-angle TBG; mechanistic indicators of LLM understanding
+
+`continue` after light lint. No matching ingest-directive card. No `g_` twins. No existing DOI or title page for either source. No deep-dive companions in `raw/analyses/`. The TBG analysis mentions DD-1; those companions were not staged into `raw/`.
+
+### Pages created
+- [[magic-angle-tbg-insulator-superconductivity]] — from `2026-12-12_doi-10.1038-nature26154-nature26160_part1of1_magic-angle-tbg-insulator-superconductivity.md`. Two 2018 Nature papers, one wiki page. Half-filling insulators and hole-side superconductivity near 1.1°. Phenomena reproduced; Mott and pairing labels contested.
+- [[mechanistic-indicators-llm-understanding]] — from `2026-12-18_arxiv-2507.08017v5_mechanistic-indicators-understanding-llms.md`. Islands ML shelf. Three tiers of understanding plus a motley mix of mechanisms. Lite digest. Not a multi-agent paper. Graduation of the ML shelf not proposed.
+
+### Hubs touched
+- Synthesis: [[condensed-matter-topology-fractionalization]]
+- No new concept stub. No new synthesis hub.
+
+### Catalog
+- Papers **308 → 310** · Concepts 62 · Synthesis 18
+- Successes this run: 12. Queue remaining: 0 pending. Next `continue` triggers full AGENTS lint.
+
+## [2026-12-22] lint | Full AGENTS lint after queue empty
+
+Catalog matched disk: 310 papers, 62 concepts, 19 synthesis files (18 hubs + companion). No index orphans. No broken wikilinks on the twelve pages ingested this run. Wiki-wide unresolved targets remain the historical `[[wikilinks]]` tokens in this log. [[mg-b2016-compact-dual-agn]] one-liner now keeps the dual-engine reading at about 3σ, matching [[dual-agn]] and [[black-hole-feedback-and-changing-look-agn]]. [[swingle-large-n-mera-holography]] and [[entropic-information-gravity]] `related_papers` now match links already in the body. Inbox `incoming/md/` still holds unstaged DD companions and the 2026-12-21 de Sitter M-theory analysis; none of those files is in `raw/`. Report: `LINT_REPORT_2026-12-22.md`. Verdict: PASS.
+

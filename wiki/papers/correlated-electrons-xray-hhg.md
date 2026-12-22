@@ -38,6 +38,7 @@ Standard HHG is one round-trip: tunnel out, ride the laser field, recombine, dum
 - Attosecond / coherent X-ray neighbors: [[beam-driven-plasma-mirror]], [[plasma-relativistic-amplifier]]
 - Table-top ultrafast XUV / lightwave probes: [[tise2-core-level-cdw-excitons]], [[attosecond-stm-lightwave]], [[ito-nanocrystal-fieldoscopy]]
 - Soft-X-ray instrumentation cousin (different facility class): [[bessy-tes-soft-xray-spectrometer]]
+- Reverse-link: [[euv-ldw-silicon-craters]] — EUV as a materials flash, not an HHG source result
 - Synthesis: [[ultrafast-optics-and-solid-state-emitters]] (sub-cycle / X-ray probe hardware map)
 
 ## Open questions

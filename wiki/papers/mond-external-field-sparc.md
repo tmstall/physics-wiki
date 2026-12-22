@@ -37,6 +37,7 @@ In Newton/GR, a lab doesn’t care about the gravity of the Virgo cluster for lo
 - Concepts: External Field Effect (folded); SEP tension note
 - Synthesis: [[modified-speculative-gravity]] (force-law / MOND layer of modified gravity map)
 - Synthesis: [[dark-matter-detection-channels]]
+- Reverse-link: [[leda-4014647-rogue-one]]
 
 ## Source
 

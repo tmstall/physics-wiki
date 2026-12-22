@@ -2,7 +2,7 @@
 tags: [papers, complex-systems, multiagent-ai, statistical-mechanics]
 last_updated: 2026-08-29
 status: analysis-ingest
-related_papers: [emergent-social-conventions-llm-populations, oasis-million-agent-social-simulator]
+related_papers: [emergent-social-conventions-llm-populations, oasis-million-agent-social-simulator, kokotajlo-superintelligent-ai-podcast]
 source_analysis: "raw/analyses/2026-08-18_doi-10.1126-sciadv-aea6091_ai-agents-majority-following-coordination.md"
 ---
 
@@ -37,6 +37,7 @@ Treat each agent’s opinion as a spin. Fully connected majority pull is mean-fi
 - Synthesis: [[multi-agent-collective-ai]]
 - Naming-game conventions, collective bias, committed-minority tipping: [[emergent-social-conventions-llm-populations]]
 - Platform-scale LLM-agent sandbox / herd & polarization at large $N$: [[oasis-million-agent-social-simulator]]
+- Podcast scenario of a copy-swarm, not a lock-in measurement: [[kokotajlo-superintelligent-ai-podcast]]
 - Loose engineering cousin to collective / mean-field control themes on [[amo-quantum-state-control]] (different physics).
 - Do **not** fold into measurement-problem or foundations syntheses.
 

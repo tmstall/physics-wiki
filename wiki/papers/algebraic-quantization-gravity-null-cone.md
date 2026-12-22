@@ -47,6 +47,7 @@ The area law then arrives the Euclidean way, in real time: a boost at the corner
 - Why perturbative gravity loses predictivity: [[qg-deep-dive-2-info-holography]]
 - A weak-coupling phase diagram, not a quantization: [[hawking-page-weak-coupling]]
 - Synthesis: [[entropic-information-gravity]]
+- Tensor-network min-cut cousin, a different area-law construction: [[swingle-large-n-mera-holography]]
 
 ## Open questions
 

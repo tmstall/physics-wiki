@@ -38,6 +38,7 @@ Coherent control is two routes to one outcome adding or cancelling — two clock
 - Synthesis (ultrafast / XUV toolkit): [[ultrafast-optics-and-solid-state-emitters]]
 - Synthesis (state control): [[amo-quantum-state-control]]
 - Two-colour reaction control: [[two-lasers-one-reaction]]
+- Reverse-link: [[euv-ldw-silicon-craters]] — XUV/EUV neighbor; machining, not Raman control
 
 ## Source
 

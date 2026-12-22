@@ -2,7 +2,7 @@
 tags: [papers, nuclear-physics, qcd, hadron-physics]
 last_updated: 2026-08-04
 status: analysis-ingest
-related_papers: [color-superconductivity-qcd, b-meson-fcnc-anomaly]
+related_papers: [color-superconductivity-qcd, b-meson-fcnc-anomaly, atlas-qcd-instanton-search, qcd-axion-strong-cp-tutorial]
 source_analysis: "raw/analyses/List2_Combined_Clean.md (The Ghostly Nucleus That Weighs Less Inside an Atom)"
 ---
 
@@ -42,6 +42,7 @@ This is a **finite-density hadronic** experiment: nuclear matter at roughly satu
 - Flavor / hadron neighbors: [[flavor-changing-neutral-current]] (different regime)
 - Key terms (stubs folded here): **η′ meson** (~958 MeV) is heavy because the **U(1)ₐ anomaly** / topology adds mass beyond the eight light Goldstones; a **mesic nucleus** is a meson bound inside nuclear matter when that mass drops enough at finite density.
 - A collider search for the tunneling events behind that mass, not a bound state: [[atlas-qcd-instanton-search]]
+- Strong CP / axion tutorial: the $\eta'$ and the axion share the anomaly but not the same susceptibility: [[qcd-axion-strong-cp-tutorial]]
 
 ## Source
 

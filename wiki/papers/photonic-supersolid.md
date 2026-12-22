@@ -42,6 +42,7 @@ A supersolid is a rigid convoy of self-driving trains that still glides without 
 - Condensed-matter order cousin (electron-density crystal melting, not polariton supersolid): [[quantum-metallurgy-cdw]].
 - Nonlinear collective modes (magnon hop / bistability, different platform): [[spin-flip-flop-saf]], [[magnons]].
 - Ultrafast solid-state light switch (ENZ nanocrystals + fieldoscopy, different physics): [[ito-nanocrystal-fieldoscopy]], [[epsilon-near-zero]], [[fieldoscopy]].
+- Time-varying ENZ film, a different switch: [[optical-time-refraction-reflection]]
 
 - Related (SpaceX set): [[anyon-trions-twisted-mote2]] — Anyon-trions in twisted MoTe2
 

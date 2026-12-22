@@ -1,8 +1,8 @@
 ---
 tags: [concepts, ultrafast-optics, measurement]
-last_updated: 2026-08-16
+last_updated: 2026-12-22
 status: draft
-related_papers: [ito-nanocrystal-fieldoscopy, evanescent-wave-transverse-spin, photon-number-optical-analogy-control, attosecond-stm-lightwave, photonic-supersolid]
+related_papers: [ito-nanocrystal-fieldoscopy, evanescent-wave-transverse-spin, photon-number-optical-analogy-control, attosecond-stm-lightwave, photonic-supersolid, optical-time-refraction-reflection]
 ---
 
 # Fieldoscopy
@@ -22,3 +22,4 @@ Near-field structure matters once you leave free-space beams: evanescent waves c
 
 - [[ito-nanocrystal-fieldoscopy]], [[epsilon-near-zero]]
 - [[evanescent-wave-transverse-spin]], [[photon-number-optical-analogy-control]]
+- Sub-cycle ENZ switch used for optical time reflection, not a fieldoscopy paper: [[optical-time-refraction-reflection]]
