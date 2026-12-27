@@ -42,6 +42,7 @@ Dust then works as a limiting-reagent test for elements that hide in solids. X-r
 - Which stars fail to explode, not what dust the debris makes: [[neutrino-flavor-failed-supernovae]]
 - A magnetar engine in a superluminous supernova, not this remnant: [[magnetar-slsn-2017egm-fermi]]
 - Synthesis: [[high-energy-astrophysics-multimessenger]]
+- JWST imaging of Sgr B2, a different Galactic infrared target: [[jwst-sagittarius-b2]]
 
 ## Open questions
 

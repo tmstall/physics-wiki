@@ -37,6 +37,7 @@ Type Ia supernovae are almost-standard candles after shape/color corrections, bu
 - Concepts: [[type-ia-supernovae]], [[photometric-redshifts]]
 - Cosmology neighbor: [[cosmos-web-cosmic-web]] (environment and structure at high \(z\); different observables, same LSST/JWST era of large photometric samples).
 - Independent \(H_0\) path (lensed SLSN time delays, not ladder standardization): [[holismokes-sn-winny]]; tension context: [[hubble-tension]].
+- JWST cross-check of the HST Cepheid ladder: [[hubble-constant-hst-jwst-riess]]
 - Dark-energy expansion history (BAO + SN combinations prefer evolving DE over pure \(\Lambda\)): [[desi-evolving-dark-energy]], [[dark-energy-equation-of-state]], [[baryon-acoustic-oscillations]] — CIGaRS-style host physics feeds the SN systematics that those combinations depend on.
 
 ## Open questions

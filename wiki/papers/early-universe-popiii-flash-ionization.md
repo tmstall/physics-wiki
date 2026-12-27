@@ -1,8 +1,8 @@
 ---
 tags: [papers, cosmology, reionization, supermassive-black-holes, first-stars]
-last_updated: 2026-08-04
+last_updated: 2026-12-25
 status: analysis-ingest
-related_papers: [euclid-high-z-quasar-census, high-z-quasar-pair-merger, desi-evolving-dark-energy, muse-quasar-filament-z3, cosmos-web-cosmic-web, glimpse-17775-cocoon, direct-collapse-black-holes-local-lw]
+related_papers: [euclid-high-z-quasar-census, high-z-quasar-pair-merger, desi-evolving-dark-energy, muse-quasar-filament-z3, cosmos-web-cosmic-web, glimpse-17775-cocoon, direct-collapse-black-holes-local-lw, inflation-modes-and-horizons]
 source_analysis: "spacex_export/extracted-analyses/2025-08-20_early-universe-ionization-by-supermassive-stars_fd46ef60.md"
 ---
 
@@ -44,6 +44,8 @@ Standard reionization is a slow city-light rollout at $z\lesssim10$. Pop III.1 i
 - Faint-dwarf iron floor from ordinary (~100 M☉) Pop III, not this supermassive flash: [[megatron-ufd-iron-plateau]]
 - A z = 4.44 ionizing leak, after the flash epoch: [[mxdfz4-4-lyc-emitter]]
 - Synthesis: [[cosmology-expansion-history-and-structure]]
+- Teaching map of the primordial seeds this flash later ionizes: [[inflation-modes-and-horizons]]
+- CMB primer: recombination snapshot and later reionization imprint: [[cosmic-microwave-background-primer]]
 
 ## Source
 

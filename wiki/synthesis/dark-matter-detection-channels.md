@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, dark-matter, axions, cosmology, detectors, primordial-black-holes, gamma-rays]
-last_updated: 2026-12-22
+last_updated: 2026-12-26
 status: synthesis
-related_papers: [axion-detector-quantum-erasure, qcd-axion-strong-cp-tutorial, gamma-glow-pbh-detector, dark-photon-plasma-saturation, gw-induced-fermion-freeze-in, oyashio-extragalactic-gc-stream, leda-4014647-rogue-one, alena-tensor-rotation-dm, mond-external-field-sparc, 43gev-gamma-ray-line-clusters, lz-dm-eft-high-energy-recoil, ultraheavy-dm-levitated-magnet-polonaise, unconventional-materials-light-dm, fdm-wave-lensing-hs0810, primordial-black-holes-are-5d, lvk-o4a-cosmological-gwb]
+related_papers: [axion-detector-quantum-erasure, qcd-axion-strong-cp-tutorial, gamma-glow-pbh-detector, exploding-primordial-black-hole, dark-photon-plasma-saturation, gw-induced-fermion-freeze-in, oyashio-extragalactic-gc-stream, leda-4014647-rogue-one, alena-tensor-rotation-dm, mond-external-field-sparc, 43gev-gamma-ray-line-clusters, lz-dm-eft-high-energy-recoil, ultraheavy-dm-levitated-magnet-polonaise, unconventional-materials-light-dm, fdm-wave-lensing-hs0810, primordial-black-holes-are-5d, lvk-o4a-cosmological-gwb, solar-system-dark-energy-dark-matter-tests]
 ---
 
 # Dark Matter Detection Channels
@@ -50,6 +50,8 @@ This synthesis is **detection and bound channels**. Expansion history and LSS ph
 
 [[axion-detector-quantum-erasure]]: fully quantum axion–photon conversion in cavity haloscopes. Mode averaging (quantum CLT) plus absurdly small conversion efficiency erase intrinsically nonclassical $P$-function signatures before readout. Classical oscillating-field forecasts are what the quantum theory predicts under realistic detector coarse-graining — not a lazy approximation.
 
+**Addendum (2026-12-26).** [[solar-system-dark-energy-dark-matter-tests]] is a forecast, not a detection. Clock networks and spacecraft tracking are proposed light-dark-matter and long-range-force channels. The chameleon objections on that page concern the dark-energy example, not these dark-matter searches.
+
 **Addendum (2026-12-22).** [[qcd-axion-strong-cp-tutorial]] files a 2 Dec 2026 teaching dive through Baudis, not a paper. It builds the strong CP problem, Peccei–Quinn, misalignment dark matter, and the three photon-conversion searches. It does not add a detection. Helioscopes and light-shining-through-a-wall now have a map on that page; they still lack a dedicated experimental paper. The $\eta'$ and the axion share the anomaly but not the same topological susceptibility — see [[eta-prime-mesic-nucleus]] and [[atlas-qcd-instanton-search]] for the QCD side, not as DM channels.
 
 **Intuition:** Even if the galactic axion field were a Schrödinger cat, the cavity still reports a classical noisy tone.
@@ -72,6 +74,8 @@ This synthesis is **detection and bound channels**. Expansion history and LSS ph
 [[primordial-black-holes-are-5d]] is a *scenario ceiling*, not a search: inside the Dark Dimension, standard formation channels cannot make a hole heavier than ~$10^{23}$ g, so any PBHs are five-dimensional and evaporate more slowly than the 4D Hawking law this glow bound assumes. Treat it as a possible weakening of Thread B1, owned on [[modified-speculative-gravity]] / [[primordial-black-holes]], not as a new detector.
 
 [[lvk-o4a-cosmological-gwb]] bounds a different slice: stellar-mass primordial holes as a merger background. The dark-matter fraction sits below about 1% from 1 to 100 solar masses (about 0.4% near 30–100) inside that binary model. Microlensing still wins below about 3 solar masses. This does not touch the asteroid-mass γ-glow window or the 5D ceiling.
+
+[[exploding-primordial-black-hole]] is a toy model with an assumed dark charge. "Over 90% in 10 years" is the best case if the model is true, not a forecast. No such explosion has been seen. It does not loosen the ordinary γ-glow bound.
 
 ### B2 — Dark-photon resonance self-limits
 

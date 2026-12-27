@@ -173,6 +173,10 @@ This synthesis is **nuclear / dense-matter precision**. Multi-messenger HEA and 
 5. **What to ingest next:** Neutron-star radius/tidal precision papers, dilepton continuum fluctuation results, or a nuclear PDF global-analysis page — which gap most strengthens this map?
 6. **O+O stack:** Do ALICE/CMS/ATLAS light-ion data confirm both the geometry-imprinted $v_n$ ratios ([[alice-oo-nene-nuclear-geometry-flow]]) and the DCCI2 ~30% corona floor ([[equilibrated-fraction-oo-qcd]]), and does clustered $^{16}$O geometry move the core fraction?
 
+## Addendum (2026-12-25)
+
+- [[running-couplings]] — teaching primer. QED $\alpha$ runs from about $1/137$ to $1/128$ at the $Z$. QCD is asymptotically free. Standard Model couplings come close and do not quite meet. Proton spin is only about 30% quark spin. Scale-setting neighbor, not a new dense-matter measurement.
+
 ---
 
 ## How to use this page

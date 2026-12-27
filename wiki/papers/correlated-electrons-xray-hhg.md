@@ -40,6 +40,7 @@ Standard HHG is one round-trip: tunnel out, ride the laser field, recombine, dum
 - Soft-X-ray instrumentation cousin (different facility class): [[bessy-tes-soft-xray-spectrometer]]
 - Reverse-link: [[euv-ldw-silicon-craters]] — EUV as a materials flash, not an HHG source result
 - Synthesis: [[ultrafast-optics-and-solid-state-emitters]] (sub-cycle / X-ray probe hardware map)
+- Under-the-barrier recollision in strong-field tunneling: [[under-the-barrier-electron-dynamics]]
 
 ## Open questions
 

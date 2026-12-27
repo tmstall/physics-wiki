@@ -1,8 +1,8 @@
 ---
 tags: [concepts, cosmology, dark-energy]
-last_updated: 2026-08-16
+last_updated: 2026-12-26
 status: draft
-related_papers: [desi-evolving-dark-energy, cigars-i-supernova-cosmology, holismokes-sn-winny, universe-gas-pedal-leaky, massive-gravity-drgt, early-universe-popiii-flash-ionization, quantum-damping-cosmological-shear, temporal-imbalance-gravity, topological-cosmological-constant]
+related_papers: [desi-evolving-dark-energy, cigars-i-supernova-cosmology, holismokes-sn-winny, universe-gas-pedal-leaky, massive-gravity-drgt, early-universe-popiii-flash-ionization, quantum-damping-cosmological-shear, temporal-imbalance-gravity, topological-cosmological-constant, solar-system-dark-energy-dark-matter-tests]
 ---
 
 # Dark Energy Equation of State
@@ -20,6 +20,7 @@ A competing story replaces (or reshapes) the fluid entirely: **modified gravity*
 - DESI DR2 BAO + CMB + SN: ~3–4σ preference for evolving DE over \(\Lambda\)CDM depending on SN sample ([[desi-evolving-dark-energy]]).
 - SN Ia standardization and lensing time delays remain independent cross-checks ([[type-ia-supernovae]], [[time-delay-cosmography]], [[hubble-tension]]).
 - Massive-gravity / finite-range gravity is a theory-side alternative, not a drop-in $w_0$–$w_a$ fit ([[massive-gravity-drgt]]).
+- Local Solar-System tests are guardrails. [[solar-system-dark-energy-dark-matter-tests]] is based on the arXiv version. Its chameleon example does not survive a screened-Earth check or the 2012 range theorem. Constant dark energy gives no local signal.
 
 ## Related
 

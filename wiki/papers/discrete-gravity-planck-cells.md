@@ -31,6 +31,7 @@ Smooth spacetime assumes infinite addressability — any midpoint is a real plac
 ## Connections
 
 - Bounce / discrete cosmology cousin: [[loop-quantum-cosmology]]
+- Spin-foam primer, another discrete-geometry proposal: [[spin-foams-matter-coupling]]
 - Other gravity-from-information / thermo routes: [[gravity-from-entropy]], [[quantum-relative-entropy-einstein-equations]]
 - Synthesis: [[modified-speculative-gravity]], [[entropic-information-gravity]]
 

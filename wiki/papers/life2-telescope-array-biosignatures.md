@@ -37,6 +37,7 @@ Don’t build one unbuildable 30 m space mirror — build a cluster of identical
 - No multi-paper biosignature hub yet — leave as Islands · Instrumentation.
 - Other Islands instrumentation (robot-skin manufacturing patent, different domain): [[tesla-thermoformed-tactile-sensor]]
 - HWO flagship imager design, single large aperture rather than a distributed array: [[hwo-high-resolution-imager]]
+- Rubin survey optics and JWST MIRI cooler, a teaching primer: [[rubin-optics-jwst-cryocoolers]]
 
 ## Source
 

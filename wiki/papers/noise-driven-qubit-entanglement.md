@@ -1,8 +1,8 @@
 ---
 tags: [papers, quantum-information, superconducting-qubits]
-last_updated: 2026-08-16
+last_updated: 2026-12-25
 status: analysis-ingest
-related_papers: [w-state-entangled-measurement, certified-randomness-amplification, shor-algorithm-budget, axion-detector-quantum-erasure, photon-number-optical-analogy-control, retrocausal-noisy-channel-capacity, truncated-photon-dynamical-casimir]
+related_papers: [w-state-entangled-measurement, certified-randomness-amplification, shor-algorithm-budget, axion-detector-quantum-erasure, photon-number-optical-analogy-control, retrocausal-noisy-channel-capacity, truncated-photon-dynamical-casimir, elementary-quantum-computing-talk]
 source_analysis: "claude_export/extracted-analyses/2026-07-16_the-qubits-that-entangled-themselves_694c81b2.md"
 ---
 
@@ -35,6 +35,7 @@ Ordinary noise destroys quantum order. **Matched** noise on two lines is differe
 - Reverse-link: [[truncated-photon-dynamical-casimir]]
 
 - QI cluster: [[w-state-entangled-measurement]], [[certified-randomness-amplification]], [[device-independence]]
+- Teaching primer on qubits and entanglement, not this noise-driven experiment: [[elementary-quantum-computing-talk]]
 - Complementary “noise/dissipation as resource” theory: [[dissipative-cavity-entanglement]] (engineered collective decay → dark entangled many-body states)
 - Concepts: key terms folded — two-mode squeezing as correlated bath; dark-state cooling into entanglement
 

@@ -44,6 +44,7 @@ The travelling light mode is not a mirror mode. You define it by the frequency w
 - Same word “levitated,” different experiment: [[ultraheavy-dm-levitated-magnet-polonaise]] is a magnetomechanical dark-matter search, not motion–light entanglement
 - Vacuum-fluctuation imaging cousin: [[imaging-vacuum-fluctuations-qft]]
 - Synthesis: [[amo-quantum-state-control]]
+- Room-temperature librational cooling of a levitated nanoparticle to $n = 0.04$: [[librational-cooling-nanoparticle]]
 
 ## Open questions
 

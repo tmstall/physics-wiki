@@ -39,3 +39,4 @@ Horizons as special multiparty geometry also appear in [[quantum-jamming]].
 - [[gravastars]], [[gravastar-dust-collapse]]
 - [[black-hole-thermodynamics]], [[horizon-direct-wave-gw250114]]
 - Synthesis: [[black-hole-evaporation-energy-conditions]]
+- Loop-quantum-gravity bounce and white-hole claims stay proposals: [[spin-foams-matter-coupling]], [[loop-quantum-cosmology]]

@@ -46,6 +46,8 @@ The “new coupling mechanism” language is basis bookkeeping. Away from K the 
 - Transient exciton / CDW probes: [[tise2-core-level-cdw-excitons]]
 - Light-induced band inversion in a TMD: [[snte-light-topological-inversion]]
 - Condensed-matter map: [[condensed-matter-topology-fractionalization]] as a TMD exciton neighbor, not a fractionalization result
+- Teaching map of excitons, phonons, and virtual particles: [[excitons-phonons-virtual-particles]]
+- Nanocavity exciton-polariton switch in a gated monolayer: [[nanocavity-exciton-polaritons]]
 - No new concept page. Interlayer p excitons stay on this page until a second paper shares the question.
 
 ## Open questions

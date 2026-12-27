@@ -1,8 +1,8 @@
 ---
 tags: [papers, cosmology, topology, cmb, review]
-last_updated: 2026-09-20
+last_updated: 2026-12-25
 status: analysis-ingest
-related_papers: [cosmology-expansion-history-and-structure, cosmological-principle, big-ring-ultra-large-structure]
+related_papers: [cosmology-expansion-history-and-structure, cosmological-principle, big-ring-ultra-large-structure, inflation-modes-and-horizons]
 source_analysis: "raw/analyses/2026-09-18_doi-10.1038-s41550-026-02930-6_topology-of-the-universe.md"
 ---
 
@@ -35,6 +35,8 @@ Curvature is the local data type; topology is the addressing scheme. A flat arra
 - Synthesis: [[cosmology-expansion-history-and-structure]]
 - Concept: [[cosmological-principle]]
 - Ultra-large structure cousin: [[big-ring-ultra-large-structure]]
+- Teaching map of the inflationary modes this topology analysis assumes: [[inflation-modes-and-horizons]]
+- CMB primer: the same sky, different question: [[cosmic-microwave-background-primer]]
 
 ## Source
 

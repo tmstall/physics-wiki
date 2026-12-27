@@ -33,6 +33,7 @@ Chirality — the left/right handedness of a molecule — matters enormously in 
 - [[chiral-induced-spin-selectivity]], [[ciss-homochirality]]
 
 - Lint link: [[topo-chirality-structured-light]]
+- Teaching primer: orbital versus spin angular momentum: [[orbital-vs-spin-angular-momentum]]
 
 - Related (SpaceX set): [[nonabelian-photonic-braiding]] — Non-Abelian photonic braiding
 

@@ -1,8 +1,8 @@
 ---
 tags: [papers, gravitational-waves, stochastic-background, early-universe, ligo, primordial-black-holes]
-last_updated: 2026-11-15
+last_updated: 2026-12-25
 status: analysis-ingest
-related_papers: [stochastic-gw-background, pulsar-timing-arrays, primordial-black-holes, primordial-black-holes-are-5d, gamma-glow-pbh-detector, gw170817-jet-hubble]
+related_papers: [stochastic-gw-background, pulsar-timing-arrays, primordial-black-holes, primordial-black-holes-are-5d, gamma-glow-pbh-detector, gw170817-jet-hubble, inflation-modes-and-horizons]
 source_analysis: "raw/analyses/2026-10-24_doi-10.1103-dlfv-z6m2_lvk-o1-o4a-cosmological-gwb-implications.md"
 ---
 
@@ -40,6 +40,8 @@ A stochastic background looks like shared noise. You only see it when two detect
 - Named-event siren, not a background: [[gw170817-jet-hubble]]
 - Synthesis: [[gravitational-wave-strong-field-probes]], [[cosmology-expansion-history-and-structure]], [[dark-matter-detection-channels]]
 - How the O4 interferometers squeeze vacuum: [[ligo-frequency-dependent-squeezing]]. This null is a limit table, not that review.
+- Teaching primer: ordinary inflation’s gravitational waves are unseen and, in the simplest models, far too weak for LISA or pulsar timing: [[inflation-modes-and-horizons]]
+- GWTC-4.0 transient catalog, a different LVK product: [[gwtc-4-catalog]]
 
 ## Open questions
 

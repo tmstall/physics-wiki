@@ -37,6 +37,7 @@ In a uniform laser beam the hidden spin-momentum eddies cancel like closed curre
 - Synthesis: [[ultrafast-optics-and-solid-state-emitters]]
 
 - Structured light / chirality: [[topo-chirality-structured-light]], [[twisted-light-chiral-ms]], [[nonabelian-photonic-braiding]]
+- Teaching primer: spin versus orbital angular momentum of light: [[orbital-vs-spin-angular-momentum]]
 - Optical control / field sampling: [[photon-number-optical-analogy-control]], [[ito-nanocrystal-fieldoscopy]], [[fieldoscopy]]
 - Concepts: [[epsilon-near-zero]] (related near-field / interface optics)
 - Time-varying ENZ switch, a different question: [[optical-time-refraction-reflection]]

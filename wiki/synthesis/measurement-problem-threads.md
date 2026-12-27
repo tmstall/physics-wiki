@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, quantum-foundations, measurement-problem, decoherence]
-last_updated: 2026-08-16
+last_updated: 2026-12-26
 status: synthesis
-related_papers: [collapse-models-clock-precision, problem-of-time-cold-atoms, time-goes-quantum, quantum-proper-time-ion-clocks, negative-weak-valued-excitation-times, quantum-jamming, certified-randomness-amplification, w-state-entangled-measurement, noise-driven-qubit-entanglement, dissipative-cavity-entanglement, color-space-geometry, feynman-path-integral-single-photons, atomic-scale-double-slit-si]
+related_papers: [collapse-models-clock-precision, problem-of-time-cold-atoms, time-goes-quantum, quantum-proper-time-ion-clocks, negative-weak-valued-excitation-times, quantum-jamming, certified-randomness-amplification, w-state-entangled-measurement, noise-driven-qubit-entanglement, dissipative-cavity-entanglement, color-space-geometry, feynman-path-integral-single-photons, atomic-scale-double-slit-si, bell-violation-unentangled-photons]
 source_notes: "claude_export/extracted-analyses/2026-07-28_measurement-problem-threads-1-7_19ad1981.md (Threads 1–7 study series; not a single paper)"
 ---
 
@@ -180,7 +180,7 @@ Horizons as special causal shields appear in foundations discussions of multipar
 | Collapse / dynamics | [[collapse-models-clock-precision]], [[spontaneous-collapse-models]] |
 | Quantum time / readout | [[time-goes-quantum]], [[quantum-proper-time-ion-clocks]], [[negative-weak-valued-excitation-times]], [[massive-tunneling-schrodinger-cats]] |
 | Problem of time | [[problem-of-time-cold-atoms]] |
-| Bell / DI / jamming | [[certified-randomness-amplification]], [[quantum-jamming]], [[bell-tests]], [[device-independence]], [[no-signaling]] |
+| Bell / DI / jamming | [[certified-randomness-amplification]], [[quantum-jamming]], [[bell-tests]], [[device-independence]], [[no-signaling]], [[atomic-wave-function-entangled-fields]], [[bell-violation-unentangled-photons]] |
 | Engineered measurement | [[w-state-entangled-measurement]], [[dissipative-cavity-entanglement]], [[noise-driven-qubit-entanglement]], [[quantum-state-sculptor]] |
 | Sister syntheses | [[quantum-time-across-platforms]], [[amo-quantum-state-control]], [[black-hole-evaporation-energy-conditions]] (horizon / information side door only) |
 

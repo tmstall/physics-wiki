@@ -30,6 +30,7 @@ The merger of two neutron stars in 2017 remains the only gravitational-wave even
 - Synthesis: [[gravitational-wave-strong-field-probes]]
 
 - [[hubble-tension]], [[holismokes-sn-winny]], [[type-ia-supernovae]]
+- JWST validation of the HST Cepheid ladder: [[hubble-constant-hst-jwst-riess]]
 
 - Related (SpaceX set): [[psr-j1906-binary-timing]] — PSR J1906+0746 long-term timing
 

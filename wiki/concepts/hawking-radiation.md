@@ -1,8 +1,8 @@
 ---
 tags: [concepts, black-holes, quantum-fields]
-last_updated: 2026-08-16
+last_updated: 2026-12-26
 status: draft
-related_papers: [evaporating-charged-black-holes, black-hole-third-law-violation, differential-signaling-quantum-vacuum, entropy-maximization-bh-mergers, gravity-from-entropy, horizon-direct-wave-gw250114, smbh-inclination-angle, warp-drive-positive-energy]
+related_papers: [evaporating-charged-black-holes, black-hole-third-law-violation, differential-signaling-quantum-vacuum, entropy-maximization-bh-mergers, gravity-from-entropy, horizon-direct-wave-gw250114, smbh-inclination-angle, warp-drive-positive-energy, exploding-primordial-black-hole, gw250114-area-law]
 ---
 
 # Hawking Radiation
@@ -28,4 +28,6 @@ Outgoing positive-energy particles and ingoing negative-energy flux are two side
 - [[reissner-nordstrom]]
 - [[double-copy]]
 - [[hawking-radiation-charge-shell]]
+- Toy-model exploding PBH forecast; "over 90% in 10 years" is a best case if the model is true, not a forecast; no such explosion has been seen: [[exploding-primordial-black-hole]]
+- GW250114 area-law test, a different paper from the direct-wave page: [[gw250114-area-law]]
 

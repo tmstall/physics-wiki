@@ -1,8 +1,8 @@
 ---
 tags: [concepts, quantum-foundations, relativity]
-last_updated: 2026-07-31
+last_updated: 2026-12-26
 status: draft
-related_papers: [quantum-jamming, certified-randomness-amplification]
+related_papers: [quantum-jamming, certified-randomness-amplification, elementary-quantum-computing-talk, bell-violation-unentangled-photons]
 ---
 
 # No-Signaling (and Superluminal Causation)
@@ -18,6 +18,8 @@ In two-party Bell tests the two often coincide. With three or more parties and n
 
 Bell-certified Randomness Amplification assumes adversaries respect no-signaling (cannot pre-arrange outcomes using FTL influence).
 
+[[bell-violation-unentangled-photons]] finds that each side’s local pair counts stay flat while the four-photon count swings. Turning a mirror therefore does not send a usable message. That no-signaling check does not establish the paper’s disputed Bell violation.
+
 ## Related pages
 
 - Synthesis: [[measurement-problem-threads]] (foundations: measurement problem threads)
@@ -26,3 +28,6 @@ Bell-certified Randomness Amplification assumes adversaries respect no-signaling
 - [[quantum-jamming]]
 - [[bell-tests]]
 - [[device-independence]]
+- Flat local counts in the four-photon interference experiment: [[bell-violation-unentangled-photons]]
+- Teaching primer: entanglement cannot send a signal: [[elementary-quantum-computing-talk]]
+- Entangled-atom primer: entanglement links measurement results and cannot signal: [[atomic-wave-function-entangled-fields]]

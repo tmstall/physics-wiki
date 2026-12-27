@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, cosmology, dark-energy, large-scale-structure, hubble-tension]
-last_updated: 2026-12-22
+last_updated: 2026-12-26
 status: synthesis
-related_papers: [desi-evolving-dark-energy, cigars-i-supernova-cosmology, holismokes-sn-winny, gw170817-jet-hubble, big-ring-ultra-large-structure, gigaparsec-anisotropic-structures, newton-ksz-force-law, quantum-damping-cosmological-shear, cosmos-web-cosmic-web, universe-gas-pedal-leaky, early-universe-popiii-flash-ionization, imf-variation-milky-way, primordial-tidal-torque-galaxy-spin, bottom-heavy-imf-early-galaxies, astrid-z0-mbh-lss, hi-intensity-mapping-meerkat, lbt-yp-primordial-helium, topology-of-the-universe, cosmic-lockdown-vacuum-tunneling, tempos-metal-poor-o-stars, muse-desi-lens-confirmation, sign-changing-dark-energy-teleparallel, direct-collapse-black-holes-local-lw, lvk-o4a-cosmological-gwb, rotational-ksz-cluster-motions, leda-4014647-rogue-one]
+related_papers: [desi-evolving-dark-energy, cigars-i-supernova-cosmology, holismokes-sn-winny, gw170817-jet-hubble, big-ring-ultra-large-structure, gigaparsec-anisotropic-structures, newton-ksz-force-law, quantum-damping-cosmological-shear, cosmos-web-cosmic-web, universe-gas-pedal-leaky, early-universe-popiii-flash-ionization, imf-variation-milky-way, primordial-tidal-torque-galaxy-spin, bottom-heavy-imf-early-galaxies, astrid-z0-mbh-lss, hi-intensity-mapping-meerkat, lbt-yp-primordial-helium, topology-of-the-universe, cosmic-lockdown-vacuum-tunneling, tempos-metal-poor-o-stars, muse-desi-lens-confirmation, sign-changing-dark-energy-teleparallel, direct-collapse-black-holes-local-lw, lvk-o4a-cosmological-gwb, rotational-ksz-cluster-motions, leda-4014647-rogue-one, inflation-modes-and-horizons, solar-system-dark-energy-dark-matter-tests]
 ---
 
 # Cosmology: Expansion History and Large-Scale Structure
@@ -166,6 +166,18 @@ This synthesis is **data-driven expansion history and structure**. Speculative /
 ## Addendum (2026-12-22)
 
 - [[leda-4014647-rogue-one]] — LEDA 4014647 is a dark-matter-rich, ~13 Gyr dwarf on the NGC 1052 trail. That removes it from the trail-born DF2/DF4/DF9 population. Interloper versus collision progenitor stays open. Galaxy-structure neighbor, not an expansion ruler. Dynamical-channel discussion: [[dark-matter-detection-channels]].
+
+## Addendum (2026-12-25)
+
+- [[inflation-modes-and-horizons]] — teaching primer, not a paper. Horizon exit freezes the physical ripple $\phi$ and the curvature $\zeta$; the rescaled $v = a\phi$ keeps growing. Inflation is well supported and not proven. Predicted gravitational waves are unseen. Density ripples do not explain baryon asymmetry. Early-universe lever, not an expansion ruler.
+- [[cosmic-microwave-background-primer]] — teaching primer. Recombination snapshot, 2.725 K, ripples of about $10^{-5}$. SPT 2025 $H_0 = 66.66 \pm 0.60$ sharpens the ladder mismatch. Radio-galaxy dipole is in the counts, not in the CMB.
+- [[hubble-constant-hst-jwst-riess]] — JWST Cepheid distances agree with HST to about 0.03 mag. Full HST ladder $H_0 = 73.2 \pm 0.9$. Early JWST scatter is subsample selection.
+- [[odin-lyman-alpha-emitter-clustering]] — ~14,000 LAEs in COSMOS. Bias rises with $z$ while halo mass falls. Occupation 3–7%. Structure tracer, not an expansion ruler.
+- [[isolated-early-type-dwarf-galaxy]] — quiescent dwarf ~1 Mpc from NGC 524. Group quench plus possible runaway. Galaxy-environment neighbor, not an expansion ruler.
+
+## Addendum (2026-12-26)
+
+- [[solar-system-dark-energy-dark-matter-tests]] — arXiv-based strategy paper. A dedicated local mission needs a named theory with a visible signal. The chameleon example fails the analysis’s own objections: a screened Earth and the 2012 range theorem. Local tests remain gravity guardrails, not an expansion ruler.
 
 ## Lint addendum (2026-08-31)
 

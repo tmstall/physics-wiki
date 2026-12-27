@@ -39,6 +39,7 @@ The hot, starved flow (ADAF) is a reactor with no moderator: ions near 10¹² K 
 - Galactic PeVatrons (different engines): [[aquila-booster-pevatron]], [[cygnus-x3-pevatron-bubble]]
 - Galactic-plane neutrinos as the hadronic screen: [[icecube-galactic-plane-neutrinos]], [[astrophysical-neutrinos]]
 - Synthesis: [[high-energy-astrophysics-multimessenger]] (PeVatron / messenger map); light touch [[smbh-stellar-encounters]] (same hole, star vs neutron-seed)
+- JWST view of Sgr B2, the CMZ star-forming cloud near the same center: [[jwst-sagittarius-b2]]
 
 ## Open questions
 

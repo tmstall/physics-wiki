@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, gravitational-waves, black-holes, strong-field-gravity, multimessenger]
-last_updated: 2026-11-15
+last_updated: 2026-12-26
 status: synthesis
-related_papers: [horizon-direct-wave-gw250114, entropy-maximization-bh-mergers, second-order-gw-strain-gauge, gw170817-jet-hubble, qg-deep-dive-1-mergers-emission, psr-j1906-binary-timing, gw-induced-fermion-freeze-in, pre-bang-leftovers, qg-deep-dive-2-info-holography, s301-sgra-spin-sensitive-star, astrid-z0-mbh-lss, rapid-orbital-decay-erassu-j060839, lvk-o4a-cosmological-gwb, ligo-frequency-dependent-squeezing, gravitational-field-reconnection]
+related_papers: [horizon-direct-wave-gw250114, gw250114-area-law, electrodynamic-spacetime-collisions, entropy-maximization-bh-mergers, second-order-gw-strain-gauge, gw170817-jet-hubble, qg-deep-dive-1-mergers-emission, psr-j1906-binary-timing, gw-induced-fermion-freeze-in, pre-bang-leftovers, qg-deep-dive-2-info-holography, s301-sgra-spin-sensitive-star, astrid-z0-mbh-lss, rapid-orbital-decay-erassu-j060839, lvk-o4a-cosmological-gwb, ligo-frequency-dependent-squeezing, gravitational-field-reconnection]
 ---
 
 # Gravitational Waves as Strong-Field Probes
@@ -42,7 +42,7 @@ This synthesis is **GW as a strong-field instrument**. Semiclassical evaporation
 
 ## Thread A — Horizon and remnant thermophysics from waveforms
 
-**Papers:** [[horizon-direct-wave-gw250114]], [[entropy-maximization-bh-mergers]], [[qg-deep-dive-1-mergers-emission]]  
+**Papers:** [[horizon-direct-wave-gw250114]], [[gw250114-area-law]], [[entropy-maximization-bh-mergers]], [[qg-deep-dive-1-mergers-emission]]  
 **Concepts:** [[black-hole-thermodynamics]]
 
 ### A1 — Direct wave vs quasinormal ringdown
@@ -52,6 +52,10 @@ This synthesis is **GW as a strong-field instrument**. Semiclassical evaporation
 **Intuition:** QNMs are the black hole’s after-ring from the photon-orbit bell. The direct wave is the companion’s last shout as frame-dragging forces corotation at the horizon itself.
 
 **Limits:** Event-specific; separating direct wave from QNMs is model-dependent.
+
+### A1b — GW250114 area law and Kerr ringdown
+
+[[gw250114-area-law]] is a different paper from [[horizon-direct-wave-gw250114]], linked both ways. The LVK test leaves out the loudest part of the signal. The remnant horizon is larger at 4.4 sigma in the main analysis, and at least 3.4 sigma in every cut. The roughly 60% area increase is Claude's arithmetic, not a figure quoted by the paper. The overtone frequency agrees with Kerr only to about 30%.
 
 ### A2 — Entropy maximization as remnant heuristic
 
@@ -140,3 +144,11 @@ Label these clearly so readers do not treat freeze-in as a matched-filter templa
 - For GWB → DM production among other search channels, see [[dark-matter-detection-channels]].
 
 **Catalog role:** Eleventh synthesis page. Owns **gravitational waves as instruments**; stops those papers from floating unlinked or overcrowding evaporation / AGN hubs.
+
+## Addendum (2026-12-25)
+
+- [[gwtc-4-catalog]] — GWTC-4.0: 128 new O4a candidates, 86 with detailed parameters, 218 events total. Loudest events GW230814 (SNR 42.1, Livingston alone) and GW231226 (SNR 33.7). Relativity tests for GW230814 sit in a companion paper. Catalog census, not a new horizon-thermodynamics claim.
+
+## Addendum (2026-12-26)
+
+- [[electrodynamic-spacetime-collisions]] draws electric-like and magnetic-like fields of gravity on ordinary merger simulations. This is an exact rewriting of general relativity, with no new prediction. The fields depend on the chosen frames. No real electric charge is involved, and the black holes do not repel each other. It is a picture of a known process, not a new waveform observable.

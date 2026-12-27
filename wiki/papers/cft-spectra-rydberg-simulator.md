@@ -35,6 +35,8 @@ CFT in a finite box predicts a discrete “chord” of excitation energies whose
 - Topology / braids (different angle): [[nonabelian-photonic-braiding]]
 - CFT language cousin (holography): [[qg-deep-dive-2-info-holography]]
 - Large-$c$ spinless bound on the lightest primary, not a measured spectrum: [[spinless-modular-bootstrap-large-c]]
+- Universal Rényi entropy in CFTs, a theory neighbor: [[renyi-entropy-cft-universality]]
+- Driven Kitaev topological order on a superconducting processor: [[non-equilibrium-topological-order]]
 - Synthesis: [[amo-quantum-state-control]]; light [[condensed-matter-topology-fractionalization]] (criticality / CDW order context)
 
 ## Open questions

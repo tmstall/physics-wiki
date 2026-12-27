@@ -177,6 +177,10 @@ This synthesis is **astrophysical messengers and thermal history**. SMBH fuel–
 4. **Local fuel chain:** Ice inventories → magnetic ridge accretion → FUor gulps ([[interstellar-glaciers-spherex]], [[dr21-magnetic-accretion]], [[iras-21204-fuor]]) — does the wiki have enough quantitative $\dot{M}$ and ice-mass links to close a local star-formation messenger loop?
 5. **What to ingest next:** GW170817-class multi-messenger, 21 cm primary papers, or GRB afterglow cascade samples — which gap most strengthens this map without duplicating the AGN feedback synthesis?
 
+## Addendum (2026-12-25)
+
+- [[jwst-sagittarius-b2]] — JWST NIRCam/MIRI view of Sgr B2. Two massive-star populations, candidate HII regions, radiation escaping Sgr B2 N, sharp eastern edge, no widespread YSOs. Unreviewed preprint. Local star-formation neighbor, not a PeVatron claim.
+
 ---
 
 ## How to use this page

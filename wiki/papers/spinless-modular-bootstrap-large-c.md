@@ -43,6 +43,7 @@ The log of such a filter is an electrostatic potential, with charges at the filt
 - Horizon thermodynamics is a different ledger: [[black-hole-thermodynamics]] does not gain a new area law from this slope
 - Companion Hexagon paper: the Hawking–Page switch at weak coupling still has a first-order jump, [[hawking-page-weak-coupling]]
 - Large-$N$ tensor-network geometry, a different holographic constraint: [[swingle-large-n-mera-holography]]
+- Universal Rényi entropy in CFTs: [[renyi-entropy-cft-universality]]
 
 ## Open questions
 

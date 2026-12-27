@@ -33,6 +33,8 @@ Lean shrinks “is every line valid?” to “do these definitions mean the Clay
 
 - What a clean Lean build does and does not prove: [[lean-proof-assistant]]
 - Everyday Yang–Mills calculations, not this existence question: [[gluon-production-cgc-bcfw]], [[color-superconductivity-qcd]]
+- Teaching primer on running couplings and asymptotic freedom: [[running-couplings]]
+- String-theory primer, a different unconfirmed high-energy program: [[string-theory-points-to-vibrations]]
 - No new concept page. The gap, the axioms, and Balaban’s program stay on this page until a second paper changes a conclusion.
 
 ## Open questions

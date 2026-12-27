@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, gravity, modified-gravity, foundations, speculative, energy-conditions]
-last_updated: 2026-10-31
+last_updated: 2026-12-26
 status: synthesis
-related_papers: [massive-gravity-drgt, warp-drive-positive-energy, five-dimensional-classical-gravity, temporal-imbalance-gravity, gravity-from-entropy, topological-cosmological-constant, mond-external-field-sparc, newton-ksz-force-law, gravastar-dust-collapse, gw-bound-states-continuum, alena-tensor-rotation-dm, quantum-relative-entropy-einstein-equations, discrete-gravity-planck-cells, phantom-halo-verlinde-surface-density, negative-mass-objects-in-the-sky, primordial-black-holes-are-5d, quantised-inertia-failed-derivation]
+related_papers: [massive-gravity-drgt, warp-drive-positive-energy, five-dimensional-classical-gravity, temporal-imbalance-gravity, gravity-from-entropy, topological-cosmological-constant, mond-external-field-sparc, newton-ksz-force-law, gravastar-dust-collapse, gw-bound-states-continuum, alena-tensor-rotation-dm, quantum-relative-entropy-einstein-equations, discrete-gravity-planck-cells, phantom-halo-verlinde-surface-density, negative-mass-objects-in-the-sky, primordial-black-holes-are-5d, quantised-inertia-failed-derivation, solar-system-dark-energy-dark-matter-tests]
 ---
 
 
@@ -168,6 +168,7 @@ This synthesis is **modified / speculative gravity**. Semiclassical black-hole e
 - **Warp acceleration / dynamical formation** — constant-$v$ only on disk.
 - **Independent numerical reproduction** of Warp Factory energy-condition maps.
 - **PPN / solar-system tables** for temporal-imbalance and 5D classical models — absent by construction (exploratory).
+- [[solar-system-dark-energy-dark-matter-tests]] (arXiv version) treats local tests as guardrails. Keep its chameleon objections: a screened Earth and the 2012 range theorem block the paper’s chameleon example. Vainshtein leftovers stay far below planned Solar-System reach.
 - **Unified comparison paper** that fits dRGT, $w_0w_a$, and MOND to the same datasets — not in the wiki.
 
 ---

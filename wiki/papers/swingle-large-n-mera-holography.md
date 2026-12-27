@@ -49,6 +49,7 @@ The analogy breaks when you try to reroute around a cut. Network traffic can fin
 - Area-law calibrations that recover $A/4$ by assignment rather than by a tensor-network min-cut: [[geodesic-tessellation-schwarzschild-holography]], [[algebraic-quantization-gravity-null-cone]]
 - Page-curve / island cousin, not this geometry claim: [[entanglement-islands-page-curves-kerr-ads]]
 - Large-$c$ bootstrap gap, a different large-$N$ holographic constraint: [[spinless-modular-bootstrap-large-c]]
+- Universal Rényi entropy in CFTs, a neighboring entanglement formula: [[renyi-entropy-cft-universality]]
 - No new concept page. MERA, Ryu–Takayanagi, and sparse spectra stay on this page and the existing holography pages until a second paper changes a conclusion.
 
 ## Open questions

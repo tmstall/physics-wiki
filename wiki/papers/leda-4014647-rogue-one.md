@@ -44,6 +44,7 @@ The control is the useful part. If the same spectrograph, at the same distance, 
 - Other halo / rotation-curve pages, different claims: [[phantom-halo-verlinde-surface-density]], [[alena-tensor-rotation-dm]], [[mond-external-field-sparc]]
 - Synthesis: [[dark-matter-detection-channels]] as a dynamical dwarf-mass channel, not a particle search
 - Cosmology map: [[cosmology-expansion-history-and-structure]]
+- Isolated quenched dwarf proposed as a group runaway: [[isolated-early-type-dwarf-galaxy]]
 - No new concept page. Dark-matter-deficient dwarfs stay on this page until a second paper shares the question.
 
 ## Open questions

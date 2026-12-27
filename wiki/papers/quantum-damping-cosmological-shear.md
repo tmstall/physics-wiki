@@ -37,6 +37,7 @@ A bouncing universe is like a rubber band that can snap back lopsided. mLQC-I ap
 - Bounce cosmology: [[pre-bang-leftovers]]
 - Cosmological constant / vacuum structure: [[topological-cosmological-constant]], [[dark-energy-equation-of-state]]
 - Concepts: [[loop-quantum-cosmology]], cosmic no-hair (Wald)
+- Spin-foam primer: loop quantum cosmology is a simplified model, not the full theory: [[spin-foams-matter-coupling]]
 
 ## Source
 

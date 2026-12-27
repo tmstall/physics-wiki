@@ -52,6 +52,7 @@ The DD-1 appendix (2026-11-28) explains the design. It does not add a measuremen
 - A known dilute–dense amplitude, not a vacuum-tunneling search: [[gluon-production-cgc-bcfw]]
 - Synthesis: [[nuclear-dense-matter-precision]]
 - Strong CP problem and the axion as the proposed dynamical fix (tutorial): [[qcd-axion-strong-cp-tutorial]]
+- Teaching primer: QCD coupling runs weaker at high energy: [[running-couplings]]
 
 ## Open questions
 

@@ -1,8 +1,8 @@
 ---
 tags: [papers, quantum-computing, cryptography, error-correction]
-last_updated: 2026-08-16
+last_updated: 2026-12-25
 status: analysis-ingest
-related_papers: [certified-randomness-amplification, quantum-jamming, qg-deep-dive-3-holographic-codes, w-state-entangled-measurement]
+related_papers: [certified-randomness-amplification, quantum-jamming, qg-deep-dive-3-holographic-codes, w-state-entangled-measurement, elementary-quantum-computing-talk]
 source_analysis: "raw/analyses/List2_Combined_Clean.md (Shor's Algorithm on a Budget)"
 ---
 
@@ -38,6 +38,7 @@ Error correction is the real cost of crypto-breaking quantum computers. Surface 
 - Reverse-link: [[w-state-entangled-measurement]]
 - Reverse-link: [[noise-driven-qubit-entanglement]]
 
+- Teaching primer on qubits, interference, and why Shor threatens RSA: [[elementary-quantum-computing-talk]]
 - Quantum info / foundations cluster: [[certified-randomness-amplification]], [[quantum-jamming]], [[device-independence]].
 - Key terms (stubs folded here): **qLDPC codes** = high-rate quantum LDPC error correction (~tens of % encoding vs ~0.1% surface codes); **neutral-atom qubits** = tweezer-array atoms with reconfigurable connectivity that makes nonlocal qLDPC checks practical.
 

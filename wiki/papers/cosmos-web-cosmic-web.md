@@ -59,6 +59,7 @@ The cosmic web is not scenery — it is traffic infrastructure. Early on, filame
 - Matched hydro simulations for the \(z \sim 1.8\) flip?
 
 - Related (SpaceX set): [[muse-quasar-filament-z3]] — MUSE filament emission map
+- ODIN Lyman-alpha emitter clustering in COSMOS: [[odin-lyman-alpha-emitter-clustering]]
 
 ## Source
 

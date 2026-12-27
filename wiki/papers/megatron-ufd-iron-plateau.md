@@ -45,6 +45,7 @@ The robustness the abstract stresses is robustness to **later** stars. The knobs
 - Low-metallicity massive stars today, not Pop III yields: [[tempos-metal-poor-o-stars]]
 - IMF shape as a separate lever: [[imf-variation-milky-way]], [[bottom-heavy-imf-early-galaxies]]
 - Synthesis: [[cosmology-expansion-history-and-structure]] (assembly fossils, not an expansion-history ruler)
+- Isolated early-type dwarf, a different dwarf-assembly question: [[isolated-early-type-dwarf-galaxy]]
 
 ## Open questions
 

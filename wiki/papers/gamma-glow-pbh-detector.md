@@ -35,6 +35,7 @@ Primordial black holes formed in the early universe from overdense regions are a
 
 - [[primordial-black-holes]], [[pre-bang-leftovers]], [[stochastic-gw-background]]
 - 5D Dark Dimension mass ceiling (weakens 4D Hawking bookkeeping *if* that scenario is real): [[primordial-black-holes-are-5d]]
+- Toy-model exploding PBH with an assumed dark charge: [[exploding-primordial-black-hole]]. "Over 90% in 10 years" is the best case if the model is true, not a forecast. No such explosion has been seen.
 
 - Related (SpaceX set): [[magnetar-slsn-2017egm-fermi]] — SLSN 2017egm Fermi-LAT
 - Indirect γ **line** search (spectral spike, not diffuse PBH glow): [[43gev-gamma-ray-line-clusters]]

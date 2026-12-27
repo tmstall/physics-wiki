@@ -44,6 +44,7 @@ An APD is a source-end preamp: gain before the noisy amplifier, so one read pair
 
 - Other space-telescope concept, different architecture (distributed 1 m array, photon collecting power rather than a single flagship imager): [[life2-telescope-array-biosignatures]]
 - Islands shelf: Instrumentation / mission concepts. One HWO paper plus Life 2.0 is not yet a graduated instrumentation section.
+- Teaching primer on Rubin survey optics and the JWST MIRI cooler: [[rubin-optics-jwst-cryocoolers]]
 - No new concept page.
 
 ## Open questions

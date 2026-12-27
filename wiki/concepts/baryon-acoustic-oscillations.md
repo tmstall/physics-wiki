@@ -1,8 +1,8 @@
 ---
 tags: [concepts, cosmology, large-scale-structure]
-last_updated: 2026-10-05
+last_updated: 2026-12-25
 status: draft
-related_papers: [desi-evolving-dark-energy, cigars-i-supernova-cosmology, big-ring-ultra-large-structure, chime-21cm-autopower-z1, hi-intensity-mapping-meerkat]
+related_papers: [desi-evolving-dark-energy, cigars-i-supernova-cosmology, big-ring-ultra-large-structure, chime-21cm-autopower-z1, hi-intensity-mapping-meerkat, inflation-modes-and-horizons]
 ---
 
 # Baryon Acoustic Oscillations (BAO)
@@ -25,3 +25,5 @@ Before recombination, photon–baryon plasma supported sound waves. At decouplin
 
 - [[dark-energy-equation-of-state]], [[type-ia-supernovae]], [[hubble-tension]], [[cosmic-web]]
 - 21 cm autopower that does **not** measure this ruler: [[chime-21cm-autopower-z1]], [[hi-intensity-mapping-meerkat]]
+- Teaching map of horizon exit, freeze-out, and re-entry that sets up the plasma sound waves: [[inflation-modes-and-horizons]]
+- CMB primer: first acoustic peak near 1 degree: [[cosmic-microwave-background-primer]]

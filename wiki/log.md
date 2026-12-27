@@ -1774,3 +1774,176 @@ Catalog matched disk: 308 papers, 62 concepts, 19 synthesis files (18 hubs + com
 
 Catalog matched disk: 310 papers, 62 concepts, 19 synthesis files (18 hubs + companion). No index orphans. No broken wikilinks on the twelve pages ingested this run. Wiki-wide unresolved targets remain the historical `[[wikilinks]]` tokens in this log. [[mg-b2016-compact-dual-agn]] one-liner now keeps the dual-engine reading at about 3σ, matching [[dual-agn]] and [[black-hole-feedback-and-changing-look-agn]]. [[swingle-large-n-mera-holography]] and [[entropic-information-gravity]] `related_papers` now match links already in the body. Inbox `incoming/md/` still holds unstaged DD companions and the 2026-12-21 de Sitter M-theory analysis; none of those files is in `raw/`. Report: `LINT_REPORT_2026-12-22.md`. Verdict: PASS.
 
+## [2026-12-25] ingest | Batch 1 — five legacy primers: AC circuits, generators, rail power, inflation, QC talk
+
+`ingest all`, including the three 2025-07-31 engineering primers. Legacy-notebooklm-import card applied to all five. No `g_` twins. No existing wiki pages for these sources. No deep-dive companions.
+
+### Pages created
+- [[ac-circuits-from-qft-view]] — primer. Hot/neutral/ground loop. Neutral treated as live. Household fields classical. Legacy card pass.
+- [[generators-and-magnetism]] — primer. Faraday induction. Station generators about 10–25 kV. Virtual photons do not push. Legacy card pass.
+- [[streetcar-and-high-speed-rail-power]] — primer. DC tram loop and 25 kV Shinkansen. Rails and overhead not safe to touch. Unverified rail-electrocution, braking-recovery, and wildlife claims left unverified. Legacy card pass.
+- [[inflation-modes-and-horizons]] — primer. Horizon exit freezes $\phi$ and $\zeta$. Inflation supported, not proven. GWs unseen. Density ripples do not explain baryon asymmetry. Legacy card pass.
+- [[elementary-quantum-computing-talk]] — primer. Not a record of the ACM talk. Interference, not free parallelism. Legacy card pass.
+
+### Hubs touched
+- Concepts: [[baryon-acoustic-oscillations]], [[magnons]], [[no-signaling]]
+- Synthesis: [[cosmology-expansion-history-and-structure]]
+- No new concept stub. No new synthesis hub.
+- Islands: new electrical-engineering / power shelf with the three 2025-07-31 primers. Graduation proposed, not applied.
+
+### Catalog
+- Papers **310 → 315** · Concepts 62 · Synthesis 18
+- Successes this run: 5. Queue remaining: 20 pending. Next `continue` takes batch 2.
+
+## [2026-12-25] ingest | Batch 2 — CMB, Rubin/JWST cooler, excitons, OAM, running couplings
+
+`ingest all, no need to pause`. Legacy-notebooklm-import card applied to all five primers. No `g_` twins. No existing wiki pages. No deep-dive companions.
+
+### Pages created
+- [[cosmic-microwave-background-primer]] — primer. 2.725 K, $10^{-5}$ ripples; denser large-scale regions look colder. SPT $H_0$ 66.66. Radio-galaxy dipole is in the counts. Missing-matter item unverified. Legacy card pass.
+- [[rubin-optics-jwst-cryocoolers]] — primer. Rubin TMA, images only. JWST MIRI: three-stage PTC plus J-T, two helium loops. Cooler power numbers unverified. Islands instrumentation. Legacy card pass.
+- [[excitons-phonons-virtual-particles]] — primer. Acoustic phonons Goldstone; optical not. Cooper pairs conventional SC only. Screening ≠ effective mass. Legacy card pass.
+- [[orbital-vs-spin-angular-momentum]] — primer. Plane wave has linear momentum, not OAM. Left/right convention differs. Legacy card pass.
+- [[running-couplings]] — primer. $\alpha$ 1/137→1/128 at $Z$. QCD asymptotic freedom. SM couplings do not quite meet. Legacy card pass.
+
+### Hubs touched
+- Concepts: [[baryon-acoustic-oscillations]], [[hubble-tension]]
+- Synthesis: [[cosmology-expansion-history-and-structure]], [[nuclear-dense-matter-precision]], [[condensed-matter-topology-fractionalization]], [[ultrafast-optics-and-solid-state-emitters]]
+- No new concept stub. No new synthesis hub.
+
+### Catalog
+- Papers **315 → 320** · Concepts 62 · Synthesis 18
+- Successes this run: 10. Queue remaining: 15 pending.
+
+## [2026-12-25] lint | Light lint after 10 successes
+
+Catalog matched disk at that point: 320 papers, 62 concepts, 19 synthesis files. No index orphans among pages then on disk. No broken wikilinks on the ten new primer pages. Reverse links present for pages touched in batches 1–2. User override: no pause.
+
+## [2026-12-25] ingest | Batch 3 — spin foams, strings, entangled atom, nanocavity polaritons, dwarf runaway
+
+Legacy card on the three primers and the dwarf paper. Nanocavity is a normal v3.17 analysis. Spin-foam and entangled-atom pages written as proposals.
+
+### Pages created
+- [[spin-foams-matter-coupling]] — primer; proposal. LQG unconfirmed. Bounce and white holes stay hopes of simplified models. Legacy card pass.
+- [[string-theory-points-to-vibrations]] — primer. Graviton mode automatic. No experimental confirmation. Legacy card pass.
+- [[atomic-wave-function-entangled-fields]] — primer; proposal. Atom as Fock-space fields. Entanglement cannot signal. AdS/CFT is not our universe. Legacy card pass.
+- [[nanocavity-exciton-polaritons]] — DOI 10.1103/gc15-qsvf. ~4 fJ switch estimate; classical polariton crowd; 4 K; slow brightness recovery. No legacy card.
+- [[isolated-early-type-dwarf-galaxy]] — dE01+09 ~1 Mpc from NGC 524. Group quench plus possible runaway. Legacy card pass.
+
+### Hubs touched
+- Concepts: [[loop-quantum-cosmology]], [[no-signaling]], [[bell-tests]]
+- Synthesis: [[cosmology-expansion-history-and-structure]], [[condensed-matter-topology-fractionalization]], [[measurement-problem-threads]]
+- No new concept stub.
+
+### Catalog
+- Papers **320 → 325** · Concepts 62 · Synthesis 18
+- Successes this run: 15. Queue remaining: 10 pending.
+
+## [2026-12-25] ingest | Batch 4 — GWTC-4, graphene Dirac fluid, librational cooling, Floquet Kitaev, under-barrier tunneling
+
+Legacy card on all five.
+
+### Pages created
+- [[gwtc-4-catalog]] — 128 new candidates, 218 total. GW230814 Livingston alone. Relativity tests in companion paper. Legacy card pass.
+- [[quantum-critical-flow-graphene]] — $\sigma_Q \approx (4\pm1)\,e^2/h$. WF violation $>200$. High-T return to $L_0$ unverified. Legacy card pass.
+- [[librational-cooling-nanoparticle]] — $n=0.04$, purity 92%, room temperature. Torque and GHz-spin remarks unverified. Legacy card pass.
+- [[non-equilibrium-topological-order]] — 26/27 and up to 58 qubits. No quantum-advantage claim. Legacy card pass.
+- [[under-the-barrier-electron-dynamics]] — under-barrier recollision. $I^{-3/2}$ scalings unverified. Legacy card pass.
+
+### Hubs touched
+- Synthesis: [[gravitational-wave-strong-field-probes]], [[amo-quantum-state-control]], [[condensed-matter-topology-fractionalization]], [[ultrafast-optics-and-solid-state-emitters]]
+- No new concept stub.
+
+### Catalog
+- Papers **325 → 330** · Concepts 62 · Synthesis 18
+- Successes this run: 20. Queue remaining: 5 pending.
+
+## [2026-12-25] ingest | Batch 5 — Rényi CFT, fluid of light, Riess JWST H0, ODIN LAEs, Sgr B2
+
+Legacy card on all five. Queue then empty.
+
+### Pages created
+- [[renyi-entropy-cft-universality]] — form universal; $f$ theory-dependent. Hot spots fail above 2D. Legacy card pass.
+- [[binary-fluid-of-light]] — PRL DOI 10.1103/s58b-3mmx. Saturation crosses spin and density branches. Legacy card pass.
+- [[hubble-constant-hst-jwst-riess]] — JWST matches HST Cepheids to ~0.03 mag. Full HST $H_0=73.2\pm0.9$. Legacy card pass.
+- [[odin-lyman-alpha-emitter-clustering]] — bias rises with $z$; occupation 3–7%. COSMOS +10% unverified, left out. Legacy card pass.
+- [[jwst-sagittarius-b2]] — unreviewed preprint. Hidden massive stars, escaping radiation, no widespread YSOs. Legacy card pass.
+
+### Hubs touched
+- Concepts: [[hubble-tension]], [[type-ia-supernovae]], [[cosmic-web]]
+- Synthesis: [[cosmology-expansion-history-and-structure]], [[high-energy-astrophysics-multimessenger]], [[condensed-matter-topology-fractionalization]]
+- No new concept stub. No new synthesis hub.
+
+### Catalog
+- Papers **330 → 335** · Concepts 62 · Synthesis 18
+- Successes this run: 25. Queue remaining: 0 pending.
+
+## [2026-12-25] lint | Full AGENTS lint after queue empty
+
+Catalog matched disk: 335 papers, 62 concepts, 19 synthesis files (18 hubs + companion). No index orphans. No broken wikilinks on the 25 pages ingested this run. Wiki-wide unresolved targets: 0 outside the historical `[[wikilinks]]` token in this log. [[loop-quantum-cosmology]] now states the bounce as a simplified-model proposal. [[hubble-tension]] records the Riess JWST cross-check and the SPT 2025 CMB value without closing the mismatch. Inbox `incoming/md/` still holds unstaged analyses and DD companions; none of those files is in this queue. Report: `LINT_REPORT_2026-12-25.md`. Verdict: PASS. User override: no pause after lint.
+
+## [2026-12-26] correction | Five NotebookLM-import pages checked against full papers
+
+- [[odin-lyman-alpha-emitter-clustering]] — occupation by redshift corrected to about 6.7%, 4.7%, and 3.2%; LAE phase to 40–180 Myr; contamination to 23%, 12%, and 15%; unsupported 0.2 dex assembly-bias remark removed.
+- [[librational-cooling-nanoparticle]] — active laser phase-noise cancellation added as the step that made the purity possible.
+- [[quantum-critical-flow-graphene]] — the peak Wiedemann–Franz violation now carries its low-temperature condition.
+- [[isolated-early-type-dwarf-galaxy]] — imaging credited to Legacy Survey and CFHT, not SDSS.
+- [[jwst-sagittarius-b2]] — $A_V$ of 100 no longer attached to young stellar objects.
+
+No pages added or removed. `raw/` unchanged; where a legacy analysis disagrees, the page's Sources line says so.
+
+## [2026-12-26] ingest | Bell interference, black-phosphorus metric map, Solar-System DE/DM tests
+
+Normal v3.17 analyses. Legacy card did not apply. No copy. incoming/md untouched.
+
+### Pages created
+- [[bell-violation-unentangled-photons]] — four-photon interference stands; Bell violation disputed, not established.
+- [[quantum-metric-tensor-black-phosphorus]] — supplement unread; three tensor components from two slopes; separate from [[quantum-metric-spin-momentum-locking]].
+- [[solar-system-dark-energy-dark-matter-tests]] — arXiv version; chameleon objections kept: screened Earth and 2012 range theorem.
+
+### Hubs touched
+- Concepts: [[bell-tests]], [[no-signaling]], [[dark-energy-equation-of-state]]
+- Synthesis: [[measurement-problem-threads]], [[condensed-matter-topology-fractionalization]], [[cosmology-expansion-history-and-structure]], [[dark-matter-detection-channels]], [[modified-speculative-gravity]]
+- No new concept stub. No new synthesis hub.
+
+### Catalog
+- Papers **335 → 338** · Concepts 62 · Synthesis 18
+- Successes this run: 3. Queue remaining: 0 pending.
+
+## [2026-12-26] ingest | Five repaired NotebookLM imports — GW250114 area law, exploding PBH toy model, fractional skyrmions, algebraic skin effect, randomized-measurement metrology
+
+Legacy-notebooklm-import card applied. Source note on each page: legacy AI analysis, rewritten from the arXiv text (2026-12-26); journal version not compared. No copy. incoming/md untouched. 995s-wxl7 left pending.
+
+### Pages created
+- [[gw250114-area-law]] — 4.4 sigma main analysis, at least 3.4 sigma every cut; ~60% area rise is Claude arithmetic; overtone Kerr match only about 30%; separate from [[horizon-direct-wave-gw250114]], linked both ways.
+- [[exploding-primordial-black-hole]] — toy model with assumed dark charge; over 90% in 10 years is a best case, not a forecast; no such explosion seen.
+- [[singular-fractional-skyrmions]] — charge about one half, not exactly; stable means long-lived, decay time about 0.5 s, some still seen at 2 s; QI uses are suggestions only.
+- [[algebraic-non-hermitian-skin-effect]] — theory and simulation, no experiment; reciprocity guarantees the power law for nearly every state but is not required; appendix proofs not checked.
+- [[randomized-measurement-metrology]] — theory plus one simulation; factor of 4 for pure states; fails for some mixed states; appendix proofs not checked.
+
+### Hubs touched
+- Concepts: [[black-hole-thermodynamics]], [[hawking-radiation]], [[primordial-black-holes]], [[magnons]]
+- Synthesis: [[gravitational-wave-strong-field-probes]], [[dark-matter-detection-channels]], [[condensed-matter-topology-fractionalization]], [[amo-quantum-state-control]], [[black-hole-evaporation-energy-conditions]]
+- Also reverse-linked [[horizon-direct-wave-gw250114]], [[magnetic-heliknoton-electric-write]], [[gamma-glow-pbh-detector]]
+- No new concept stub. No new synthesis hub.
+
+### Catalog
+- Papers **338 → 343** · Concepts 62 · Synthesis 18
+- Successes this run: 5. Queue remaining: 1 pending (995s-wxl7).
+
+## [2026-12-26] ingest | Electrodynamic spacetime collisions — exact GR rewrite, no new prediction
+
+Legacy-notebooklm-import card applied. Source note: legacy AI analysis, rewritten from the arXiv text (2026-12-26); journal version not compared. No copy. incoming/md untouched.
+
+### Pages created
+- [[electrodynamic-spacetime-collisions]] — exact rewriting of general relativity, with no new prediction. Fields depend on the chosen frames. No real electric charge is involved, and the black holes do not repel each other.
+
+### Hubs touched
+- Concepts: [[frozen-in-gravity]]
+- Synthesis: [[gravitational-wave-strong-field-probes]]
+- Also reverse-linked [[gravitational-field-reconnection]], [[frozen-in-gravitational-fields]]
+- No new concept stub. No new synthesis hub.
+
+### Catalog
+- Papers **343 → 344** · Concepts 62 · Synthesis 18
+- Successes this run: 6. Queue remaining: 0 pending.

@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, black-holes, semiclassical-gravity, general-relativity]
-last_updated: 2026-12-22
+last_updated: 2026-12-26
 status: synthesis
-related_papers: [evaporating-charged-black-holes, hawking-radiation-charge-shell, frozen-in-gravitational-fields, quantum-jamming, pre-bang-leftovers, black-hole-third-law-violation, qg-deep-dive-2-info-holography, qg-deep-dive-3-holographic-codes, swingle-large-n-mera-holography, warp-drive-positive-energy, quantum-relative-entropy-einstein-equations, bh-thermo-far-from-equilibrium, entanglement-islands-page-curves-kerr-ads, looking-inside-a-quantum-black-hole, hawking-page-weak-coupling]
+related_papers: [evaporating-charged-black-holes, hawking-radiation-charge-shell, frozen-in-gravitational-fields, quantum-jamming, pre-bang-leftovers, black-hole-third-law-violation, qg-deep-dive-2-info-holography, qg-deep-dive-3-holographic-codes, swingle-large-n-mera-holography, warp-drive-positive-energy, quantum-relative-entropy-einstein-equations, bh-thermo-far-from-equilibrium, entanglement-islands-page-curves-kerr-ads, looking-inside-a-quantum-black-hole, hawking-page-weak-coupling, exploding-primordial-black-hole]
 ---
 
 # Black Hole Evaporation, Energy Conditions, and Regular Endpoints
@@ -17,7 +17,7 @@ Semiclassical gravity and modern amplitude tools open other doors. This synthesi
 
 For **modified / speculative gravity** (massive gravity, warp metrics, exploratory foundations) that *use* energy conditions as a referee rather than studying evaporation endpoints, see [[modified-speculative-gravity]]. That page is comparative catalog; this page stays inside standard semiclassical GR.
 
-A separate *origin* thread — not covered in the routes below — is early-universe [[primordial-black-holes]] from inflation or bounce survival ([[pre-bang-leftovers]]). Those objects may later evaporate or act as dark matter; this page focuses on interior regularity and thermality once a horizon already exists.
+A separate *origin* thread — not covered in the routes below — is early-universe [[primordial-black-holes]] from inflation or bounce survival ([[pre-bang-leftovers]]). Those objects may later evaporate or act as dark matter; this page focuses on interior regularity and thermality once a horizon already exists. [[exploding-primordial-black-hole]] is a toy model with an assumed dark charge. "Over 90% in 10 years" is the best case if the model is true, not a forecast. No such explosion has been seen. That page is a detection forecast, not an interior-regularity result.
 
 **Foundations addendum (2026-09-05):** [[bh-thermo-far-from-equilibrium]] rebuilds the first law for finite, far-from-equilibrium processes and puts dynamical entropy on a **marginally trapped surface** (quasi-local), not the teleological event horizon. That strengthens the “what surface carries entropy mid-process?” question that Routes 1–3 already touch when horizons move. See also [[black-hole-thermodynamics]] and [[entropic-information-gravity]].
 

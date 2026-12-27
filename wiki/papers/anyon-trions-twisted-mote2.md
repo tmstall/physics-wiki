@@ -42,6 +42,7 @@ Fractional quantum Hall anyons used to need monster magnets and pristine 2DEG. M
 - Synthesis: [[condensed-matter-topology-fractionalization]] (fractionalization & topology map)
 - Reverse-link: [[bilayer-mos2-2p-interlayer-exciton]] — TMD optical spectroscopy neighbor; interlayer p exciton, not fractional charge
 - Reverse-link: [[magic-angle-tbg-insulator-superconductivity]] — graphene moiré SC neighbor; not fractional charge
+- Driven Kitaev anyon transmutation on a quantum processor: [[non-equilibrium-topological-order]]
 
 ## Source
 

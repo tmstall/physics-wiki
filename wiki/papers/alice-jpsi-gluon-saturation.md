@@ -41,6 +41,7 @@ Coherent production sees the nucleus as a smooth average; incoherent production 
 - Reverse-link: [[intrinsic-charm-proton-nnpdf]]
 - Reverse-link: [[x2370-pseudoscalar-glueball]]
 - Off-shell recursion for the known dilute–dense amplitude: [[gluon-production-cgc-bcfw]]
+- Teaching primer on running QCD coupling: [[running-couplings]]
 
 ## Source
 

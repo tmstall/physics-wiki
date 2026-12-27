@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, condensed-matter, topology, fractionalization, moire, quantum-geometry]
-last_updated: 2026-12-22
+last_updated: 2026-12-26
 status: synthesis
-related_papers: [anyon-trions-twisted-mote2, 1d-anyons-momentum-tails, fractional-fermi-sea-1d-bosons, supermoire-trilayer-graphene-sc, quantum-metric-spin-momentum-locking, brown-zak-nonlinear-transport, magnetic-heliknoton-electric-write, nonabelian-photonic-braiding, nickelate-nodeless-gap-arpes, three-body-quantum-company, snte-light-topological-inversion, photonic-supersolid, spin-flip-flop-saf, bata2s5-field-induced-sc, quantum-metallurgy-cdw, tise2-core-level-cdw-excitons, erte3-competing-cdw-time-domain, woven-ferroelectric-domains-optical, coexisting-spin-vibrational-orbital-excitations, nonlinear-circular-dichroism-berry-curvature, particle-anti-spin-ice, bilayer-mos2-2p-interlayer-exciton, magic-angle-tbg-insulator-superconductivity]
+related_papers: [anyon-trions-twisted-mote2, 1d-anyons-momentum-tails, fractional-fermi-sea-1d-bosons, supermoire-trilayer-graphene-sc, quantum-metric-spin-momentum-locking, quantum-metric-tensor-black-phosphorus, brown-zak-nonlinear-transport, magnetic-heliknoton-electric-write, singular-fractional-skyrmions, algebraic-non-hermitian-skin-effect, nonabelian-photonic-braiding, nickelate-nodeless-gap-arpes, three-body-quantum-company, snte-light-topological-inversion, photonic-supersolid, spin-flip-flop-saf, bata2s5-field-induced-sc, quantum-metallurgy-cdw, tise2-core-level-cdw-excitons, erte3-competing-cdw-time-domain, woven-ferroelectric-domains-optical, coexisting-spin-vibrational-orbital-excitations, nonlinear-circular-dichroism-berry-curvature, particle-anti-spin-ice, bilayer-mos2-2p-interlayer-exciton, magic-angle-tbg-insulator-superconductivity]
 ---
 
 
@@ -92,6 +92,8 @@ This synthesis is **condensed-matter / AMO topology**. Quantum-time metrology li
 
 [[quantum-metric-spin-momentum-locking]]: Rashba spin-momentum locking forces a finite **quantum metric** even without magnetism or nontrivial Chern number; gate-tunable $B$-odd nonlinear MR in 111-LAO/STO reads it.
 
+[[quantum-metric-tensor-black-phosphorus]]: a different paper. Polarized ARPES maps the metric in black phosphorus. The supplement was not read. The three tensor components come from only two slopes. Direction is the clear result; the weak entries are not ready for theory tests.
+
 **Intuition:** Berry curvature is band “magnetic field”; quantum metric is band **distance**. Nonlinear transport hears which geometry is in charge. Spin-momentum locking is a rifled bullet that bends Bloch states so hard the metric cannot stay zero.
 
 ### B3 — Neighboring correlated platforms (weaker topology claim)
@@ -104,7 +106,7 @@ This synthesis is **condensed-matter / AMO topology**. Quantum-time metrology li
 
 ## Thread C — Writable topological textures (classical spin)
 
-**Papers:** [[magnetic-heliknoton-electric-write]], [[spin-flip-flop-saf]] · concept [[magnons]]
+**Papers:** [[magnetic-heliknoton-electric-write]], [[singular-fractional-skyrmions]], [[spin-flip-flop-saf]] · concept [[magnons]]
 
 [[magnetic-heliknoton-electric-write]]: ns current pulses nucleate and steer 3D magnetic heliknotons in FeGe at zero external field. Holography + micromagnetics show a distorted skyrmion–antiskyrmion core; opposite Hall pushes cancel so the package slides straight.
 
@@ -113,6 +115,10 @@ This synthesis is **condensed-matter / AMO topology**. Quantum-time metrology li
 **Limits:** Cryogenic FeGe window; nucleation yield; classical LLG — not a quantum anyon.
 
 **C vs A tension:** A heliknoton is a **classical topological soliton**. An FCI anyon is a **quantum fractional excitation**. Both are “topology you can point to”; only one fractionalizes charge.
+
+**Addendum (2026-12-26).** [[singular-fractional-skyrmions]] sees flawed skyrmions in a lithium-7 gas after a quantum Kelvin-Helmholtz instability. The charge is about one half, not exactly. "Stable" means long-lived: the decay time is about 0.5 s, and some are still seen at 2 s. Uses in quantum information are suggestions only. This is an ultracold-gas texture, not a FeGe write experiment.
+
+**Addendum (2026-12-26).** [[algebraic-non-hermitian-skin-effect]] is theory and simulation, no experiment. In two or more dimensions the edge pile-up can fade as a power law. Reciprocity guarantees the power law for nearly every state but is not required. Appendix proofs were not checked. This is a non-Hermitian edge effect, not a fractional-charge claim.
 
 ---
 
@@ -140,11 +146,16 @@ This synthesis is **condensed-matter / AMO topology**. Quantum-time metrology li
 
 - **Moiré experimental stack:** magic-angle bilayer insulator and SC ([[magic-angle-tbg-insulator-superconductivity]]), FCI optical fingerprints ([[anyon-trions-twisted-mote2]]), supermoiré SC cascade ([[supermoire-trilayer-graphene-sc]]), Brown–Zak nonlinear probe ([[brown-zak-nonlinear-transport]]).
 - **1D fractionalization theory + holonomy experiment narrative:** [[1d-anyons-momentum-tails]], [[fractional-fermi-sea-1d-bosons]].
-- **Quantum metric as measurable geometry:** [[quantum-metric-spin-momentum-locking]] tied to nonlinear transport culture.
+- **Quantum metric as measurable geometry:** [[quantum-metric-spin-momentum-locking]] tied to nonlinear transport culture. [[quantum-metric-tensor-black-phosphorus]] is a separate ARPES map; supplement unread; three components from two slopes.
 - **Writable spin topology + magnon hub:** [[magnetic-heliknoton-electric-write]], [[magnons]], [[spin-flip-flop-saf]].
 - **Photonic non-Abelian control:** [[nonabelian-photonic-braiding]] as emulator anchor.
 - **CDW / ultrafast local probe:** [[quantum-metallurgy-cdw]], [[tise2-core-level-cdw-excitons]] (transient cores vs static blindness).
 - **TMD exciton neighbor (not fractionalization):** [[bilayer-mos2-2p-interlayer-exciton]] reports a gate-brightened interlayer 2p in 2H bilayer MoS₂. The g-factor sign flip is the strong identification. The anticrossing is weaker. Unreviewed preprint.
+- **Teaching primer:** [[excitons-phonons-virtual-particles]] maps phonons, excitons, and virtual particles. Acoustic phonons are Goldstone modes; optical phonons are not.
+- **Nanocavity polariton switch:** [[nanocavity-exciton-polaritons]] estimates a ~4 fJ lower-polariton switch in a gated monolayer. Classical crowd of polaritons, not blockade. 4 K. Slow brightness recovery.
+- **Dirac-fluid graphene:** [[quantum-critical-flow-graphene]] finds $\sigma_Q \approx (4 \pm 1)\,e^2/h$ and a Wiedemann–Franz violation above 200.
+- **Driven topological order:** [[non-equilibrium-topological-order]] sees chiral Majorana edges and $e \leftrightarrow m$ transmutation on a quantum processor. Not a solid-state Majorana material.
+- **Binary fluid of light:** [[binary-fluid-of-light]] measures spin and density modes in rubidium vapor; saturation crosses the branches.
 
 ### Still thin (honest gaps)
 

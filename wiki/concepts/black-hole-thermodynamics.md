@@ -1,8 +1,8 @@
 ---
 tags: [concepts, black-holes, thermodynamics]
-last_updated: 2026-11-28
+last_updated: 2026-12-26
 status: draft
-related_papers: [entropy-maximization-bh-mergers, horizon-direct-wave-gw250114, evaporating-charged-black-holes, hawking-radiation-charge-shell, black-hole-third-law-violation, gravity-from-entropy, bh-thermo-far-from-equilibrium, hawking-page-weak-coupling, algebraic-quantization-gravity-null-cone]
+related_papers: [entropy-maximization-bh-mergers, horizon-direct-wave-gw250114, gw250114-area-law, evaporating-charged-black-holes, hawking-radiation-charge-shell, black-hole-third-law-violation, gravity-from-entropy, bh-thermo-far-from-equilibrium, hawking-page-weak-coupling, algebraic-quantization-gravity-null-cone]
 ---
 
 # Black Hole Thermodynamics
@@ -21,8 +21,10 @@ The classical **third law** (you cannot drive surface gravity $\kappa$ to zero i
 
 **Area law from a null-cone trace (2026-11-28):** [[algebraic-quantization-gravity-null-cone]] recovers $A/4$ plus Sen’s $106/45$ logarithm from a real-time boost at the corner. That is the Euclidean weighting done in Lorentzian signature, not a count of microstates. The claim that a capped diamond has finitely many states assumes the trace it uses to prove finiteness. Read the area law here as a consistency check, not as a completed microstate count.
 
+**GW250114 area test (2026-12-26):** [[gw250114-area-law]] measures the starting areas from the inspiral and the final area from the late ringing. The remnant horizon is larger at 4.4 sigma in the main analysis, and at least 3.4 sigma in every cut. The roughly 60% area increase is Claude's arithmetic, not a figure quoted by the paper. The overtone frequency agrees with Kerr only to about 30%. This is a different paper from [[horizon-direct-wave-gw250114]].
+
 ## Related
 
 - Reverse-link: [[gravity-from-entropy]]
 
-- [[hawking-radiation]], [[black-hole-interiors]], [[entropy-maximization-bh-mergers]], [[horizon-direct-wave-gw250114]], [[black-hole-third-law-violation]], [[bh-thermo-far-from-equilibrium]], [[entropic-information-gravity]]
+- [[hawking-radiation]], [[black-hole-interiors]], [[entropy-maximization-bh-mergers]], [[horizon-direct-wave-gw250114]], [[gw250114-area-law]], [[black-hole-third-law-violation]], [[bh-thermo-far-from-equilibrium]], [[entropic-information-gravity]]

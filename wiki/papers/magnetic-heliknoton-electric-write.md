@@ -46,6 +46,7 @@ A Hopf index counts how spin directions on a sphere wrap and link through 3D spa
 - Key terms: heliknoton, Hopf soliton, chiral magnet, spin-transfer torque, skyrmion Hall effect
 - Synthesis: [[condensed-matter-topology-fractionalization]] (fractionalization & topology map)
 - Soft-matter charge crystal, a different write knob: [[particle-anti-spin-ice]]
+- Ultracold-gas singular skyrmions, a different platform: [[singular-fractional-skyrmions]]. The charge is about one half, not exactly. "Stable" means long-lived: decay time about 0.5 s, some still seen at 2 s.
 
 ## Source
 

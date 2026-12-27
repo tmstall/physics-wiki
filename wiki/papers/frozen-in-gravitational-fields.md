@@ -52,6 +52,7 @@ Cache-coherency analogy: once ownership flags lock a line, the protocol forbids 
 - Synthesis: [[modified-speculative-gravity]]
 - Reverse-link: [[quantum-relative-entropy-einstein-equations]]
 - **Ingest note (List2 final batch):** List2 re-analyzes the same frozen-gravity result already filed from the standalone analysis—no second paper page.
+- Different rewrite of ordinary GR: [[electrodynamic-spacetime-collisions]] is an exact rewriting of general relativity, with no new prediction. The fields depend on the chosen frames. No real electric charge is involved, and the black holes do not repel each other.
 
 ## Open questions
 

@@ -46,6 +46,7 @@ Hot-surface Ps sources spit out a messy velocity spray; the coherence length col
 - Matter-wave / AMO control cousins: [[amo-quantum-state-control]] (state engineering culture, different platform)
 - Key terms: positronium, matter-wave diffraction, photodetachment beam, graphene grating
 - Graphene electronic structure (spin-staggered VB readout from neural wave functions — different question): [[particle-view-nn-wavefunction]]
+- Ultraclean graphene charge and heat flow near the Dirac point: [[quantum-critical-flow-graphene]]
 
 ## Source
 

@@ -1,8 +1,8 @@
 ---
 tags: [papers, condensed-matter, quantum-geometry, spintronics, oxide-interfaces]
-last_updated: 2026-08-04
+last_updated: 2026-12-26
 status: analysis-ingest
-related_papers: [snte-light-topological-inversion, brown-zak-nonlinear-transport, ciss-homochirality, nickelate-nodeless-gap-arpes]
+related_papers: [snte-light-topological-inversion, brown-zak-nonlinear-transport, ciss-homochirality, nickelate-nodeless-gap-arpes, quantum-metric-tensor-black-phosphorus]
 source_analysis: "spacex_export/extracted-analyses/2026-02-08_quantum-metric-from-spin-momentum-locking_7ba11668.md"
 ---
 
@@ -43,6 +43,7 @@ Finite quantum metric does **not** require a Chern number or a fractional fillin
 - Key terms: quantum metric, Rashba spin-orbit, nonlinear magnetoresistance, LAO/STO 2DEG
 
 - Related (SpaceX set): [[magnetic-heliknoton-electric-write]] — Electric heliknoton write in FeGe
+- Different paper, black-phosphorus ARPES map of the metric tensor: [[quantum-metric-tensor-black-phosphorus]]
 - Synthesis: [[condensed-matter-topology-fractionalization]] (fractionalization & topology map)
 
 ## Source

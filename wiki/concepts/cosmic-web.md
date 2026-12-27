@@ -34,4 +34,5 @@ Before the web’s galaxy factories dominate reionization, a proposed Pop III.1 
 - Extragalactic GC stream / UDG halo probe: [[oyashio-extragalactic-gc-stream]]
 - Primordial tidal-torque spin imprint: [[primordial-tidal-torque-galaxy-spin]]
 - IMF / stellar populations (structure inference): [[imf-variation-milky-way]]
+- ODIN LAE clustering: [[odin-lyman-alpha-emitter-clustering]]
 - Synthesis: [[high-energy-astrophysics-multimessenger]] (messengers & thermal history); [[black-hole-feedback-and-changing-look-agn]] (AGN fuel loop)

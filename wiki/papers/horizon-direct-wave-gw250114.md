@@ -1,8 +1,8 @@
 ---
 tags: [papers, black-holes, gravitational-waves]
-last_updated: 2026-08-16
+last_updated: 2026-12-26
 status: analysis-ingest
-related_papers: [entropy-maximization-bh-mergers, mrk501-double-jet-smbbh, high-z-quasar-pair-merger, black-hole-third-law-violation, gw-bound-states-continuum]
+related_papers: [entropy-maximization-bh-mergers, mrk501-double-jet-smbbh, high-z-quasar-pair-merger, black-hole-third-law-violation, gw-bound-states-continuum, gw250114-area-law]
 source_analysis: "claude_export/extracted-analyses/2026-06-25_the-horizon-speaks_8707aeb2.md"
 ---
 
@@ -42,6 +42,8 @@ Ringdown is the black hole’s after-ring, sounding from the light-ring “bell.
 - Related (SpaceX set): [[psr-j1906-binary-timing]] — Binary NS timing / strong-field gravity
 - Noise engineering that sets what this class of waveform can be heard through: [[ligo-frequency-dependent-squeezing]]
 - Field-sheet dictionary, not a ringdown: [[gravitational-field-reconnection]]
+- GWTC-4.0 catalog: 218 events, two SNR $> 30$ binary black holes: [[gwtc-4-catalog]]
+- Different GW250114 paper, linked both ways: [[gw250114-area-law]] tests Hawking's area law and Kerr ringdown. The remnant horizon is larger at 4.4 sigma in the main analysis, and at least 3.4 sigma in every cut. The roughly 60% area increase is Claude's arithmetic, not a figure quoted by that paper. The overtone frequency agrees with Kerr only to about 30%.
 
 ## Source
 

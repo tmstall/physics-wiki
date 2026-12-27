@@ -28,4 +28,5 @@ The progenitor count is a separate problem from the candle calibration. [[hypers
 - [[photometric-redshifts]]
 - [[hubble-tension]]
 - Contrast path to \(H_0\): lensed Superluminous Supernovae / [[time-delay-cosmography]] ([[holismokes-sn-winny]])
+- JWST versus HST Cepheid distances on the SH0ES ladder: [[hubble-constant-hst-jwst-riess]]
 

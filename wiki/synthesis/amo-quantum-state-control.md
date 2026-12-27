@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, amo, quantum-information, quantum-optics, cold-atoms]
-last_updated: 2026-11-15
+last_updated: 2026-12-26
 status: synthesis
-related_papers: [quantum-state-sculptor, massive-tunneling-schrodinger-cats, dissipative-cavity-entanglement, noise-driven-qubit-entanglement, fractional-fermi-sea-1d-bosons, freeze-fiber-brillouin, problem-of-time-cold-atoms, photon-number-optical-analogy-control, macroscopic-crystal-entanglement-neutrons, w-state-entangled-measurement, collective-superradiant-lasing, mot-metal-hydride, molecular-rotation-superfluid-he, truncated-photon-dynamical-casimir, positronium-diffraction-graphene, cavity-qed-tur-io-bookkeeping, quantum-droplets-bose-fermi, cft-spectra-rydberg-simulator, mmwave-optical-microcomb, coupling-free-electrons-trapped-ion, imaging-vacuum-fluctuations-qft, quantum-jumps-of-sound, extreme-loss-suppression-dipolar-molecules, xuv-stimulated-raman-phase-control-helium, one-positron-quantum-cyclotron, ligo-frequency-dependent-squeezing]
+related_papers: [quantum-state-sculptor, massive-tunneling-schrodinger-cats, dissipative-cavity-entanglement, noise-driven-qubit-entanglement, fractional-fermi-sea-1d-bosons, freeze-fiber-brillouin, problem-of-time-cold-atoms, photon-number-optical-analogy-control, macroscopic-crystal-entanglement-neutrons, w-state-entangled-measurement, collective-superradiant-lasing, mot-metal-hydride, molecular-rotation-superfluid-he, truncated-photon-dynamical-casimir, positronium-diffraction-graphene, cavity-qed-tur-io-bookkeeping, quantum-droplets-bose-fermi, cft-spectra-rydberg-simulator, mmwave-optical-microcomb, coupling-free-electrons-trapped-ion, imaging-vacuum-fluctuations-qft, quantum-jumps-of-sound, extreme-loss-suppression-dipolar-molecules, xuv-stimulated-raman-phase-control-helium, one-positron-quantum-cyclotron, ligo-frequency-dependent-squeezing, singular-fractional-skyrmions, randomized-measurement-metrology]
 ---
 
 # AMO and Quantum State Control Across Platforms
@@ -177,3 +177,13 @@ Do not collapse into “dissipation always helps.” Prefer: **sometimes the env
 ## Addendum (2026-10-05)
 
 - [[levitated-oscillator-stationary-entanglement]]: steady-state entanglement between a levitated bead’s motion and light that has left the cavity, with no cryostat. Red detuning cools; blue detuning writes photon–phonon pairs. The witness is only ~8% below the separable bound, the state is not steerable, and the bead readout trusts a calibration chain. This is an engineered optomechanical resource, closer to the cavity-entanglement and mechanical-cat rows than to a new foundations claim. Do not confuse it with the levitated-magnet dark-matter search [[ultraheavy-dm-levitated-magnet-polonaise]].
+
+## Addendum (2026-12-25)
+
+- [[librational-cooling-nanoparticle]]: room-temperature cavity cooling of a 1.08 MHz libration to $n = 0.04$, purity 92%. Same levitated-optomechanics family as the stationary-entanglement bead; different headline (ground-state purity, not a motion–light witness).
+- [[under-the-barrier-electron-dynamics]]: strong-field tunneling with a proposed recollision while the electron is still under the barrier. Ultrafast / AMO neighbor; primary map [[ultrafast-optics-and-solid-state-emitters]].
+
+## Addendum (2026-12-26)
+
+- [[singular-fractional-skyrmions]]: ultracold lithium-7 gas sheds flawed skyrmions after a quantum Kelvin-Helmholtz instability. The charge is about one half, not exactly. "Stable" means long-lived: the decay time is about 0.5 s, and some are still seen at 2 s. Uses in quantum information are suggestions only. Primary topology map: [[condensed-matter-topology-fractionalization]].
+- [[randomized-measurement-metrology]]: theory plus one simulation. Random measurements come within a constant factor of the best multiparameter precision. The factor of 4 is for pure states. The method fails for some mixed states. Appendix proofs were not checked.

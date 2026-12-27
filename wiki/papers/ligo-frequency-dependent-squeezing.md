@@ -33,6 +33,7 @@ The laser is not the quantum-noise source. Empty-port vacuum is. Squeezing trade
 
 - What the same detectors did *not* hear (a cosmological background): [[lvk-o4a-cosmological-gwb]]
 - A waveform read with this noise floor: [[horizon-direct-wave-gw250114]]
+- GWTC-4.0 catalog built from the same detector network: [[gwtc-4-catalog]]
 - Other engineered nonclassical states: [[quantum-state-sculptor]]
 - Synthesis: [[gravitational-wave-strong-field-probes]], [[amo-quantum-state-control]]
 

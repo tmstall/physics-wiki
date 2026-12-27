@@ -35,6 +35,7 @@ The DR21 complex in Cygnus X — one of the most massive nearby star-forming reg
 - [[interstellar-glaciers-spherex]], [[cosmic-web]]
 - Low-mass YSO outburst / disk accretion flood: [[iras-21204-fuor]]
 - Circumtriple disk streamer / misalignment (disk still open to cloud): [[gw-ori-streamer-misalignment]]
+- JWST imaging of Sgr B2, a Galactic-center star-forming cloud: [[jwst-sagittarius-b2]]
 
 ## Source
 

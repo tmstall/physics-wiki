@@ -2,7 +2,7 @@
 tags: [papers, general-relativity, reconnection, plasma-analogy, tetrads]
 last_updated: 2026-11-15
 status: analysis-ingest
-related_papers: [frozen-in-gravitational-fields, frozen-in-gravity, horizon-direct-wave-gw250114]
+related_papers: [frozen-in-gravitational-fields, frozen-in-gravity, horizon-direct-wave-gw250114, electrodynamic-spacetime-collisions]
 source_analysis: "raw/analyses/2026-10-31_doi-10.1103-lmqy-pf9k_reconnection-of-gravitational-fields.md"
 ---
 
@@ -33,6 +33,7 @@ In a perfect plasma, magnetic lines are painted on the gas. Resistivity lets the
 - Ideal case this paper breaks: [[frozen-in-gravitational-fields]], [[frozen-in-gravity]]
 - Waveforms from mergers, the place a rate might eventually be computed: [[horizon-direct-wave-gw250114]]
 - Synthesis: [[gravitational-wave-strong-field-probes]] (toolkit, not a detector result), [[modified-speculative-gravity]] only as a frame-dependent rewrite of ordinary GR, not a new gravity theory
+- Different frame-dependent rewrite: [[electrodynamic-spacetime-collisions]] is an exact rewriting of general relativity, with no new prediction. The fields depend on the chosen frames. No real electric charge is involved, and the black holes do not repel each other.
 
 ## Open questions
 

@@ -43,6 +43,8 @@ The cuprate-like dome is a phase-diagram resemblance. Adjacency is not a mechani
 - Moiré transport diagnostic: [[brown-zak-nonlinear-transport]]
 - Twisted TMD fractionalization, a different moiré question: [[anyon-trions-twisted-mote2]]
 - Condensed-matter map: [[condensed-matter-topology-fractionalization]]
+- Teaching map of phonon glue versus contested pairing: [[excitons-phonons-virtual-particles]]
+- Ultraclean graphene Dirac-fluid transport, a different graphene question: [[quantum-critical-flow-graphene]]
 - No new concept page. Magic-angle TBG stays on this page and the existing moiré stack until a later paper changes a conclusion.
 
 ## Open questions

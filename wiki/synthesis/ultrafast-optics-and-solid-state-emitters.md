@@ -112,6 +112,8 @@ This synthesis is **probe/control hardware at light’s own timescale**. Enginee
 - Fieldoscopy + ENZ nanocrystal switching with honest fluence margins ([[ito-nanocrystal-fieldoscopy]]).
 - SnV / SiV emitter control and strain tuning.
 - Structured-light / evanescent spin theory pages.
+- Teaching primer on spin versus orbital angular momentum: [[orbital-vs-spin-angular-momentum]].
+- Under-the-barrier recollision in strong-field tunneling: [[under-the-barrier-electron-dynamics]].
 - Dual links into CM (TiSe₂) and AMO (fiber, photon-number) without swallowing those hubs.
 
 ### Still thin (honest gaps)

@@ -37,6 +37,8 @@ Gravity’s quantum loops need infinitely many new knobs as energy rises — unl
 - Codes: [[qg-deep-dive-3-holographic-codes]]
 - Prior: [[qg-deep-dive-1-mergers-emission]]
 - MERA / large-N tensor-network geometry: [[swingle-large-n-mera-holography]]
+- String-theory primer: graviton mode, extra dimensions, no experimental confirmation: [[string-theory-points-to-vibrations]]
+- Rényi-entropy CFT universality, a neighboring entanglement-geometry result: [[renyi-entropy-cft-universality]]
 
 ## Source
 

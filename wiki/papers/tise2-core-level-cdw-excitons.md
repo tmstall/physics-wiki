@@ -40,6 +40,7 @@ Core levels are private per-atom registers; the CDW rewires the valence intercon
 - Synthesis: [[ultrafast-optics-and-solid-state-emitters]]
 - Reverse-link: [[erte3-competing-cdw-time-domain]]
 - Reverse-link: [[bilayer-mos2-2p-interlayer-exciton]] — exciton spectroscopy neighbor; gated bilayer MoS₂, not a CDW probe
+- Teaching map of excitons and phonons: [[excitons-phonons-virtual-particles]]
 
 ## Source
 

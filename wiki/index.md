@@ -1,8 +1,8 @@
 # Physics Wiki — Index
 
-Master catalog. Updated **2026-12-22** — ingest batch 3: magic-angle TBG insulator and superconductivity; mechanistic indicators of LLM understanding. Catalog 308 → 310. Batch 2: EUV silicon craters, perfect-monitor sensing, bilayer MoS₂ 2p exciton, MG B2016+112 compact dual AGN, LEDA 4014647. Catalog 303 → 308. Batch 1: Swingle large-N MERA, QCD axion tutorial, Kokotajlo podcast, optical time refraction/reflection, HWO high-resolution imager. Catalog 298 → 303. Updated **2026-11-28** — ten new papers: lunar-tide degeneracy, 1D continuum Lieb–Robinson, water core-hole breakup, NV charge tunneling, spinless modular bootstrap, weak-coupling Hawking–Page, null-cone gravity (finiteness conditional), Euclid J1504, ATLAS instanton excess, Cas A clump dust.
+Master catalog. Updated **2026-12-26** — ingest: electrodynamic spacetime collisions. Catalog 343 → 344. Queue empty. Updated **2026-12-26** — ingest: five repaired NotebookLM imports (GW250114 area law, exploding PBH toy model, fractional skyrmions, algebraic skin effect, randomized-measurement metrology). Catalog 338 → 343. Updated **2026-12-26** — ingest: Bell interference with a disputed violation; black-phosphorus quantum-metric map; Solar-System dark-energy and dark-matter tests. Catalog 335 → 338. Updated **2026-12-25** — ingest remainder: 20 papers and primers (CMB, Rubin/JWST cooler, excitons, OAM, running couplings, spin foams, strings, entangled atom, nanocavity polaritons, dwarf runaway, GWTC-4, graphene Dirac fluid, librational cooling, Floquet Kitaev, under-barrier tunneling, Rényi CFT, fluid of light, Riess JWST $H_0$, ODIN LAEs, Sgr B2). Catalog 315 → 335. Batch 1: AC-circuit primer, generators primer, streetcar/rail primer, inflation primer, quantum-computing talk primer. Catalog 310 → 315. Updated **2026-12-22** — ingest batch 3: magic-angle TBG insulator and superconductivity; mechanistic indicators of LLM understanding. Catalog 308 → 310. Batch 2: EUV silicon craters, perfect-monitor sensing, bilayer MoS₂ 2p exciton, MG B2016+112 compact dual AGN, LEDA 4014647. Catalog 303 → 308. Batch 1: Swingle large-N MERA, QCD axion tutorial, Kokotajlo podcast, optical time refraction/reflection, HWO high-resolution imager. Catalog 298 → 303. Updated **2026-11-28** — ten new papers: lunar-tide degeneracy, 1D continuum Lieb–Robinson, water core-hole breakup, NV charge tunneling, spinless modular bootstrap, weak-coupling Hawking–Page, null-cone gravity (finiteness conditional), Euclid J1504, ATLAS instanton excess, Cas A clump dust.
 
-**Papers:** 310 · **Concepts:** 62 · **Synthesis:** 18 (+ companion [[measurement-threads-1-7-refresher]])  
+**Papers:** 344 · **Concepts:** 62 · **Synthesis:** 18 (+ companion [[measurement-threads-1-7-refresher]])  
 **Scope:** physics-first + **multi-agent / collective AI** (same vault; see `AGENTS.md`)
 
 ---
@@ -61,6 +61,9 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[one-positron-quantum-cyclotron]] | One positron, months at 300 mK; quantum rungs shown, moment not measured |
 | [[ligo-frequency-dependent-squeezing]] | LIGO filter-cavity squeeze; loss sets the decibels; sub-SQL is inferred |
 | [[imaging-vacuum-fluctuations-qft]]       | Cold-atom camera for QFT vacuum jitter ($1/\omega_k$) |
+| [[librational-cooling-nanoparticle]] | Levitated nanoparticle libration cooled to $n=0.04$; purity 92% at room temperature |
+| [[under-the-barrier-electron-dynamics]] | Strong-field tunneling: recollision while still under the barrier; Xe/Kr spectra |
+| [[randomized-measurement-metrology]] | Theory plus one simulation; factor of 4 for pure states; fails for some mixed states; proofs not checked |
 
 ### Concepts
 | Page | Summary |
@@ -88,6 +91,7 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[quantum-jamming]] | Silent nonlocal correlation rewrite |
 | [[certified-randomness-amplification]] | Bell → certified private randomness |
 | [[shor-algorithm-budget]] | Neutral-atom + qLDPC Shor resources |
+| [[elementary-quantum-computing-talk]] | Primer: qubits, interference, Shor; not a record of the ACM talk |
 | [[w-state-entangled-measurement]] | Photonic W-state entangled measurement |
 | [[noise-driven-qubit-entanglement]] | Distant qubits entangle via correlated noise |
 | [[dissipative-cavity-entanglement]] | Engineered cavity decay → dark many-body entanglement |
@@ -103,6 +107,10 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[feynman-path-integral-single-photons]] | Direct lab test of Feynman’s two path-integral postulates |
 | [[levitated-oscillator-stationary-entanglement]] | Room-temp levitated bead; stationary motion–light entanglement, thin margin |
 | [[lieb-robinson-1d-continuum-fermions]] | 1D continuum fermions: state-weighted light cone, exponentially bent; free front is linear |
+| [[atomic-wave-function-entangled-fields]] | Primer: atom as entangled Fock-space fields; LQG and holography stay proposals |
+| [[non-equilibrium-topological-order]] | Floquet Kitaev on a processor: chiral Majorana edges and $e\leftrightarrow m$ transmutation |
+| [[renyi-entropy-cft-universality]] | Universal Rényi entropy in CFTs; form is universal, constant $f$ is not |
+| [[bell-violation-unentangled-photons]] | Four-photon interference is solid; the Bell violation is disputed, not established |
 
 ### Concepts
 | Page | Summary |
@@ -136,6 +144,9 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[gravastar-dust-collapse]] | Pure-GR dynamical gravastar birth |
 | [[entropy-maximization-bh-mergers]] | Entropy peak predicts remnant spin |
 | [[horizon-direct-wave-gw250114]] | Direct wave reads horizon Ω_H, κ |
+| [[gw250114-area-law]] | Area law at 4.4σ main / ≥3.4σ every cut; ~60% rise is Claude's arithmetic; overtone Kerr match ~30%; separate from direct-wave page |
+| [[exploding-primordial-black-hole]] | Toy model with assumed dark charge; over 90% in 10 years is a best case, not a forecast; no explosion seen |
+| [[electrodynamic-spacetime-collisions]] | Exact rewriting of GR, no new prediction; fields depend on chosen frames; no real charge; holes do not repel |
 | [[s301-sgra-spin-sensitive-star]] | GRAVITY+ S301 (*Nature* 2026); spin still a forecast |
 | [[looking-inside-a-quantum-black-hole]] | Ringdown overtones profile the BH center |
 | [[geodesic-tessellation-schwarzschild-holography]] | Geodesic spray measures area; entropy by calibration |
@@ -172,6 +183,9 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[hawking-page-weak-coupling]] | $\mathcal{N}=4$ quartic coefficient negative; Hawking–Page starts first order at weak coupling |
 | [[algebraic-quantization-gravity-null-cone]] | Null-cone diamonds recover $A/4$ and $106/45$; finite states are conditional |
 | [[swingle-large-n-mera-holography]] | Large-N scrambled MERA: entropy bound becomes discrete Ryu–Takayanagi; MERA-as-AdS still contested |
+| [[gwtc-4-catalog]] | GWTC-4.0: 128 new O4a candidates, 218 events total; two SNR $>30$ binary black holes |
+| [[spin-foams-matter-coupling]] | Primer: spin foams and LQG as unconfirmed proposals; bounce and white holes stay hopes |
+| [[string-theory-points-to-vibrations]] | Primer: strings, graviton mode, extra dimensions; no experimental confirmation |
 
 ### Concepts
 | Page | Summary |
@@ -192,7 +206,7 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[gravastars]] | de Sitter core BH mimickers |
 | [[black-hole-thermodynamics]] | Area entropy; third law; merger heuristics |
 | [[induced-gravitational-waves]] | Second-order cosmological tensors |
-| [[loop-quantum-cosmology]] | Bounce cosmologies |
+| [[loop-quantum-cosmology]] | Simplified-model bounce proposals; not a full-theory result |
 
 ---
 
@@ -264,6 +278,12 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[lvk-o4a-cosmological-gwb]] | One O1–O4a null, eight early-universe templates; loud corners only |
 | [[qcd-axion-strong-cp-tutorial]] | Tutorial: strong CP → Peccei–Quinn → misalignment DM and the three photon searches; not a detection |
 | [[leda-4014647-rogue-one]] | NGC 1052 trail dwarf is dark-matter-rich; not trail-born; progenitor vs interloper open |
+| [[inflation-modes-and-horizons]] | Primer: horizon exit freezes $\phi$ and $\zeta$; inflation supported, not proven; GWs unseen |
+| [[cosmic-microwave-background-primer]] | Primer: recombination snapshot, 2.725 K, $10^{-5}$ ripples; SPT $H_0$ 66.66 |
+| [[isolated-early-type-dwarf-galaxy]] | Quiescent dwarf ~1 Mpc from NGC 524; group quench plus possible runaway |
+| [[hubble-constant-hst-jwst-riess]] | JWST Cepheids match HST to ~0.03 mag; full HST $H_0=73.2\pm0.9$ |
+| [[odin-lyman-alpha-emitter-clustering]] | ODIN: ~14k LAEs; bias rises with $z$; occupation 3–7% |
+| [[solar-system-dark-energy-dark-matter-tests]] | ArXiv-based local-test strategy; chameleon example fails screened-Earth and range-theorem checks |
 
 ### Concepts
 | Page | Summary |
@@ -308,7 +328,10 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[magic-angle-tbg-insulator-superconductivity]] | ~1.1° TBG: half-filling insulators and hole-side SC to ~1.7 K; Mott/pairing labels contested |
 | [[anyon-trions-twisted-mote2]] | Optical anyon–trions fingerprint e/3, e/5 |
 | [[quantum-metric-spin-momentum-locking]] | Rashba locking → quantum metric in LAO/STO |
+| [[quantum-metric-tensor-black-phosphorus]] | Black-phosphorus metric map; supplement unread; three components from two slopes |
 | [[magnetic-heliknoton-electric-write]] | Current-written 3D heliknotons in FeGe |
+| [[singular-fractional-skyrmions]] | Charge about one half, not exactly; decay time ~0.5 s; some still seen at 2 s; QI uses are suggestions only |
+| [[algebraic-non-hermitian-skin-effect]] | Theory and simulation, no experiment; reciprocity guarantees the power law but is not required; proofs not checked |
 | [[particle-anti-spin-ice]] | Pentaheptite charge plateau; square crystal is simulation only |
 | [[ito-nanocrystal-fieldoscopy]] | ITO sub-cycle SWIR switch |
 | [[nonlinear-circular-dichroism-berry-curvature]] | Below-gap pump twists SHG; qualitative Berry-curvature handle |
@@ -345,6 +368,11 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[optical-time-refraction-reflection]] | ~8 fs ENZ switch: time refraction plus a reported time-reflected wave; preprint ingest |
 | [[euv-ldw-silicon-craters]] | SACLA 13.5 nm single shots drill repeatable Si craters; MD depths miss by 2.5–3× |
 | [[bilayer-mos2-2p-interlayer-exciton]] | Gated bilayer MoS₂: interlayer 2p from g-factor sign flip; preprint; anticrossing weaker |
+| [[excitons-phonons-virtual-particles]] | Primer: phonons, excitons, virtual particles; acoustic phonons are Goldstone modes |
+| [[orbital-vs-spin-angular-momentum]] | Primer: plane wave has linear momentum; SAM is polarization; OAM needs a twist |
+| [[nanocavity-exciton-polaritons]] | Nanocavity polariton switch ~4 fJ; classical crowd; 4 K; slow brightness recovery |
+| [[quantum-critical-flow-graphene]] | Dirac-fluid graphene: $\sigma_Q\approx(4\pm1)e^2/h$; WF violation $>200$ |
+| [[binary-fluid-of-light]] | Binary fluid of light: spin and density modes; saturation crosses the branches |
 
 ### Concepts
 | Page | Summary |
@@ -389,6 +417,7 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[lhcb-b0-mumu-run3]] | $B^0\to\mu^+\mu^-$ at 3.0σ; rates match the Standard Model |
 | [[gluon-production-cgc-bcfw]] | Off-shell recursion re-derives the known dilute–dense amplitude |
 | [[atlas-qcd-instanton-search]] | 3.5σ soft excess in low-pileup data; shape only; flavor tag unused |
+| [[running-couplings]] | Primer: QED stronger at short distance; QCD weaker; SM couplings do not quite meet |
 
 ### Concepts
 | Page | Summary |
@@ -464,6 +493,7 @@ Graduated from Islands (2026-08-29): paper list for engines / CR / multimessenge
 | [[grb-220706a-month-long-engine]] | GRB 220706A X-ray flares to ~27 rest-frame days; SN claim is dust-fragile |
 | [[hypersoft-x-ray-sources]] | 84 Chandra sources below 0.3 keV; luminosity is a temperature assumption |
 | [[cas-a-jwst-dust-clumps]] | One grain per Cas A clump; widespread silica favors a shell merger, qualitatively |
+| [[jwst-sagittarius-b2]] | JWST Sgr B2: hidden massive stars, escaping radiation, no widespread YSOs; preprint |
 
 ---
 
@@ -548,6 +578,7 @@ True one-offs that fail the graduation bar (≥2–3 related papers + clear sect
 | [[life2-telescope-array-biosignatures]] | Life 2.0: ~900×1 m array for ppm transit biosignatures (concept) |
 | [[hwo-high-resolution-imager]] | HWO HRI: two mirrors then a split; 9.35 mas pixel and radiator story fail a number check |
 | [[tesla-thermoformed-tactile-sensor]] | Tesla US 2026/0310299 A1: two orders for curved robot-skin grids; no device data |
+| [[rubin-optics-jwst-cryocoolers]] | Primer: Rubin TMA survey optics; JWST MIRI three-stage PTC plus J-T cooler |
 
 ### Geodesy / solid Earth
 
@@ -607,6 +638,16 @@ One-paper shelf (2026-12-22). Diffusion sensing theory: the optimal perfect moni
 | --- | --- |
 | [[perfect-monitor-surface-sensing]] | Optimal monitor weights are conductor charge; sphere variance 5/6 (level) and 7/10 (slope); monitor is 2× an absorber |
 
+### Electrical engineering / power
+
+Three-primer shelf (2026-12-25). How electric power is generated, delivered, and used on rails. Legacy AI chats, corrected. Not a wiring guide. Graduation proposed, not applied.
+
+| Page | Summary |
+| --- | --- |
+| [[ac-circuits-from-qft-view]] | Primer: hot/neutral/ground loop; treat neutral as live; household fields are classical |
+| [[generators-and-magnetism]] | Primer: Faraday induction; station generators ~10–25 kV; virtual photons do not push |
+| [[streetcar-and-high-speed-rail-power]] | Primer: DC tram loop and 25 kV Shinkansen; rails and overhead are not safe to touch |
+
 ---
 
 ## Inbox / provenance status
@@ -634,5 +675,9 @@ One-paper shelf (2026-12-22). Diffusion sensing theory: the optimal perfect moni
 | Ingest 2026-12-22 batch 2 | 5 new (EUV Si craters, perfect-monitor sensing, MoS₂ 2p, MG B2016 dual AGN, LEDA 4014647); catalog 308; 2 pending |
 | Ingest 2026-12-22 batch 3 | 2 new (magic-angle TBG; mechanistic indicators of LLM understanding); catalog 310; queue empty |
 | Full lint 2026-12-22 | Catalog 310 / 62 / 18; MG B2016 one-liner keeps the dual-engine reading at about 3σ |
+| Ingest 2026-12-25 batch 1 | 5 new primers (AC circuits, generators, rail power, inflation, QC talk); catalog 315; 20 pending |
+| Ingest 2026-12-25 remainder | 20 new papers and primers; catalog 335; queue empty |
+| Full lint 2026-12-25 | Catalog 335 / 62 / 18; LQC bounce kept as a simplified-model proposal |
+| Ingest 2026-12-26 | 3 new (disputed Bell claim, black-phosphorus metric map, Solar-System DE/DM tests); catalog 338; queue empty |
 
 Activity log: [[log]] (`wiki/log.md`).

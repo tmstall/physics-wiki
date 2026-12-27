@@ -35,6 +35,7 @@ AdS is a box with walls you can put a dual theory on. de Sitter is an expanding 
 
 - Codes: [[qg-deep-dive-3-holographic-codes]]
 - MERA geometry, including the competing de Sitter reading: [[swingle-large-n-mera-holography]]
+- Spin-foam primer, a rival discrete program written as a proposal: [[spin-foams-matter-coupling]]
 - Λ structure: [[topological-cosmological-constant]]
 - Emergent gravity / DE: [[universe-gas-pedal-leaky]], [[desi-evolving-dark-energy]]
 

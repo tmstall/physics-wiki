@@ -45,6 +45,7 @@ Lyman-alpha is the traceroute of the holes, with a catch: it is made by ionizing
 - A different early-universe light-element census: [[lbt-yp-primordial-helium]]
 - Intensity mapping sees unresolved hydrogen, not an individual leak: [[hi-intensity-mapping-meerkat]]
 - Synthesis: [[cosmology-expansion-history-and-structure]], [[high-energy-astrophysics-multimessenger]] (ionization bookkeeping)
+- ODIN clustering of Lyman-alpha emitters at $z = 2.4$–$4.5$: [[odin-lyman-alpha-emitter-clustering]]
 
 ## Open questions
 
