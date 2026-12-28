@@ -1,7 +1,7 @@
 # READY_QUEUE
 
-staged_at: 2026-11-28
-notes: Staged by automation ingest-wiki.ps1 (2026-11-28). Build/Grok consumes pending rows.
+staged_at: 2026-12-26
+notes: 6 repaired NotebookLM imports staged by Claude (2026-12-26) after Mack approved them, direct to raw/analyses from NotebookLM_Wiki_Staging; all use the `legacy-notebooklm-import` card. Build/Grok consumes pending rows.
 
 | status | filename | staged_at | notes |
 | --- | --- | --- | --- |
@@ -140,3 +140,49 @@ notes: Staged by automation ingest-wiki.ps1 (2026-11-28). Build/Grok consumes pe
 | done | 2026-11-25_doi-10.1051-0004-6361-202662243_euclid-quasar-z8-j1504.md | 2026-11-28 | [[euclid-quasar-z8-j1504]] |
 | done | 2026-11-27_arxiv-2611.22092_atlas-qcd-instanton-search-low-mass-isotropic.md | 2026-11-28 | [[atlas-qcd-instanton-search]]; re-sourced 2026-11-28 with DD-1 appendix |
 | done | 2026-11-28_doi-10.3847-2041-8213-aea901_cas-a-jwst-dust-clumps-shell-merger.md | 2026-11-28 | [[cas-a-jwst-dust-clumps]] |
+| done | 2026-11-30_arxiv-1209.3304_swingle-large-n-mera-holographic-spacetimes.md | 2026-12-20 | [[swingle-large-n-mera-holography]]; DD-1 appendix folded |
+| done | 2026-12-02_deep-dive_dark-matter-axions.md | 2026-12-20 | [[qcd-axion-strong-cp-tutorial]]; tutorial, not a paper |
+| done | 2026-12-05_podcast_lex-fridman-506-kokotajlo-superintelligent-ai.md | 2026-12-20 | [[kokotajlo-superintelligent-ai-podcast]]; podcast, not a paper |
+| done | 2026-12-06_arxiv-2601.05566-2605.15632_part1of1_optical-time-refraction-and-reflection.md | 2026-12-20 | [[optical-time-refraction-reflection]] |
+| done | 2026-12-06_arxiv-2610.29957_hwo-high-resolution-imager-design.md | 2026-12-20 | [[hwo-high-resolution-imager]] |
+| done | 2026-12-06_doi-10.1038-s41598-026-74550-z_euv-ldw-silicon-craters.md | 2026-12-20 | [[euv-ldw-silicon-craters]]; lite analysis, supplement unread |
+| done | 2026-12-06_doi-10.1103-3f8l-5ykv_perfect-monitor-surface-sensing.md | 2026-12-20 | [[perfect-monitor-surface-sensing]]; Islands sensing theory |
+| done | 2026-12-09_doi-10.21203-rs.3.rs-6734783-v1_2p-interlayer-exciton-bilayer-mos2.md | 2026-12-20 | [[bilayer-mos2-2p-interlayer-exciton]]; unreviewed preprint |
+| done | 2026-12-10_doi-10.3847-1538-4357-aeaed4-2041-8213-aec41d_part1of1_mg-b2016-112-compact-dual-agn.md | 2026-12-20 | [[mg-b2016-compact-dual-agn]]; two papers, one wiki page |
+| done | 2026-12-11_doi-10.1093-mnras-stag1895_leda-4014647-rogue-one.md | 2026-12-20 | [[leda-4014647-rogue-one]] |
+| done | 2026-12-12_doi-10.1038-nature26154-nature26160_part1of1_magic-angle-tbg-insulator-superconductivity.md | 2026-12-20 | [[magic-angle-tbg-insulator-superconductivity]]; two papers, one wiki page; DD companions not in raw |
+| done | 2026-12-18_arxiv-2507.08017v5_mechanistic-indicators-understanding-llms.md | 2026-12-20 | [[mechanistic-indicators-llm-understanding]]; Islands ML; lite digest |
+| done | 2026-12-25_doi-10.1103-gc15-qsvf_nanocavity-exciton-polaritons.md | 2026-12-25 | [[nanocavity-exciton-polaritons]]; normal analysis; no legacy card |
+| done | g_2025-09-10_doi-10.1051-0004-6361-202556457_isolated-early-type-dwarf-galaxy.md | 2026-12-25 | [[isolated-early-type-dwarf-galaxy]]; legacy card pass |
+| done | g_2025-09-10_doi-10.3847-2041-8213-ae2c74_gwtc-4-catalog.md | 2026-12-25 | [[gwtc-4-catalog]]; legacy card pass |
+| done | g_2025-09-15_doi-10.1038-s41567-025-02972-z_quantum-critical-flow-graphene.md | 2026-12-25 | [[quantum-critical-flow-graphene]]; legacy card pass |
+| done | g_2025-09-15_doi-10.1038-s41567-025-02976-9_librational-cooling-nanoparticle.md | 2026-12-25 | [[librational-cooling-nanoparticle]]; legacy card pass |
+| done | g_2025-09-15_doi-10.1038-s41586-025-09456-3_non-equilibrium-topological-order.md | 2026-12-25 | [[non-equilibrium-topological-order]]; legacy card pass |
+| done | g_2025-09-15_doi-10.1103-PhysRevLett.134.213201_under-the-barrier-electron-dynamics.md | 2026-12-25 | [[under-the-barrier-electron-dynamics]]; legacy card pass |
+| done | g_2025-09-15_doi-10.1103-fsg7-bs7q_renyi-entropy-cft-universality.md | 2026-12-25 | [[renyi-entropy-cft-universality]]; legacy card pass |
+| done | g_2025-09-15_doi-10.1103-s58b-3mmx_binary-fluid-of-light.md | 2026-12-25 | [[binary-fluid-of-light]]; legacy card pass |
+| done | g_2025-09-15_doi-10.3847-1538-4357-ad8c21_hubble-constant-hst-jwst-riess.md | 2026-12-25 | [[hubble-constant-hst-jwst-riess]]; legacy card pass |
+| done | g_2025-10-11_doi-10.3847-2041-8213-adec82_odin-lyman-alpha-emitter-clustering.md | 2026-12-25 | [[odin-lyman-alpha-emitter-clustering]]; legacy card pass |
+| done | g_2025-10-11_doi-10.48550-arXiv.2509.11771_jwst-sagittarius-b2.md | 2026-12-25 | [[jwst-sagittarius-b2]]; legacy card pass |
+| done | 2025-07-31_primer_ac-circuits-from-qft-view.md | 2026-12-25 | [[ac-circuits-from-qft-view]]; primer; legacy card pass |
+| done | 2025-07-31_primer_generators-and-magnetism.md | 2026-12-25 | [[generators-and-magnetism]]; primer; legacy card pass |
+| done | 2025-07-31_primer_streetcar-and-high-speed-rail-power.md | 2026-12-25 | [[streetcar-and-high-speed-rail-power]]; primer; legacy card pass |
+| done | 2025-09-10_primer_inflation-modes-and-horizons.md | 2026-12-25 | [[inflation-modes-and-horizons]]; primer; legacy card pass |
+| done | 2025-09-15_primer_elementary-quantum-computing-talk.md | 2026-12-25 | [[elementary-quantum-computing-talk]]; primer; not a talk record; legacy card pass |
+| done | 2025-10-11_primer_cosmic-microwave-background.md | 2026-12-25 | [[cosmic-microwave-background-primer]]; primer; legacy card pass |
+| done | 2025-10-11_primer_rubin-optics-jwst-cryocoolers.md | 2026-12-25 | [[rubin-optics-jwst-cryocoolers]]; primer; legacy card pass |
+| done | 2026-04-13_primer_excitons-phonons-virtual-particles.md | 2026-12-25 | [[excitons-phonons-virtual-particles]]; primer; legacy card pass |
+| done | 2026-04-13_primer_orbital-vs-spin-angular-momentum.md | 2026-12-25 | [[orbital-vs-spin-angular-momentum]]; primer; legacy card pass |
+| done | 2026-04-13_primer_running-couplings.md | 2026-12-25 | [[running-couplings]]; primer; legacy card pass |
+| done | 2026-04-13_primer_spin-foams-matter-coupling.md | 2026-12-25 | [[spin-foams-matter-coupling]]; primer; proposal; legacy card pass |
+| done | 2026-04-13_primer_string-theory-points-to-vibrations.md | 2026-12-25 | [[string-theory-points-to-vibrations]]; primer; legacy card pass |
+| done | 2026-05-29_primer_atomic-wave-function-entangled-fields.md | 2026-12-25 | [[atomic-wave-function-entangled-fields]]; primer; proposal; legacy card pass |
+| done | 2026-12-26_doi-10.1103-cmwl-xnhz_solar-system-dark-energy-dark-matter-tests.md | 2026-12-26 | [[solar-system-dark-energy-dark-matter-tests]]; arXiv version; chameleon objections kept |
+| done | 2026-12-26_doi-10.1126-sciadv.adr1794_bell-violation-unentangled-photons.md | 2026-12-26 | [[bell-violation-unentangled-photons]]; interference solid; Bell violation disputed |
+| done | 2026-12-26_doi-10.1126-science.ado6049_quantum-metric-tensor-black-phosphorus.md | 2026-12-26 | [[quantum-metric-tensor-black-phosphorus]]; supplement not read; separate from [[quantum-metric-spin-momentum-locking]] |
+| done | g_2025-09-10_doi-10.1103-kw5g-d732_gw250114-area-law.md | 2026-12-26 | [[gw250114-area-law]]; legacy card pass; separate from [[horizon-direct-wave-gw250114]] |
+| done | g_2025-09-10_doi-10.1103-nwgd-g3zl_exploding-primordial-black-hole.md | 2026-12-26 | [[exploding-primordial-black-hole]]; legacy card pass; toy model; over 90% is a best case, not a forecast |
+| done | g_2025-09-15_doi-10.1038-s41567-025-02982-x_singular-fractional-skyrmions.md | 2026-12-26 | [[singular-fractional-skyrmions]]; legacy card pass; charge about one half; stable means long-lived |
+| done | g_2025-09-15_doi-10.1103-cwwd-bclc_algebraic-non-hermitian-skin-effect.md | 2026-12-26 | [[algebraic-non-hermitian-skin-effect]]; legacy card pass; theory and simulation; proofs not checked |
+| done | g_2025-09-15_doi-10.1103-s27y-gbrp_randomized-measurement-metrology.md | 2026-12-26 | [[randomized-measurement-metrology]]; legacy card pass; factor of 4 for pure states; fails for some mixed states |
+| done | g_2025-10-11_doi-10.1103-995s-wxl7_electrodynamic-spacetime-collisions.md | 2026-12-26 | [[electrodynamic-spacetime-collisions]]; legacy card pass; exact GR rewrite, no new prediction |
