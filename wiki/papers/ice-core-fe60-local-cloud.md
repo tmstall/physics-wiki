@@ -40,6 +40,7 @@ The Solar System is driving through a fog bank (the Local Interstellar Cloud) th
 - Key terms: $^{60}$Fe, Local Interstellar Cloud (LIC), accelerator mass spectrometry, EPICA ice core
 - Synthesis: [[high-energy-astrophysics-multimessenger]] (HEA & multi-messenger map)
 - Reverse-link: [[icecube-galactic-plane-neutrinos]]
+- Local disk dust map and superbubble census, a different ISM view: [[milky-way-superbubbles-radcliffe-wave]]
 
 ## Source
 

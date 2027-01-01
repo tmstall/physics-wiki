@@ -1,6 +1,6 @@
 ---
 tags: [synthesis, ultrafast-optics, nanophotonics, solid-state, quantum-emitters, fieldoscopy]
-last_updated: 2026-12-22
+last_updated: 2026-12-31
 status: synthesis
 related_papers: [ito-nanocrystal-fieldoscopy, optical-time-refraction-reflection, attosecond-stm-lightwave, hot-electron-coherent-phonons-ptcu, snv-super-coherent-excitation, siv-hydrostatic-strain-symmetry, tise2-core-level-cdw-excitons, photon-number-optical-analogy-control, evanescent-wave-transverse-spin, topo-chirality-structured-light, freeze-fiber-brillouin, bessy-tes-soft-xray-spectrometer, erte3-competing-cdw-time-domain, mmwave-optical-microcomb, correlated-electrons-xray-hhg, mirror-that-lies-diffractive-concealment, 25gpps-diffractive-microscope, recycling-idler-quantum-superresolution, desktop-ct-electron-clouds, woven-ferroelectric-domains-optical, narrowband-tunable-euv-soft-xray-harmonics, nonlinear-circular-dichroism-berry-curvature, xuv-stimulated-raman-phase-control-helium, nv-charge-equilibration-tunneling, euv-ldw-silicon-craters]
 ---
@@ -36,7 +36,7 @@ This synthesis is **probe/control hardware at light’s own timescale**. Enginee
 | Correlated HHG (He DER) | Soft-X-ray plateau beyond $3.2\,U_p$ | [[correlated-electrons-xray-hhg]] | Atomic strong-field / attosecond source physics |
 | Evanescent / structured light | Transverse Belinfante spin; PT charge | [[evanescent-wave-transverse-spin]], [[topo-chirality-structured-light]] | — |
 | Fiber Brillouin freeze | Gain boost via phase change | [[freeze-fiber-brillouin]] | Dual: AMO infra |
-| Photon-number ↔ beam axis | Fock control analogy | [[photon-number-optical-analogy-control]] | Dual: AMO |
+| Photon-number ↔ beam axis | Fock-space lenses; 150 photons measured, 10,000 simulated | [[photon-number-optical-analogy-control]] | Dual: AMO |
 
 **Intuition:** AMO synthesis designs a Hamiltonian so the *target state* is the sink. This page designs the **oscilloscope and the actuator** so the material’s own sub-cycle response becomes readable and writable.
 
@@ -57,7 +57,7 @@ This synthesis is **probe/control hardware at light’s own timescale**. Enginee
 
 [[optical-time-refraction-reflection]]: a cadmium-oxide ENZ film is switched from glass-like to metal-like in about 8 fs, faster than one cycle of a 4 µm probe. The forward wave changes color; a backward, blue-shifted wave of about $1.7\times 10^{-7}$ of the probe is reported only while the index is changing. Combined preprint analysis (arXiv:2601.05566 and arXiv:2605.15632). Paper A later appeared in *Science*; this ingest is of the preprints. Opposite-helicity control is missing in the preprint. Not a fieldoscopy measurement: the lever is the same ENZ cliff, the readout is a color and direction change.
 
-**Intuition:** A space boundary keeps color and changes wavelength. A time boundary keeps wavelength and changes color. ENZ is the cliff that lets a modest free-electron burst make that switch inside one cycle.
+**Intuition:** A space boundary keeps color and changes wavelength. A time boundary keeps wavelength and changes color. ENZ is the cliff that lets a modest free-electron burst make that switch inside one cycle. The simple index-ratio frequency rule fails here because the film is dispersive; a flash-ionization stiffness rule puts the new color near 3.4 µm, inside the reported filter.
 
 ### A2 — Attosecond lightwave STM
 
@@ -99,7 +99,7 @@ This synthesis is **probe/control hardware at light’s own timescale**. Enginee
 - Evanescent waves carry **transverse Belinfante spin** ([[evanescent-wave-transverse-spin]]).
 - Pancharatnam topological charge dials free-space optical Hall / concentric polarization rings ([[topo-chirality-structured-light]]).
 - Freezing a CS₂-filled fiber segment multiplies Brillouin gain ([[freeze-fiber-brillouin]]) — photonic infrastructure also cited from AMO.
-- Photon-number ↔ optical beam-axis analogy ([[photon-number-optical-analogy-control]]) — control vocabulary shared with AMO state sculpting.
+- Photon-number ↔ optical beam-axis analogy ([[photon-number-optical-analogy-control]]) — one lens measured at 150 photons; stacked-lens gains at 10,000 photons remain a lossless simulation. Control vocabulary shared with AMO state sculpting.
 
 **C-thread status:** These are **light’s own degrees of freedom** (spin, topology, guided gain), used as tools for matter or for quantum optics. Keep AMO as the home for “attractor state engineering” when the headline is entanglement or cats.
 

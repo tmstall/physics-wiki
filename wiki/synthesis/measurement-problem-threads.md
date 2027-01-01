@@ -1,6 +1,6 @@
 ---
 tags: [synthesis, quantum-foundations, measurement-problem, decoherence]
-last_updated: 2026-12-26
+last_updated: 2026-12-31
 status: synthesis
 related_papers: [collapse-models-clock-precision, problem-of-time-cold-atoms, time-goes-quantum, quantum-proper-time-ion-clocks, negative-weak-valued-excitation-times, quantum-jamming, certified-randomness-amplification, w-state-entangled-measurement, noise-driven-qubit-entanglement, dissipative-cavity-entanglement, color-space-geometry, feynman-path-integral-single-photons, atomic-scale-double-slit-si, bell-violation-unentangled-photons]
 source_notes: "claude_export/extracted-analyses/2026-07-28_measurement-problem-threads-1-7_19ad1981.md (Threads 1–7 study series; not a single paper)"

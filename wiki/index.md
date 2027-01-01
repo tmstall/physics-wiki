@@ -1,8 +1,8 @@
 # Physics Wiki — Index
 
-Master catalog. Updated **2026-12-26** — ingest: electrodynamic spacetime collisions. Catalog 343 → 344. Queue empty. Updated **2026-12-26** — ingest: five repaired NotebookLM imports (GW250114 area law, exploding PBH toy model, fractional skyrmions, algebraic skin effect, randomized-measurement metrology). Catalog 338 → 343. Updated **2026-12-26** — ingest: Bell interference with a disputed violation; black-phosphorus quantum-metric map; Solar-System dark-energy and dark-matter tests. Catalog 335 → 338. Updated **2026-12-25** — ingest remainder: 20 papers and primers (CMB, Rubin/JWST cooler, excitons, OAM, running couplings, spin foams, strings, entangled atom, nanocavity polaritons, dwarf runaway, GWTC-4, graphene Dirac fluid, librational cooling, Floquet Kitaev, under-barrier tunneling, Rényi CFT, fluid of light, Riess JWST $H_0$, ODIN LAEs, Sgr B2). Catalog 315 → 335. Batch 1: AC-circuit primer, generators primer, streetcar/rail primer, inflation primer, quantum-computing talk primer. Catalog 310 → 315. Updated **2026-12-22** — ingest batch 3: magic-angle TBG insulator and superconductivity; mechanistic indicators of LLM understanding. Catalog 308 → 310. Batch 2: EUV silicon craters, perfect-monitor sensing, bilayer MoS₂ 2p exciton, MG B2016+112 compact dual AGN, LEDA 4014647. Catalog 303 → 308. Batch 1: Swingle large-N MERA, QCD axion tutorial, Kokotajlo podcast, optical time refraction/reflection, HWO high-resolution imager. Catalog 298 → 303. Updated **2026-11-28** — ten new papers: lunar-tide degeneracy, 1D continuum Lieb–Robinson, water core-hole breakup, NV charge tunneling, spinless modular bootstrap, weak-coupling Hawking–Page, null-cone gravity (finiteness conditional), Euclid J1504, ATLAS instanton excess, Cas A clump dust.
+Master catalog. Updated **2026-12-31** — ingest remainder: de Sitter M-theory vacuum; Milky Way superbubbles and the Radcliffe Wave; primordial magnetic fields and the Hubble tension; Fock-space lenses page rewritten; Bell DD-1 folded. Catalog 344 → 347. Updated **2026-12-31** — ingest batch 1: five deep-dive companions folded into existing pages (Swingle MERA DD-2, optical time refraction DD-1, MG B2016 DD-1, magic-angle TBG DD-1 and DD-2). Catalog stays 344. Updated **2026-12-26** — ingest: electrodynamic spacetime collisions. Catalog 343 → 344. Queue empty. Updated **2026-12-26** — ingest: five repaired NotebookLM imports (GW250114 area law, exploding PBH toy model, fractional skyrmions, algebraic skin effect, randomized-measurement metrology). Catalog 338 → 343. Updated **2026-12-26** — ingest: Bell interference with a disputed violation; black-phosphorus quantum-metric map; Solar-System dark-energy and dark-matter tests. Catalog 335 → 338. Updated **2026-12-25** — ingest remainder: 20 papers and primers (CMB, Rubin/JWST cooler, excitons, OAM, running couplings, spin foams, strings, entangled atom, nanocavity polaritons, dwarf runaway, GWTC-4, graphene Dirac fluid, librational cooling, Floquet Kitaev, under-barrier tunneling, Rényi CFT, fluid of light, Riess JWST $H_0$, ODIN LAEs, Sgr B2). Catalog 315 → 335. Batch 1: AC-circuit primer, generators primer, streetcar/rail primer, inflation primer, quantum-computing talk primer. Catalog 310 → 315. Updated **2026-12-22** — ingest batch 3: magic-angle TBG insulator and superconductivity; mechanistic indicators of LLM understanding. Catalog 308 → 310. Batch 2: EUV silicon craters, perfect-monitor sensing, bilayer MoS₂ 2p exciton, MG B2016+112 compact dual AGN, LEDA 4014647. Catalog 303 → 308. Batch 1: Swingle large-N MERA, QCD axion tutorial, Kokotajlo podcast, optical time refraction/reflection, HWO high-resolution imager. Catalog 298 → 303. Updated **2026-11-28** — ten new papers: lunar-tide degeneracy, 1D continuum Lieb–Robinson, water core-hole breakup, NV charge tunneling, spinless modular bootstrap, weak-coupling Hawking–Page, null-cone gravity (finiteness conditional), Euclid J1504, ATLAS instanton excess, Cas A clump dust.
 
-**Papers:** 344 · **Concepts:** 62 · **Synthesis:** 18 (+ companion [[measurement-threads-1-7-refresher]])  
+**Papers:** 347 · **Concepts:** 62 · **Synthesis:** 18 (+ companion [[measurement-threads-1-7-refresher]])  
 **Scope:** physics-first + **multi-agent / collective AI** (same vault; see `AGENTS.md`)
 
 ---
@@ -186,6 +186,7 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[gwtc-4-catalog]] | GWTC-4.0: 128 new O4a candidates, 218 events total; two SNR $>30$ binary black holes |
 | [[spin-foams-matter-coupling]] | Primer: spin foams and LQG as unconfirmed proposals; bounce and white holes stay hopes |
 | [[string-theory-points-to-vibrations]] | Primer: strings, graviton mode, extra dimensions; no experimental confirmation |
+| [[frontier-de-sitter-m-theory]] | Explicit M-theory de Sitter vacuum; Λ ~7×10⁻³⁵, not ours; OM5 cores assumed; unreviewed |
 
 ### Concepts
 | Page | Summary |
@@ -284,6 +285,8 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[hubble-constant-hst-jwst-riess]] | JWST Cepheids match HST to ~0.03 mag; full HST $H_0=73.2\pm0.9$ |
 | [[odin-lyman-alpha-emitter-clustering]] | ODIN: ~14k LAEs; bias rises with $z$; occupation 3–7% |
 | [[solar-system-dark-energy-dark-matter-tests]] | ArXiv-based local-test strategy; chameleon example fails screened-Earth and range-theorem checks |
+| [[milky-way-superbubbles-radcliffe-wave]] | Gaia–LAMOST dust map; preprint 33 bubbles, Nature 30; Radcliffe Wave reading contested |
+| [[primordial-magnetic-fields-hubble-tension]] | Weak primordial fields may shorten the cosmic ruler; ~3σ hint depends on SH0ES; H0 ~70, not 73 |
 
 ### Concepts
 | Page | Summary |
@@ -346,7 +349,7 @@ Companion (not a separate topical hub): [[measurement-threads-1-7-refresher]] �
 | [[correlated-electrons-xray-hhg]] | Correlated-electron X-ray HHG beyond single-active-electron cutoff |
 | [[particle-view-nn-wavefunction]] | Neural many-body WF as interacting quasiparticles (PDVMS) |
 | [[bessy-tes-soft-xray-spectrometer]] | BESSY II TES soft x-ray XES/RIXS (monolayers / dilute) |
-| [[photon-number-optical-analogy-control]] | Photon number as optical beam axis |
+| [[photon-number-optical-analogy-control]] | Fock-space lenses: 150 photons measured at 17%; 10,000 is a lossless simulation |
 | [[sunlight-spdc-ghost-imaging]] | Sunlight SPDC ghost imaging |
 | [[recycling-idler-quantum-superresolution]] | Multi-pass idler → ~4× biphoton microscope resolution |
 | [[woven-ferroelectric-domains-optical]] | KTN:Li woven domains; 514 nm optical unravel |
@@ -679,5 +682,6 @@ Three-primer shelf (2026-12-25). How electric power is generated, delivered, and
 | Ingest 2026-12-25 remainder | 20 new papers and primers; catalog 335; queue empty |
 | Full lint 2026-12-25 | Catalog 335 / 62 / 18; LQC bounce kept as a simplified-model proposal |
 | Ingest 2026-12-26 | 3 new (disputed Bell claim, black-phosphorus metric map, Solar-System DE/DM tests); catalog 338; queue empty |
+| Ingest 2026-12-31 batch 1 | 5 deep-dive companions folded; no new paper pages; catalog 344; 9 pending |
 
 Activity log: [[log]] (`wiki/log.md`).

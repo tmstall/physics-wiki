@@ -41,6 +41,7 @@ At 10–20 K, gas sticks to smoke-sized dust grains and freezes — ice mantles 
 - Local interstellar cloud via ice-core $^{60}$Fe: [[ice-core-fe60-local-cloud]]
 - Buried ULIRG hydrocarbon factory (grain/PAH processing): [[jwst-ulirg-hydrocarbons]]
 - Synthesis: [[high-energy-astrophysics-multimessenger]] (HEA & multi-messenger map)
+- Gaia–LAMOST dust map of the local disk, a different ISM tracer: [[milky-way-superbubbles-radcliffe-wave]]
 
 ## Open questions
 

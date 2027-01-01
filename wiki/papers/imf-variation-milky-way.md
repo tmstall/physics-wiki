@@ -38,6 +38,7 @@ Extragalactic mass and SFR pipelines assume one universal IMF recipe. Only the n
 - Early chemical fossils: [[ultra-metal-poor-stars]], [[loki-early-accreted-vmp]], [[ancient-immigrant-lmc-star]]
 - Galaxy formation context: [[cosmos-web-cosmic-web]], [[cosmic-web]]
 - Concepts: [[ultra-metal-poor-stars]], [[galactic-accretion]]
+- Gaia distances used for a local dust map and superbubble census: [[milky-way-superbubbles-radcliffe-wave]]
 
 ## Source
 

@@ -1,6 +1,6 @@
 ---
 tags: [synthesis, condensed-matter, topology, fractionalization, moire, quantum-geometry]
-last_updated: 2026-12-26
+last_updated: 2026-12-31
 status: synthesis
 related_papers: [anyon-trions-twisted-mote2, 1d-anyons-momentum-tails, fractional-fermi-sea-1d-bosons, supermoire-trilayer-graphene-sc, quantum-metric-spin-momentum-locking, quantum-metric-tensor-black-phosphorus, brown-zak-nonlinear-transport, magnetic-heliknoton-electric-write, singular-fractional-skyrmions, algebraic-non-hermitian-skin-effect, nonabelian-photonic-braiding, nickelate-nodeless-gap-arpes, three-body-quantum-company, snte-light-topological-inversion, photonic-supersolid, spin-flip-flop-saf, bata2s5-field-induced-sc, quantum-metallurgy-cdw, tise2-core-level-cdw-excitons, erte3-competing-cdw-time-domain, woven-ferroelectric-domains-optical, coexisting-spin-vibrational-orbital-excitations, nonlinear-circular-dichroism-berry-curvature, particle-anti-spin-ice, bilayer-mos2-2p-interlayer-exciton, magic-angle-tbg-insulator-superconductivity]
 ---
@@ -78,7 +78,7 @@ This synthesis is **condensed-matter / AMO topology**. Quantum-time metrology li
 
 ### B0 — Magic-angle bilayer as the founding flat-band platform
 
-[[magic-angle-tbg-insulator-superconductivity]]: two graphene sheets twisted near 1.1° flatten the lowest bands. Half filling produces interaction-driven insulators; hole-side doping produces superconductivity up to about 1.7 K. The phenomena are widely reproduced. The Mott label and the pairing mechanism remain contested. This is the 2018 platform that later supermoiré and TMD moiré pages assume.
+[[magic-angle-tbg-insulator-superconductivity]]: two graphene sheets twisted near 1.1° flatten the lowest bands. Half filling produces interaction-driven insulators; hole-side doping produces superconductivity up to about 1.7 K. The phenomena are widely reproduced. The Mott label and the pairing mechanism remain contested: later flavour cascades and screening experiments weakened the textbook Mott reading, and 2025 stiffness measurements implicate quantum geometry without settling the pairing. This is the 2018 platform that later supermoiré and TMD moiré pages assume.
 
 ### B1 — Supermoiré as hierarchical cache
 

@@ -1,9 +1,9 @@
 ---
 tags: [papers, agn, dual-agn, gravitational-lensing, x-ray, high-redshift]
-last_updated: 2026-12-22
+last_updated: 2026-12-31
 status: analysis-ingest
 related_papers: [dual-agn-green-pea, high-z-quasar-pair-merger, muse-desi-lens-confirmation, mrk501-double-jet-smbbh]
-source_analysis: "raw/analyses/2026-12-10_doi-10.3847-1538-4357-aeaed4-2041-8213-aec41d_part1of1_mg-b2016-112-compact-dual-agn.md"
+source_analysis: "raw/analyses/2026-12-10_doi-10.3847-1538-4357-aeaed4-2041-8213-aec41d_part1of1_mg-b2016-112-compact-dual-agn.md; raw/analyses/2026-12-10_doi-10.3847-1538-4357-aeaed4-2041-8213-aec41d_part1of1_mg-b2016-112-compact-dual-agn_DD-1_2026-12-10.md"
 ---
 
 # Compact Dual AGN in the Lensed Radio Source MG B2016+112
@@ -21,7 +21,11 @@ source_analysis: "raw/analyses/2026-12-10_doi-10.3847-1538-4357-aeaed4-2041-8213
 
 ## Physical intuition
 
-A lens near a fold is a zoom lens with a spatially varying magnification. A few parsecs of source get smeared across a large patch of sky, so a jet knot can look as bright as a nucleus. Positions cannot settle the question. Absorption can: a nucleus sits behind a torus that eats soft X-rays; a knot sits in thin host gas and should not.
+A lens near a fold is a zoom lens with a spatially varying magnification. Picture the sky we see as a sheet laid over the true sky. A strong lens cannot keep that sheet flat: it runs forward, creases, runs back, and creases again. The **caustic** is the line on the true sky under a crease. The crease itself, on the sky we see, is the **critical curve**. At the crease the sheet stands nearly on edge, so a small source is covered by a large patch of sheet. “The mapping is nearly flat” means you can move a long way across the image and barely move in the source. Lensing keeps surface brightness, so a source that looks 350 times larger also looks 350 times brighter.
+
+Source 1 sits just inside the fold. Its two crease images have merged into the smeared patch called image C, enlarged about 350 times on average. Source 2 sits just outside, 175 pc away, on the other side of the caustic. The galaxy lens still doubles it, but neither copy is near a crease, so A and B are enlarged only about twice. That is why the two sources look completely different, and why a jet knot that crossed the caustic could pass for a second nucleus.
+
+Positions cannot settle the question. Absorption can: a nucleus sits behind a torus that eats soft X-rays; a knot sits in thin host gas and should not. A radio-loud hole fires two narrow beams. Knots are shocks along those beams, tens to thousands of parsecs out, outside the dusty torus that wraps the hole within about 10 pc. A knot’s X-rays should cross little more than our Galaxy’s gas, about $10^{21}$ atoms per square centimetre. A buried nucleus has to cross $10^{22}$ to $10^{24}$. Paper X measures at least $4 \times 10^{22}$ at $3\sigma$ for source 1, about 30 times the knot expectation.
 
 The lens is also a control experiment. Images A and B are two copies of the same source, so any line ratio must match. Image C’s departure from that match is the optical evidence for a second engine.
 
@@ -34,6 +38,8 @@ The masses are a different claim. Single-epoch virial masses need the *intrinsic
 - Merger gas could absorb a jet knot too. Shared central gas in a gas-rich merger can reach about 10²³ atoms per square centimetre on 100-parsec scales. Other clues still favour two nuclei: the 2019 flat-spectrum radio cores, their perpendicular motions, and the line ratio. Neither paper discusses the shared-absorber alternative.
 - Source 2’s X-ray luminosity used in Paper M looks about ten times too low relative to Paper X, which undercuts the stated optical–X-ray consistency check. The direction is robust; the exact factor is an estimate.
 - 3σ spectral evidence that agrees with prior radio and 2021 X-ray positions is strong evidence, not proof.
+- DD-1: the 350-times figure is an average over a patch where magnification changes rapidly. The caustic picture treats the crease as a sharp line; real sources have size.
+- Unverified analyst inference: a source inside the fold should also have ordinary, modestly magnified copies besides the merged pair in C. The analysis does not say where source 1’s other copies are, and the 2019 lens model was not checked on that point.
 
 ## Connections
 
@@ -41,7 +47,11 @@ The masses are a different claim. Single-epoch virial masses need the *intrinsic
 - Other confirmed duals: [[dual-agn-green-pea]] (local Green Pea, 8.4 kpc), [[high-z-quasar-pair-merger]] (z = 5.7, kiloparsec-scale hosts)
 - Lens confirmation factory, different science: [[muse-desi-lens-confirmation]]
 - Synthesis: [[black-hole-feedback-and-changing-look-agn]]
-- No new concept page.
+- No new concept page. Caustics stay on [[strong-gravitational-lensing]]; jets and knots stay on this page and the AGN hubs. DD-1 seeds `gravitational-lens-caustics` and `agn-jets-and-knots` stay uncreated until a second paper shares those questions.
+
+## Deep dives
+
+- DD-1, 2026-12-10: what a caustic fold is; why image C is two merging stretched copies while A and B are modest copies; analyst schematics of the pleated sheet and of source plane versus image plane (the drawings live in the companion file, not here); and why a jet knot should show little X-ray absorption, with the gas-rich-merger loophole. Clarifications folded above.
 
 ## Open questions
 
@@ -53,3 +63,4 @@ The masses are a different claim. Single-epoch virial masses need the *intrinsic
 ## Sources
 
 - `raw/analyses/2026-12-10_doi-10.3847-1538-4357-aeaed4-2041-8213-aec41d_part1of1_mg-b2016-112-compact-dual-agn.md`
+- `raw/analyses/2026-12-10_doi-10.3847-1538-4357-aeaed4-2041-8213-aec41d_part1of1_mg-b2016-112-compact-dual-agn_DD-1_2026-12-10.md`

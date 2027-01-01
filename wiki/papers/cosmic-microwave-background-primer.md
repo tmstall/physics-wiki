@@ -1,8 +1,8 @@
 ---
 tags: [papers, primer, cosmology, cmb, recombination]
-last_updated: 2026-12-25
+last_updated: 2026-12-31
 status: primer-ingest
-related_papers: [inflation-modes-and-horizons, topology-of-the-universe, early-universe-popiii-flash-ionization]
+related_papers: [inflation-modes-and-horizons, topology-of-the-universe, early-universe-popiii-flash-ionization, primordial-magnetic-fields-hubble-tension]
 source_analysis: "raw/analyses/2025-10-11_primer_cosmic-microwave-background.md"
 ---
 
@@ -39,6 +39,7 @@ A blackbody spectrum plus those ripples is very strong evidence for a hot, expan
 - Ladder versus CMB $H_0$: [[hubble-tension]]
 - Topology searches that use the same sky: [[topology-of-the-universe]]
 - Cosmology map: [[cosmology-expansion-history-and-structure]]
+- Primordial magnetic fields that would shorten the recombination ruler: [[primordial-magnetic-fields-hubble-tension]]
 - No new concept page.
 
 ## Open questions

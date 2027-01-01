@@ -1,8 +1,8 @@
 ---
 tags: [papers, primer, string-theory, quantum-gravity]
-last_updated: 2026-12-25
+last_updated: 2026-12-31
 status: primer-ingest
-related_papers: [qg-deep-dive-2-info-holography, yang-mills-existence-mass-gap]
+related_papers: [qg-deep-dive-2-info-holography, yang-mills-existence-mass-gap, frontier-de-sitter-m-theory]
 source_analysis: "raw/analyses/2026-04-13_primer_string-theory-points-to-vibrations.md"
 ---
 
@@ -36,6 +36,7 @@ The cost is extra dimensions and a huge set of compactifications. Until an exper
 - Holography and the information paradox, a neighboring quantum-gravity thread: [[qg-deep-dive-2-info-holography]]
 - Yang–Mills existence, a different mathematical-physics problem: [[yang-mills-existence-mass-gap]]
 - Proposal primer on loop quantum gravity, a rival discrete program: [[spin-foams-matter-coupling]]
+- Explicit M-theory compactification with positive vacuum energy, unreviewed and not a model of our universe: [[frontier-de-sitter-m-theory]]
 - No new concept page.
 
 ## Open questions

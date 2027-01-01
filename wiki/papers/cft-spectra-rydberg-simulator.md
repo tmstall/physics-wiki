@@ -1,8 +1,8 @@
 ---
 tags: [papers, quantum-simulation, cft, rydberg, criticality]
-last_updated: 2026-08-22
+last_updated: 2026-12-31
 status: analysis-ingest
-related_papers: [quantum-state-sculptor, fractional-fermi-sea-1d-bosons, problem-of-time-cold-atoms, nonabelian-photonic-braiding, qg-deep-dive-2-info-holography]
+related_papers: [quantum-state-sculptor, fractional-fermi-sea-1d-bosons, problem-of-time-cold-atoms, nonabelian-photonic-braiding, qg-deep-dive-2-info-holography, swingle-large-n-mera-holography]
 source_analysis: "raw/analyses/2026-08-20_doi-10.1038-s41586-026-10904-x_cft-spectra-quantum-simulator.md"
 ---
 
@@ -37,6 +37,7 @@ CFT in a finite box predicts a discrete “chord” of excitation energies whose
 - Large-$c$ spinless bound on the lightest primary, not a measured spectrum: [[spinless-modular-bootstrap-large-c]]
 - Universal Rényi entropy in CFTs, a theory neighbor: [[renyi-entropy-cft-universality]]
 - Driven Kitaev topological order on a superconducting processor: [[non-equilibrium-topological-order]]
+- Tensor-network holography targets critical states like these; a large-$N$ MERA test on a quantum simulator is speculative: [[swingle-large-n-mera-holography]]
 - Synthesis: [[amo-quantum-state-control]]; light [[condensed-matter-topology-fractionalization]] (criticality / CDW order context)
 
 ## Open questions

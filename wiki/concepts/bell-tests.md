@@ -1,6 +1,6 @@
 ---
 tags: [concepts, quantum-foundations, quantum-info]
-last_updated: 2026-12-26
+last_updated: 2026-12-31
 status: draft
 related_papers: [certified-randomness-amplification, quantum-jamming, bell-violation-unentangled-photons]
 ---
@@ -15,7 +15,7 @@ CHSH inequality: classical local realism caps a correlation score at 2; quantum 
 
 Outcomes that violate Bell cannot have been fully pre-determined — they supply the certified randomness used in Randomness Amplification and in the experimental paper [[certified-randomness-amplification]]. Multiparty spacetime variants feed the [[quantum-jamming]] debate.
 
-[[bell-violation-unentangled-photons]] reports deep four-photon interference from two indistinguishable origins. That interference is solid. The same paper’s Bell score above 2 is disputed: the setup records only one outcome per side, keeps only four-photon runs, and a local model matches the counts. Do not treat that violation as established. A proper Bell test still needs both outcomes and a fair count of every run.
+[[bell-violation-unentangled-photons]] reports deep four-photon interference from two indistinguishable origins. That interference is solid. The same paper’s Bell score above 2 is disputed: the setup records only one outcome per side, keeps only four-photon runs, and a local model matches the counts. The knobs change how often the four photons are made. A proper Bell test still needs both outcomes and a fair count of every run. Do not treat that violation as established.
 
 ## Related pages
 

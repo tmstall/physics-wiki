@@ -1,6 +1,6 @@
 ---
 tags: [synthesis, black-holes, agn, feedback, galaxy-evolution]
-last_updated: 2026-12-22
+last_updated: 2026-12-31
 status: synthesis
 related_papers: [jwst-filament-cnd-ngc4696, category-79-quasar-wind, radio-changing-look-agn, glimpse-17775-cocoon, smbh-inclination-angle, mrk501-double-jet-smbbh, ultramassive-bh-binary-cavity, high-z-quasar-pair-merger, bh-recoils-agn-survey, black-hole-recoil-agn, euclid-high-z-quasar-census, naked-black-hole-candidate, muse-quasar-filament-z3, dual-agn-green-pea, stellar-spin-repeating-partial-tde, astrid-z0-mbh-lss, direct-bh-mass-lrd-abell2744, jet-aligned-halpha-cgm, radio-galaxy-z4946, direct-collapse-black-holes-local-lw, euclid-quasar-z8-j1504, mg-b2016-compact-dual-agn]
 ---
@@ -96,7 +96,7 @@ An NLS1 jumped from radio-quiet (~1.4 mJy) to radio-loud (~39 mJy) and *stayed* 
 - **High-$z$ dual:** Confirmed quasar pair in a $z=5.7$ merger with a tidal gas bridge — dual engines in the early universe ([[high-z-quasar-pair-merger]]).
 - **Local imaging:** Mrk 501’s second jet loops around the primary — binary deep in the final-parsec regime ([[mrk501-double-jet-smbbh]]).
 - **Compact Green Pea dual:** First confirmed dual AGN in a metal-poor Green Pea (Chandra+Keck multi-factor; arXiv-only at ingest) — extends dual habitat beyond massive mergers ([[dual-agn-green-pea]], [[dual-agn]]).
-- **Lensed 175 pc pair:** MG B2016+112 at $z=3.273$. Chandra absorption and a MUSE line-ratio control support two buried engines at about $3\sigma$. Masses and feeding rates are internally inconsistent; a consistent recipe gives about 1:18, not a major merger ([[mg-b2016-compact-dual-agn]]).
+- **Lensed 175 pc pair:** MG B2016+112 at $z=3.273$. Chandra absorption and a MUSE line-ratio control support two buried engines at about $3\sigma$. The two sources sit on opposite sides of a lens caustic, so image C is a merged, 350-times copy while A and B are modest. A jet knot should look nearly unabsorbed; the measured column is about 30 times that expectation, with shared merger gas as the remaining loophole. Masses and feeding rates are internally inconsistent; a consistent recipe gives about 1:18, not a major merger ([[mg-b2016-compact-dual-agn]]).
 
 **Intuition:** Two black holes in one galaxy are not guaranteed to merge. Geometry is a gate: flat coplanar orbits sink; polar orbits can hang. Dual quasars and double jets are the times when *both* furnaces light up before the final plunge.
 

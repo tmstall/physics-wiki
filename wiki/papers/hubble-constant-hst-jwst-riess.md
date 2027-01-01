@@ -1,8 +1,8 @@
 ---
 tags: [papers, hubble-tension, cepheids, jwst, cosmology]
-last_updated: 2026-12-25
+last_updated: 2026-12-31
 status: analysis-ingest
-related_papers: [cigars-i-supernova-cosmology, gw170817-jet-hubble, cosmic-microwave-background-primer]
+related_papers: [cigars-i-supernova-cosmology, gw170817-jet-hubble, cosmic-microwave-background-primer, primordial-magnetic-fields-hubble-tension]
 source_analysis: "raw/analyses/g_2025-09-15_doi-10.3847-1538-4357-ad8c21_hubble-constant-hst-jwst-riess.md"
 ---
 
@@ -37,6 +37,7 @@ The distance ladder is a set of nested rulers. If HST Cepheids were systematical
 - Ladder versus CMB: [[hubble-tension]]
 - SN Ia candles: [[type-ia-supernovae]]
 - Cosmology map: [[cosmology-expansion-history-and-structure]]
+- Magnetic-field Hubble lever whose strong hint depends on this ladder: [[primordial-magnetic-fields-hubble-tension]]
 - No new concept page.
 
 ## Open questions

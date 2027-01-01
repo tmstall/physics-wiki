@@ -34,6 +34,7 @@ BAO is a cookie-cutter imprint ~150 Mpc across frozen into the galaxy web. Measu
 
 - Reverse-link: [[big-ring-ultra-large-structure]]
 - Reverse-link: [[qg-deep-dive-4-de-sitter]]
+- M-theory de Sitter existence proof, not a fit of late-universe expansion: [[frontier-de-sitter-m-theory]]
 - Reverse-link: [[universe-gas-pedal-leaky]]
 
 - Cosmology cluster: [[type-ia-supernovae]], [[cigars-i-supernova-cosmology]], [[holismokes-sn-winny]], [[hubble-tension]], [[cosmos-web-cosmic-web]], [[newton-ksz-force-law]]

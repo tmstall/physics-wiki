@@ -39,6 +39,7 @@ QCD’s θ-angle labels how the gluon vacuum winds. Gravity in Ashtekar language
 - Reverse-link: [[gravity-from-entropy]]
 - Reverse-link: [[massive-gravity-drgt]]
 - Reverse-link: [[qg-deep-dive-4-de-sitter]]
+- Explicit M-theory de Sitter vacuum, a different protection idea: [[frontier-de-sitter-m-theory]]
 - Reverse-link: [[quantum-damping-cosmological-shear]]
 - Synthesis: [[modified-speculative-gravity]]
 

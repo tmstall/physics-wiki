@@ -37,6 +37,7 @@ Classic Weaver bubbles are sealed pressure cookers: wind heat stays bottled and 
 - Lab / multiphase plasma analogy (optional): [[plasma-hed-lab]]
 - Nearby PWN / hard X-ray contaminant context: [[pulsar-wind-nebulae]]
 - Concept: wind-blown bubbles, turbulent mixing layers, thermal conduction, mass-loading
+- Milky Way disk-breaking superbubble census, a different galaxy: [[milky-way-superbubbles-radcliffe-wave]]
 
 ## Source
 

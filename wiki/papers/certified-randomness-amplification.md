@@ -42,6 +42,7 @@ Analogy: a CRC validated against a physical oracle that classical compression th
 - Synthesis: [[amo-quantum-state-control]]
 
 - Concepts: [[bell-tests]], [[device-independence]], [[no-signaling]]
+- Disputed unentangled-photon Bell claim; a proper test still needs both outcomes and every run counted: [[bell-violation-unentangled-photons]]
 - Contrast: [[quantum-jamming]] attacks [[monogamy-of-entanglement]] assumptions behind device-independent crypto; this paper *uses* device-independent Bell structure as a constructive entropy engine.
 - Crypto timeline neighbor (different threat model): [[shor-algorithm-budget]] revises how soon cryptographically relevant factoring might become feasible on neutral-atom + qLDPC machines — certified randomness is one post-quantum resource; Shor is the algorithm that forces classical public-key migration.
 - Platform kinship with precision quantum hardware (ion clocks elsewhere in the wiki use different physics but similar control culture).

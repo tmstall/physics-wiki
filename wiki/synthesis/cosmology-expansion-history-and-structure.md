@@ -1,8 +1,8 @@
 ---
 tags: [synthesis, cosmology, dark-energy, large-scale-structure, hubble-tension]
-last_updated: 2026-12-26
+last_updated: 2026-12-31
 status: synthesis
-related_papers: [desi-evolving-dark-energy, cigars-i-supernova-cosmology, holismokes-sn-winny, gw170817-jet-hubble, big-ring-ultra-large-structure, gigaparsec-anisotropic-structures, newton-ksz-force-law, quantum-damping-cosmological-shear, cosmos-web-cosmic-web, universe-gas-pedal-leaky, early-universe-popiii-flash-ionization, imf-variation-milky-way, primordial-tidal-torque-galaxy-spin, bottom-heavy-imf-early-galaxies, astrid-z0-mbh-lss, hi-intensity-mapping-meerkat, lbt-yp-primordial-helium, topology-of-the-universe, cosmic-lockdown-vacuum-tunneling, tempos-metal-poor-o-stars, muse-desi-lens-confirmation, sign-changing-dark-energy-teleparallel, direct-collapse-black-holes-local-lw, lvk-o4a-cosmological-gwb, rotational-ksz-cluster-motions, leda-4014647-rogue-one, inflation-modes-and-horizons, solar-system-dark-energy-dark-matter-tests]
+related_papers: [desi-evolving-dark-energy, cigars-i-supernova-cosmology, holismokes-sn-winny, gw170817-jet-hubble, big-ring-ultra-large-structure, gigaparsec-anisotropic-structures, newton-ksz-force-law, quantum-damping-cosmological-shear, cosmos-web-cosmic-web, universe-gas-pedal-leaky, early-universe-popiii-flash-ionization, imf-variation-milky-way, primordial-tidal-torque-galaxy-spin, bottom-heavy-imf-early-galaxies, astrid-z0-mbh-lss, hi-intensity-mapping-meerkat, lbt-yp-primordial-helium, topology-of-the-universe, cosmic-lockdown-vacuum-tunneling, tempos-metal-poor-o-stars, muse-desi-lens-confirmation, sign-changing-dark-energy-teleparallel, direct-collapse-black-holes-local-lw, lvk-o4a-cosmological-gwb, rotational-ksz-cluster-motions, leda-4014647-rogue-one, inflation-modes-and-horizons, solar-system-dark-energy-dark-matter-tests, primordial-magnetic-fields-hubble-tension, milky-way-superbubbles-radcliffe-wave]
 ---
 
 # Cosmology: Expansion History and Large-Scale Structure
@@ -95,12 +95,14 @@ This synthesis is **data-driven expansion history and structure**. Speculative /
 
 ## Thread C — Early levers and assembly side channels
 
-**Papers:** [[early-universe-popiii-flash-ionization]], [[quantum-damping-cosmological-shear]], [[imf-variation-milky-way]], [[primordial-tidal-torque-galaxy-spin]]  
+**Papers:** [[early-universe-popiii-flash-ionization]], [[quantum-damping-cosmological-shear]], [[imf-variation-milky-way]], [[primordial-tidal-torque-galaxy-spin]], [[primordial-magnetic-fields-hubble-tension]], [[milky-way-superbubbles-radcliffe-wave]]  
 **Concepts:** [[loop-quantum-cosmology]], [[hubble-tension]]
 
 - [[early-universe-popiii-flash-ionization]]: Pop III.1 flash at $z\sim20$–$25$ adds $\tau$ and heavy SMBH seeds — a high-$\tau$ lever that can couple to CMB-inferred parameters (speculative link to tension debates).
+- [[primordial-magnetic-fields-hubble-tension]]: weak primordial fields clump recombination gas and shorten the sound-horizon ruler. Without SH0ES the hint is mild. The ~3σ version and $H_0$ near 70 appear only with the local ladder. Candidate, not a detection.
 - [[quantum-damping-cosmological-shear]]: mLQC-I can erase Bianchi-I shear in under a Planck time after a bounce — early anisotropy cleanup with a no-hair cost.
 - [[imf-variation-milky-way]], [[primordial-tidal-torque-galaxy-spin]]: IMF evolution with age and primordial tidal-torque spin imprint (~7σ gas-in-ellipticals claim) — **galaxy assembly** side channels that used to sit awkwardly in HEA.
+- [[milky-way-superbubbles-radcliffe-wave]]: Gaia–LAMOST dust map plus a by-eye census of disk-breaking superbubbles. Preprint lists 33; the *Nature* version lists 30. The Radcliffe Wave as alternating bubble rims is a contested proposal.
 
 **C-thread status:** These are not expansion-history tape measures. Keep them labeled as levers / fossils so readers do not treat Gaia IMF slopes as a DESI substitute.
 

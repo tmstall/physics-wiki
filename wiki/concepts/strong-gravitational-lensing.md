@@ -1,6 +1,6 @@
 ---
 tags: [concepts, cosmology, gravity]
-last_updated: 2026-12-22
+last_updated: 2026-12-31
 status: draft
 related_papers: [holismokes-sn-winny, pks2233-neutrino-lensing, muse-desi-lens-confirmation, fdm-wave-lensing-hs0810, mg-b2016-compact-dual-agn]
 ---
@@ -17,7 +17,7 @@ An image that *looks* like a lens is not a lens until redshifts say the arc sits
 
 **Neighbor (not cosmography):** [[pks2233-neutrino-lensing]] explores whether jet jumps / light-curve symmetry in an IceCube blazar candidate need microlensing or self-lensing — macrolensing (split images) is ruled out there; remaining lensing stories stay illustrative. [[fdm-wave-lensing-hs0810]] is wave-halo structure on a known lens, not a confirmation catalog.
 
-**Lens as a dual-AGN zoom:** [[mg-b2016-compact-dual-agn]] uses MG B2016+112 as a fold-caustic magnifier. Image C is source 1 at about 350 times; A and B are source 2 at about twice. The lens also supplies a control: A and B must share line ratios if they are copies of one source. The 2019 model is the only lens model in both papers.
+**Lens as a dual-AGN zoom:** [[mg-b2016-compact-dual-agn]] uses MG B2016+112 as a fold-caustic magnifier. The caustic is the fold on the true sky; the critical curve is the crease on the sky we see. Image C is source 1, just inside the fold, as two merging stretched copies at about 350 times on average; A and B are source 2, just outside, at about twice. The lens also supplies a control: A and B must share line ratios if they are copies of one source. The 2019 model is the only lens model in both papers. Whether source 1 also has ordinary faint copies besides C is unverified.
 
 ## Related pages
 

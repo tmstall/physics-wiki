@@ -1947,3 +1947,67 @@ Legacy-notebooklm-import card applied. Source note: legacy AI analysis, rewritte
 ### Catalog
 - Papers **343 → 344** · Concepts 62 · Synthesis 18
 - Successes this run: 6. Queue remaining: 0 pending.
+
+## [2026-12-31] ingest | Swingle large-N MERA DD-2 — Step 3 entropy equality folded
+
+Folded `raw/analyses/2026-11-30_arxiv-1209.3304_swingle-large-n-mera-holographic-spacetimes_DD-2_2026-12-05.md` into [[swingle-large-n-mera-holography]]. No new paper page. Scrambling saturates each min-cut link; the discrete Ryu–Takayanagi equality stays a leading-order heuristic. Steps 4–5 were not covered. Seed `tensor-networks-holography` not created.
+
+## [2026-12-31] ingest | Optical time refraction DD-1 — frequency rule and ENZ lever folded
+
+Folded `raw/analyses/2026-12-06_arxiv-2601.05566-2605.15632_part1of1_optical-time-refraction-and-reflection_DD-1_2026-12-06.md` into [[optical-time-refraction-reflection]]. No new paper page. Index-ratio frequency rule fails on the dispersive film; flash-ionization stiffness rule matches the filter near 3.4 µm if the index drop is about 0.65.
+
+## [2026-12-31] ingest | MG B2016+112 DD-1 — caustic fold and jet-knot absorption folded
+
+Folded `raw/analyses/2026-12-10_doi-10.3847-1538-4357-aeaed4-2041-8213-aec41d_part1of1_mg-b2016-112-compact-dual-agn_DD-1_2026-12-10.md` into [[mg-b2016-compact-dual-agn]]. No new paper page. Caustic versus critical curve, why C is a merged 350-times copy, and why a knot should look unabsorbed. Source 1’s ordinary extra copies remain unverified. Seeds `gravitational-lens-caustics` and `agn-jets-and-knots` not created.
+
+## [2026-12-31] ingest | Magic-angle TBG DD-1 — flattening, Mott challenge, later SC folded
+
+Folded `raw/analyses/2026-12-12_doi-10.1038-nature26154-nature26160_part1of1_magic-angle-tbg-insulator-superconductivity_DD-1_2026-12-12.md` into [[magic-angle-tbg-insulator-superconductivity]]. No new paper page. Bistritzer–MacDonald flattening, flavour cascades, screening results that disagree, and 2025 stiffness from quantum geometry. Pairing mechanism stays unsettled.
+
+## [2026-12-31] ingest | Magic-angle TBG DD-2 — Thread 1 moiré tutorial folded
+
+Folded `raw/analyses/2026-12-12_doi-10.1038-nature26154-nature26160_part1of1_magic-angle-tbg-insulator-superconductivity_DD-2_2026-12-12.md` into [[magic-angle-tbg-insulator-superconductivity]]. No new paper page. Level 1 moiré geometry only: 13 nm period, filling ruler, commensurate versus incommensurate. Threads 2–6 were not covered.
+
+### Catalog
+- Papers **344** · Concepts 62 · Synthesis 18
+- Successes this run: 5. Queue remaining: 9 pending.
+
+## [2026-12-31] ingest | Explicit de Sitter vacuum in M theory — existence proof, not our universe
+
+Created [[frontier-de-sitter-m-theory]] from `raw/analyses/2026-12-21_arxiv-2612.30255_frontier-de-sitter-m-theory.md`. Vacuum energy about $7 \times 10^{-35}$ in Planck units, about $10^{85}$ times ours. Stability is conditional on OM5 interiors. Unreviewed preprint. No new concept stub.
+
+## [2026-12-31] ingest | de Sitter M-theory DD-1 — ingredients and two balances folded
+
+Folded `raw/analyses/2026-12-21_arxiv-2612.30255_frontier-de-sitter-m-theory_DD-1_2026-12-21.md` into [[frontier-de-sitter-m-theory]]. No new paper page. Twisted torus, OM5 planes, lone-plane matching, the near-perfect square, and the 2% window. Casimir budget and AI work log stay from the parent analysis.
+
+## [2026-12-31] ingest | Milky Way superbubbles and the Radcliffe Wave — census exploratory, Wave reading contested
+
+Created [[milky-way-superbubbles-radcliffe-wave]] from `raw/analyses/2026-12-22_arxiv-2509.07640-2612.23162_part1of1_milky-way-superbubbles-radcliffe-wave.md`. Two papers, one wiki page. Preprint lists 33 bubbles; *Nature* lists 30. Size slope $-1.3$ is likely per-log-bin. No new concept stub.
+
+## [2026-12-31] ingest | Superbubbles DD-1 — template fit, checks, and overhead view folded
+
+Folded `raw/analyses/2026-12-22_arxiv-2509.07640-2612.23162_part1of1_milky-way-superbubbles-radcliffe-wave_DD-1_2026-12-22.md` into [[milky-way-superbubbles-radcliffe-wave]]. No new paper page. Fixed sightline template, three validation checks, and the overhead view. Radcliffe slice and claim checks stay from the parent analysis.
+
+## [2026-12-31] ingest | Bell unentangled photons DD-1 — ceiling, scoring rules, and production knobs folded
+
+Folded `raw/analyses/2026-12-26_doi-10.1126-sciadv.adr1794_bell-violation-unentangled-photons_DD-1_2026-12-29.md` into [[bell-violation-unentangled-photons]]. No new paper page. Bell ceiling from logic; this setup strains rules 2 and 3; knobs change production rather than a finished measurement. Interference stands; the violation stays disputed.
+
+## [2026-12-31] ingest | Primordial magnetic fields and the Hubble tension — hint depends on SH0ES
+
+Created [[primordial-magnetic-fields-hubble-tension]] from `raw/analyses/2026-12-28_doi-10.1038-s41550-025-02737-x_primordial-magnetic-fields-hubble-tension.md`. Without SH0ES about 2σ and zero allowed. With SH0ES about 3σ and $H_0$ near 70, not 73. Cluster match conditional. No new concept stub.
+
+## [2026-12-31] ingest | Magnetic fields DD-1 — cosmic ruler and small-scale clumping folded
+
+Folded `raw/analyses/2026-12-28_doi-10.1038-s41550-025-02737-x_primordial-magnetic-fields-hubble-tension_DD-1_2026-12-28.md` into [[primordial-magnetic-fields-hubble-tension]]. No new paper page. Planck measures an angle; a weak field clumps gas once light leaks out on small scales. Fit tables stay from the parent analysis.
+
+## [2026-12-31] ingest | Fock-space lenses — existing photon-number page rewritten
+
+Updated [[photon-number-optical-analogy-control]] from `raw/analyses/2026-12-30_doi-10.1103-plv9-bn9t_doi-10.1038-s41567-026-03370-9_fock-space-lenses.md`. User asked to update the old page rather than skip. Identifiers corrected: Nature Physics experiment is s41567-026-03370-9 / 2601.10325; PRL theory is plv9-bn9t / 2601.05118. 150 photons measured at 17%; 10,000 is a lossless simulation.
+
+## [2026-12-31] ingest | Fock-space lenses DD-1 — Kerr wait, phase tilt, and blends folded
+
+Folded `raw/analyses/2026-12-30_doi-10.1103-plv9-bn9t_doi-10.1038-s41567-026-03370-9_fock-space-lenses_DD-1_2026-12-30.md` into [[photon-number-optical-analogy-control]]. No new paper page. Kerr wait writes the lens; neighbor-only hopping makes number act like position; double-slit fringes test a blend. Loss simulation stays from the parent analysis.
+
+### Catalog
+- Papers **344 → 347** · Concepts 62 · Synthesis 18
+- Successes this run: 14. Queue remaining: 0 pending.

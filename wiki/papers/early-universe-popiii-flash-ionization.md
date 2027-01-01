@@ -46,6 +46,7 @@ Standard reionization is a slow city-light rollout at $z\lesssim10$. Pop III.1 i
 - Synthesis: [[cosmology-expansion-history-and-structure]]
 - Teaching map of the primordial seeds this flash later ionizes: [[inflation-modes-and-horizons]]
 - CMB primer: recombination snapshot and later reionization imprint: [[cosmic-microwave-background-primer]]
+- Another early-universe lever on $H_0$, through earlier recombination: [[primordial-magnetic-fields-hubble-tension]]
 
 ## Source
 

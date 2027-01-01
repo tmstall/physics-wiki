@@ -1,9 +1,9 @@
 ---
 tags: [papers, quantum-foundations, bell-tests, quantum-optics, interference]
-last_updated: 2026-12-26
+last_updated: 2026-12-31
 status: analysis-ingest
 related_papers: [certified-randomness-amplification, quantum-jamming, feynman-path-integral-single-photons]
-source_analysis: "raw/analyses/2026-12-26_doi-10.1126-sciadv.adr1794_bell-violation-unentangled-photons.md"
+source_analysis: "raw/analyses/2026-12-26_doi-10.1126-sciadv.adr1794_bell-violation-unentangled-photons.md; raw/analyses/2026-12-26_doi-10.1126-sciadv.adr1794_bell-violation-unentangled-photons_DD-1_2026-12-29.md"
 ---
 
 # Four-Photon Interference, and a Disputed Bell Claim
@@ -23,7 +23,11 @@ source_analysis: "raw/analyses/2026-12-26_doi-10.1126-sciadv.adr1794_bell-violat
 
 Hide the birthplace well enough and two possible histories can cancel, so the four photons are simply not made. That is ordinary quantum interference, and this lab does it cleanly.
 
-A Bell test is a different machine. It asks whether distant answers match more strongly than any local story allows. The score only means something if the misses stay in the count. Keep only the successes, and even ordinary waves can print a number above 2.
+A Bell test is a different machine. It asks whether distant answers match more strongly than any local story allows. If each particle carries its answers and nothing done here instantly affects there, logic caps how well the whole pattern of matches and mismatches can be met. Three of four pairings can be right on average; the fourth is the losing side. Bell’s score of 2 is that ceiling on a different scale. Matching by itself is easy. Meeting the designer’s target pattern is what is limited.
+
+The score only means something if three rules hold. The question must be chosen freely and locally. The answer must come out of the experiment, not from a later relabeling. Every round must count, or the lost rounds must be a fair sample. This setup strains the last two: it records only one kind of event and keeps only four-photon runs. The critics also argue that the kept rounds then link what the particles carry to the settings.
+
+The knobs here sit on the factory that makes the photons. In Figure 1 the plates, and in the real apparatus the mirrors, sit between the lower and upper crystals. A photon from below passes through; one made in an upper crystal never does. Turning the setting therefore changes how often the four photons are produced. There is no second bin. A Bell setting should ask a finished particle a question. Here it helps decide whether the four photons exist at all. The crossing thin lines still matter: the two histories that light all four detectors cannot be told apart from either side alone. Keep only the successes, and even ordinary waves can print a number above 2.
 
 ## Limitations and assumptions
 
@@ -32,6 +36,7 @@ A Bell test is a different machine. It asks whether distant answers match more s
 - Both mirrors sit on one table. Locality is not closed.
 - Journal wording was not compared with the arXiv text.
 - Whether the unfiltered light is entangled depends on where the source ends and the measurement begins. That point stays contested.
+- DD-1 covered the Bell ceiling, the three scoring rules, and Figure 1’s layout. It did not cover the reported score tables. Those stay on this page from the parent analysis.
 
 ## Connections
 
@@ -40,6 +45,10 @@ A Bell test is a different machine. It asks whether distant answers match more s
 - Bell-certified randomness still assumes a proper Bell test: [[certified-randomness-amplification]]
 - Foundations map: [[measurement-problem-threads]]
 - No new concept page. The interference and the disputed score stay on this page and on [[bell-tests]].
+
+## Deep dives
+
+- DD-1, 2026-12-29 to 2026-12-31: why carried answers plus no instant influence cap the match rate; the designer’s target pattern versus the ceiling versus the hit rate; the three rules that make a Bell score meaningful, and how this setup strains rules 2 and 3; Figure 1’s crossing paths and why the knobs change production rather than a finished measurement. Clarifications folded above.
 
 ## Open questions
 
@@ -50,3 +59,4 @@ A Bell test is a different machine. It asks whether distant answers match more s
 ## Sources
 
 - `raw/analyses/2026-12-26_doi-10.1126-sciadv.adr1794_bell-violation-unentangled-photons.md`
+- `raw/analyses/2026-12-26_doi-10.1126-sciadv.adr1794_bell-violation-unentangled-photons_DD-1_2026-12-29.md`

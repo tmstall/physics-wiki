@@ -35,6 +35,7 @@ The path integral says the photon “tries every route,” tagging each with a c
 - Spatial interference / slits: [[atomic-scale-double-slit-si]]
 - Synthesis: [[measurement-problem-threads]]
 - Photonic QI: [[w-state-entangled-measurement]]
+- Four-photon interference from two indistinguishable origins: [[bell-violation-unentangled-photons]]
 
 ## Source
 

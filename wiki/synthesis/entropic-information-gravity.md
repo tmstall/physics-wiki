@@ -1,6 +1,6 @@
 ---
 tags: [synthesis, quantum-gravity, thermodynamics, quantum-information, foundations]
-last_updated: 2026-12-22
+last_updated: 2026-12-31
 status: synthesis
 related_papers: [quantum-relative-entropy-einstein-equations, gravity-from-entropy, hawking-radiation-charge-shell, evaporating-charged-black-holes, topological-cosmological-constant, temporal-imbalance-gravity, entanglement-islands-page-curves-kerr-ads, geodesic-tessellation-schwarzschild-holography, algebraic-quantization-gravity-null-cone, swingle-large-n-mera-holography]
 ---
@@ -94,4 +94,5 @@ Analysis-level development of gravity-from-entropy ideas: spacetime entropy as i
 ## Lint addendum (2026-08-31)
 
 - Series neighbor: [[qg-deep-dive-4-de-sitter]] (de Sitter holography deep dive).
-- Tensor-network neighbor, not an entropy-to-Einstein derivation: [[swingle-large-n-mera-holography]] (large-N MERA as a discrete Ryu–Takayanagi skeleton).
+- Explicit M-theory de Sitter vacuum, a construction question rather than a holographic dictionary: [[frontier-de-sitter-m-theory]].
+- Tensor-network neighbor, not an entropy-to-Einstein derivation: [[swingle-large-n-mera-holography]] (large-N MERA as a discrete Ryu–Takayanagi skeleton). DD-2 adds that scrambling is what saturates each min-cut link; converting “$N$ per link” into “$1/4G$ per unit area” still comes from the holographic dictionary, so the calibration moves rather than disappears.
